@@ -1,0 +1,292 @@
+{
+ "Energy outage analysis for NOMA-based UAV-MEC with Imperfect CSI and SIC in IoT network": {
+  "doi": "10.1007/978-3-031-98161-6_23",
+  "type": "book-chapter",
+  "container": [
+   "Communications in Computer and Information Science",
+   "Computational Intelligence in Engineering Science"
+  ],
+  "event": null,
+  "volume": null,
+  "issue": null,
+  "page": "306-318"
+ },
+ "Enhancing cybersecurity awareness among users and employees: a practical approach": {
+  "doi": "10.1109/ectidamtncon64748.2025.10962024",
+  "type": "proceedings-article",
+  "container": [
+   "2025 Joint International Conference on Digital Arts, Media and Technology with ECTI Northern Section Conference on Electrical, Electronics, Computer and Telecommunications Engineering (ECTI DAMT &amp;amp; NCON)"
+  ],
+  "event": "2025 Joint International Conference on Digital Arts, Media and Technology with ECTI Northern Section Conference on Electrical, Electronics, Computer and Telecommunications Engineering (ECTI DAMT &amp; NCON)",
+  "volume": null,
+  "issue": null,
+  "page": "617-622"
+ },
+ "Automated framework for active directory security and compliance through continuous monitoring and attack path validation": {
+  "doi": "10.1109/ectidamtncon64748.2025.10962057",
+  "type": "proceedings-article",
+  "container": [
+   "2025 Joint International Conference on Digital Arts, Media and Technology with ECTI Northern Section Conference on Electrical, Electronics, Computer and Telecommunications Engineering (ECTI DAMT &amp;amp; NCON)"
+  ],
+  "event": "2025 Joint International Conference on Digital Arts, Media and Technology with ECTI Northern Section Conference on Electrical, Electronics, Computer and Telecommunications Engineering (ECTI DAMT &amp; NCON)",
+  "volume": null,
+  "issue": null,
+  "page": "287-292"
+ },
+ "Detecting fileless malware on windows with att&ck: A practical approach": {
+  "doi": "10.1109/icecet61485.2024.10698218",
+  "type": "proceedings-article",
+  "container": [
+   "2024 International Conference on Electrical, Computer and Energy Technologies (ICECET"
+  ],
+  "event": "2024 International Conference on Electrical, Computer and Energy Technologies (ICECET)",
+  "volume": null,
+  "issue": null,
+  "page": "1-6"
+ },
+ "A deep learning based application for recognition and preventing sensitive image": {
+  "doi": "10.1145/3556223.3556239",
+  "type": "proceedings-article",
+  "container": [
+   "The 10th International Conference on Computer and Communications Management"
+  ],
+  "event": "ICCCM 2022: The 10th International Conference on Computer and Communications Management",
+  "volume": null,
+  "issue": null,
+  "page": "102-108"
+ },
+ "The effectiveness of reference point selection methods for compromise programming in multi-criteria learning path search algorithm": {
+  "doi": "10.1145/3485190.3485236",
+  "type": "proceedings-article",
+  "container": [
+   "2021 4th International Conference on Information Management and Management Science"
+  ],
+  "event": "IMMS 2021: 2021 4th International Conference on Information Management and Management Science",
+  "volume": null,
+  "issue": null,
+  "page": "296-302"
+ },
+ "Introduction to a compromise programming based method for complex scheduling and planning problems": {
+  "doi": "10.1145/3485190.3485231",
+  "type": "proceedings-article",
+  "container": [
+   "2021 4th International Conference on Information Management and Management Science"
+  ],
+  "event": "IMMS 2021: 2021 4th International Conference on Information Management and Management Science",
+  "volume": null,
+  "issue": null,
+  "page": "265-272"
+ },
+ "A deep learning based implementation for self-driving car": {
+  "doi": "10.1145/3457784.3457827",
+  "type": "proceedings-article",
+  "container": [
+   "2021 10th International Conference on Software and Computer Applications"
+  ],
+  "event": "ICSCA 2021: 2021 10th International Conference on Software and Computer Applications",
+  "volume": null,
+  "issue": null,
+  "page": "279-287"
+ },
+ "A Genetic Algorithm for Multi-Objective Optimization in Complex Course Timetabling": {
+  "doi": "10.1145/3457784.3457821",
+  "type": "proceedings-article",
+  "container": [
+   "2021 10th International Conference on Software and Computer Applications"
+  ],
+  "event": "ICSCA 2021: 2021 10th International Conference on Software and Computer Applications",
+  "volume": null,
+  "issue": null,
+  "page": "229-237"
+ },
+ "An analysis of the effectiveness of emergency distance learning under COVID-19": {
+  "doi": "10.1145/3437802.3437826",
+  "type": "proceedings-article",
+  "container": [
+   "2020 International Conference on Control, Robotics and Intelligent System"
+  ],
+  "event": "CCRIS 2020: 2020 International Conference on Control, Robotics and Intelligent System",
+  "volume": null,
+  "issue": null,
+  "page": "136-143"
+ },
+ "An empirical research on the effectiveness of different LSTM architectures on vietnamese stock market": {
+  "doi": "10.1145/3437802.3437827",
+  "type": "proceedings-article",
+  "container": [
+   "2020 International Conference on Control, Robotics and Intelligent System"
+  ],
+  "event": "CCRIS 2020: 2020 International Conference on Control, Robotics and Intelligent System",
+  "volume": null,
+  "issue": null,
+  "page": "144-149"
+ },
+ "Negative authorization by implementing negative attributes in attribute-based access control model for internet of medical things": {
+  "doi": "10.1109/skg49510.2019.00036",
+  "type": "proceedings-article",
+  "container": [
+   "2019 15th International Conference on Semantics, Knowledge and Grids (SKG)"
+  ],
+  "event": "2019 15th International Conference on Semantics, Knowledge and Grids (SKG)",
+  "volume": null,
+  "issue": null,
+  "page": "167-174"
+ },
+ "Combination of Facial Recognition and Interaction with Academic Portal in Automatic Attendance System": {
+  "doi": "10.1145/3316615.3316638",
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2019 8th International Conference on Software and Computer Applications"
+  ],
+  "event": "ICSCA '19: 2019 8th International Conference on Software and Computer Applications",
+  "volume": null,
+  "issue": null,
+  "page": "299-305"
+ },
+ "DC programming and DCA for Secure Guarantee with Null Space Beamforming in Two-Way Relay Networks": {
+  "doi": "10.1145/3316615.3316687",
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2019 8th International Conference on Software and Computer Applications"
+  ],
+  "event": "ICSCA '19: 2019 8th International Conference on Software and Computer Applications",
+  "volume": null,
+  "issue": null,
+  "page": "529-532"
+ },
+ "DCA-Based Algorithm for Cross-Functional Team Selection": {
+  "doi": "10.1145/3316615.3316645",
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2019 8th International Conference on Software and Computer Applications"
+  ],
+  "event": "ICSCA '19: 2019 8th International Conference on Software and Computer Applications",
+  "volume": null,
+  "issue": null,
+  "page": "125-129"
+ },
+ "DC Programming and DCA for Power Minimization Problem in Multi-User Beamforming Networks": {
+  "doi": "10.1145/3316615.3316665",
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2019 8th International Conference on Software and Computer Applications"
+  ],
+  "event": "ICSCA '19: 2019 8th International Conference on Software and Computer Applications",
+  "volume": null,
+  "issue": null,
+  "page": "564-568"
+ },
+ "Improving Recurrent Neural Networks with Predictive Propagation for Sequence Labelling": {
+  "doi": "10.1007/978-3-030-04167-0_41",
+  "type": "book-chapter",
+  "container": [
+   "Lecture Notes in Computer Science",
+   "Neural Information Processing"
+  ],
+  "event": null,
+  "volume": null,
+  "issue": null,
+  "page": "452-462"
+ },
+ "An adjustable window-based FIR filter and its application in audio signal de-noising": {
+  "doi": "10.1109/icrae.2018.8586723",
+  "type": "proceedings-article",
+  "container": [
+   "2018 3rd International Conference on Robotics and Automation Engineering (ICRAE)"
+  ],
+  "event": "2018 3rd International Conference on Robotics and Automation Engineering (ICRAE)",
+  "volume": null,
+  "issue": null,
+  "page": "248-252"
+ },
+ "Learning Sparse Representation from Multiple-source Data for Relative Similarity in Music": {
+  "doi": "10.1145/3293475.3293483",
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2018 International Conference on Computational Intelligence and Intelligent Systems"
+  ],
+  "event": "CIIS 2018: 2018 International Conference on Computational Intelligence and Intelligent Systems",
+  "volume": null,
+  "issue": null,
+  "page": "1-4"
+ },
+ "An Analyze on Effectiveness of Candlestick Reversal Patterns for Vietnamese Stock Market": {
+  "doi": "10.1145/3277139.3277161",
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2018 International Conference on Information Management &amp; Management Science - IMMS '18"
+  ],
+  "event": "the 2018 International Conference",
+  "volume": null,
+  "issue": null,
+  "page": "89-93"
+ },
+ "Combination of Dimensionality Reduction and User Clustering for Collaborative-Filtering": {
+  "doi": "10.1145/3168390.3168405",
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2017 International Conference on Computer Science and Artificial Intelligence"
+  ],
+  "event": "CSAI 2017: 2017 International Conference on Computer Science and Artificial Intelligence",
+  "volume": null,
+  "issue": null,
+  "page": "125-130"
+ },
+ "The Analyzes of Network-on-Chip Architectures Based on NOXIM Simulator": {
+  "doi": "10.1007/978-3-319-49073-1_64",
+  "type": "book-chapter",
+  "container": [
+   "Advances in Intelligent Systems and Computing",
+   "Advances in Information and Communication Technology"
+  ],
+  "event": null,
+  "volume": null,
+  "issue": null,
+  "page": "603-611"
+ },
+ "BackCom and NOMA in UAV-Assisted MEC IoT Networks: Outage Offloading Probability": {
+  "doi": "10.1007/978-3-032-26898-3_29",
+  "type": "book-chapter",
+  "container": [
+   "Lecture Notes in Networks and Systems",
+   "Proceedings of International Conference on Computational Technologies for Research in Data Analytics"
+  ],
+  "event": null,
+  "volume": null,
+  "issue": null,
+  "page": "309-320"
+ },
+ "Survey of Hyperledger Blockchain Frameworks: Case Study in FPT University's Cryptocurrency Wallets": {
+  "doi": "10.1145/3316615.3316671",
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2019 8th International Conference on Software and Computer Applications"
+  ],
+  "event": null,
+  "volume": null,
+  "issue": null,
+  "page": "472-480"
+ },
+ "A Decision Support Tool for Cross-Functional Team Selection: Case Study in ACM-ICPC Team Selection": {
+  "doi": "10.1145/3277139.3277149",
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2018 International Conference on Information Management &amp; Management Science - IMMS '18"
+  ],
+  "event": null,
+  "volume": null,
+  "issue": null,
+  "page": "133-138"
+ },
+ "Deep learning in semantic segmentation of rust in images": {
+  "doi": null,
+  "type": "proceedings-article",
+  "container": [
+   "Proceedings of the 2020 9th International Conference on Software and Computer Applications"
+  ],
+  "event": null,
+  "volume": null,
+  "issue": null,
+  "page": null
+ }
+}

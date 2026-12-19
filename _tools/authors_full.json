@@ -1,0 +1,426 @@
+{
+ "A systematic survey of LLM-based text-to-SQL: methodologies, security vulnerabilities, and future challenges": {
+  "doi": "10.7717/peerj-cs.3773",
+  "matched_title": "A systematic survey of LLM-based text-to-SQL: methodologies, security vulnerabilities, and future challenges",
+  "score": 1.0,
+  "authors": [
+   "Chien Dinh Bui",
+   "Ha Hoang Nguyen",
+   "Tao Quoc Ngo",
+   "Huyen Khanh Vu-Thi",
+   "Chien Hong Nguyen",
+   "Duc Van Nguyen",
+   "Son Tung Ngo"
+  ]
+ },
+ "On the performance and optimization of energy-efficient secrecy computation offloading for multiantenna UAV-enabled NOMA-MEC with aerial friendly jamming": {
+  "doi": "10.1109/ojcoms.2026.3656312",
+  "matched_title": "On the Performance and Optimization of Energy-Efficient Secrecy Computation Offloading for Multiantenna UAV-Enabled NOMA-MEC With Aerial Friendly Jamming",
+  "score": 1.0,
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Gia-Huy Nguyen",
+   "Khai Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang",
+   "Chakchai So-In"
+  ]
+ },
+ "Offloading Performance for UAV-Assisted MEC with RSMA-Enabled Ambient Backscatter Communication in IoT Network": {
+  "doi": "10.1007/978-3-032-29322-0_7",
+  "matched_title": "Offloading Performance for UAV-Assisted MEC with RSMA-Enabled Ambient Backscatter Communication in IoT Network",
+  "score": 1.0,
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Manh-Duc Hoang",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang",
+   "Hai-Dang Le"
+  ]
+ },
+ "BackCom and NOMA in UAV-Assisted MEC IoT Networks: Outage Offloading Probability": {
+  "doi": "10.1007/978-3-032-26898-3_29",
+  "matched_title": "BackCom and NOMA in UAV-Assisted MEC IoT Networks: Outage Offloading Probability",
+  "score": 1.0,
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Hai-Dang Le",
+   "Anh-Duc Le",
+   "Van-Khanh Nguyen",
+   "Ngoc-Anh Bui",
+   "Tung-Son Ngo",
+   "Manh-Duc Hoang",
+   "Phuong-Chi Le"
+  ]
+ },
+ "Secure task offloading and optimization for UAV-assisted NOMA-MEC system with friendly jamming": {
+  "doi": "10.1016/j.phycom.2025.102707",
+  "matched_title": "Secure task offloading and optimization for UAV-assisted NOMA-MEC system with friendly jamming",
+  "score": 1.0,
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Dinh-Cuong Hoang",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Chakchai So-In"
+  ]
+ },
+ "Secure Computation Offloading Analysis for WPT-enabled UAV-assisted MEC Incorporating NOMA with Friendly Jammer in IoT Networks: G.-H. Nguyen et al.": {
+  "doi": "10.1007/s11235-025-01331-w",
+  "matched_title": "Secure Computation Offloading Analysis for WPT-enabled UAV-assisted MEC Incorporating NOMA with Friendly Jammer in IoT Networks",
+  "score": 0.937,
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Khai Nguyen",
+   "Minh-Sang Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ]
+ },
+ "Energy outage analysis for NOMA-based UAV-MEC with Imperfect CSI and SIC in IoT network": {
+  "doi": "10.1007/978-3-031-98161-6_23",
+  "matched_title": "Energy Outage Analysis for NOMA-Based UAV-MEC with Imperfect CSI and SIC in IoT Network",
+  "score": 1.0,
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Hai-Dang Le",
+   "Gia-Huy Nguyen",
+   "Khai Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ]
+ },
+ "Performance Analysis of Backscatter Communication Under Energy Outage for MEC-Aided UAV-Enabled NOMA in IoT Networks": {
+  "doi": "10.1007/978-981-95-6063-9_37",
+  "matched_title": "Performance Analysis of Backscatter Communication Under Energy Outage for MEC-Aided UAV-Enabled NOMA in IoT Networks",
+  "score": 1.0,
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Manh-Duc Hoang",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang",
+   "Khai Nguyen",
+   "Minh-Sang Nguyen"
+  ]
+ },
+ "Performance Analysis of Rate-Splitting Multiple Access for Enhanced Computation Offloading in UAV-Enabled MEC Within IoT Networks": {
+  "doi": "10.1007/978-981-95-6063-9_19",
+  "matched_title": "Performance Analysis of Rate-Splitting Multiple Access for Enhanced Computation Offloading in UAV-Enabled MEC Within IoT Networks",
+  "score": 1.0,
+  "authors": [
+   "Khai Nguyen",
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ]
+ },
+ "Secrecy Offloading of UAV-Assisted MEC Cooperative Hybrid NOMA-TDMA Framework with Friendly Jammer in IoT Network: G.-H. Nguyen et al.": {
+  "doi": "10.1007/s11277-025-11806-3",
+  "matched_title": "Secrecy Offloading of UAV-Assisted MEC Cooperative Hybrid NOMA-TDMA Framework with Friendly Jammer in IoT Network",
+  "score": 0.93,
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Khai Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ]
+ },
+ "Enhancing cybersecurity awareness among users and employees: a practical approach": {
+  "doi": "10.1109/ectidamtncon64748.2025.10962024",
+  "matched_title": "Enhancing Cybersecurity Awareness Among Users and Employees: A Practical Approach",
+  "score": 1.0,
+  "authors": [
+   "Quoc-Tuan Tran",
+   "Dang-Phong Nguyen",
+   "Tri-Vuong Nguyen",
+   "Duc-Minh Dinh",
+   "Hai-Lam Vu",
+   "Anh-Nhat Nguyen",
+   "Tuan-Anh Hoang",
+   "Tung-Son Ngo"
+  ]
+ },
+ "Secrecy offloading analysis of UAV-assisted NOMA-MEC incorporating WPT in IoT networks": {
+  "doi": "10.1109/icsec62781.2024.10770735",
+  "matched_title": "Secrecy Offloading Analysis of UAV-assisted NOMA-MEC Incorporating WPT in IoT Networks",
+  "score": 1.0,
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Minh-Sang Nguyen",
+   "Khai Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang"
+  ]
+ },
+ "Deception-based proactive defense against ransomware in vmware esxi systems": {
+  "doi": "10.1109/asiancomnet63184.2024.10811049",
+  "matched_title": "Deception-Based Proactive Defense Against Ransomware in VMWare ESXI Systems",
+  "score": 1.0,
+  "authors": [
+   "Thanh-Tam Tran Thi",
+   "Hai-Ha Tran",
+   "Minh-Quan Do",
+   "Nhat-Nam Nguyen",
+   "Tung-Son Trinh",
+   "Minh-Tri Luu",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo"
+  ]
+ },
+ "Performance analysis of UAV relay NOMA-MEC in IoT network: offloading and optimization": {
+  "doi": "10.1109/asiancomnet63184.2024.10811057",
+  "matched_title": "Performance Analysis of UAV Relay NOMA-MEC in IoT Network: Offloading and Optimization",
+  "score": 1.0,
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Gia-Huy Nguyen",
+   "Khai Nguyen",
+   "Minh-Sang Nguyen",
+   "Tung-Son Ngo",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ]
+ },
+ "Offloading performance for UAV-aided NOMA-MEC with WPT-enabled for IoT networks": {
+  "doi": "10.1109/asiancomnet63184.2024.10811021",
+  "matched_title": "Offloading Performance for UAV-Aided NOMA-MEC with WPT-Enabled for IoT Networks",
+  "score": 1.0,
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Minh-Tri Luu"
+  ]
+ },
+ "Secrecy offloading analysis for UAV-assisted NOMA-MEC in IoT networks with imperfect CSI": {
+  "doi": "10.1007/978-3-031-75596-5_32",
+  "matched_title": "Secrecy Offloading Analysis for UAV-Assisted NOMA-MEC in IoT Networks with Imperfect CSI",
+  "score": 1.0,
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Manh-Duc Hoang",
+   "Phuong-Chi Le",
+   "Ngoc-Anh Bui",
+   "Tien-Dat Trinh",
+   "Gia-Huy Nguyen",
+   "Minh-Sang Nguyen"
+  ]
+ },
+ "Performance analysis of an UAV-assisted NOMA-based on MEC in IoT network with wireless power transfer": {
+  "doi": "10.1007/978-3-031-75593-4_3",
+  "matched_title": "Performance Analysis of an UAV-Assisted NOMA-Based on MEC in IoT Network with Wireless Power Transfer",
+  "score": 1.0,
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Khai Nguyen",
+   "Minh-Sang Nguyen"
+  ]
+ },
+ "Detecting fileless malware on windows with att&ck: A practical approach": {
+  "doi": "10.1109/icecet61485.2024.10698218",
+  "matched_title": "Detecting Fileless Malware on Windows with ATT&amp;CK: A Practical Approach",
+  "score": 0.972,
+  "authors": [
+   "Truong-Giang Nguyen",
+   "Thi-Nhu Nguyen",
+   "Dang-Khoa Vu",
+   "Ngoc-Linh Bui",
+   "Viet-Hung Nguyen",
+   "Minh-Tri Luu",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo"
+  ]
+ },
+ "A deep learning based application for recognition and preventing sensitive image": {
+  "doi": "10.1145/3556223.3556239",
+  "matched_title": "A Deep Learning Based Application for Recognition and Preventing Sensitive Image",
+  "score": 1.0,
+  "authors": [
+   "Chien Trong Nguyen",
+   "Giang Hoang Nguyen",
+   "Long Khac Pham",
+   "Anh-Truong Dinh Nguyen",
+   "Duc-Viet Dong Nguyen",
+   "Son Tung Ngo",
+   "Anh Ngoc Bui"
+  ]
+ },
+ "A deep learning based implementation for self-driving car": {
+  "doi": "10.1145/3457784.3457827",
+  "matched_title": "A Deep Learning Based Implementation for Self-Driving Car",
+  "score": 1.0,
+  "authors": [
+   "Vu Thanh Dat",
+   "Phan Quang Huy",
+   "Nguyen Dinh Tra",
+   "Tran Hai Anh",
+   "Bui Ngoc Anh",
+   "Ngo Tung Son"
+  ]
+ },
+ "Transfer learning and semisupervised adversarial detection and classification of COVID‐19 in CT images": {
+  "doi": "10.1155/2021/6680455",
+  "matched_title": "Transfer Learning and Semisupervised Adversarial Detection and Classification of COVID‐19 in CT Images",
+  "score": 1.0,
+  "authors": [
+   "Ariyo Oluwasanmi",
+   "Muhammad Umar Aftab",
+   "Zhiguang Qin",
+   "Son Tung Ngo",
+   "Thang Van Doan",
+   "Son Ba Nguyen",
+   "Son Hoang Nguyen"
+  ]
+ },
+ "Features to text: a comprehensive survey of deep learning on semantic segmentation and image captioning": {
+  "doi": "10.1155/2021/5538927",
+  "matched_title": "Features to Text: A Comprehensive Survey of Deep Learning on Semantic Segmentation and Image Captioning",
+  "score": 1.0,
+  "authors": [
+   "Ariyo Oluwasammi",
+   "Muhammad Umar Aftab",
+   "Zhiguang Qin",
+   "Son Tung Ngo",
+   "Thang Van Doan",
+   "Son Ba Nguyen",
+   "Son Hoang Nguyen",
+   "Giang Hoang Nguyen"
+  ]
+ },
+ "An empirical research on the effectiveness of different LSTM architectures on vietnamese stock market": {
+  "doi": "10.1145/3437802.3437827",
+  "matched_title": "An Empirical Research on the Effectiveness of Different LSTM Architectures on Vietnamese Stock Market",
+  "score": 1.0,
+  "authors": [
+   "Pham Ngoc Hai",
+   "Nguyen Manh Tien",
+   "Hoang Trung Hieu",
+   "Pham Quoc Chung",
+   "Nguyen Thanh Son",
+   "Pham Ngoc Ha",
+   "Ngo Tung Son"
+  ]
+ },
+ "Implementing CCTV-based attendance taking support system using deep face recognition: A case study at FPT polytechnic college": {
+  "doi": "10.3390/sym12020307",
+  "matched_title": "Implementing CCTV-Based Attendance Taking Support System Using Deep Face Recognition: A Case Study at FPT Polytechnic College",
+  "score": 1.0,
+  "authors": [
+   "Ngo Tung Son",
+   "Bui Ngoc Anh",
+   "Tran Quy Ban",
+   "Le Phuong Chi",
+   "Bui Dinh Chien",
+   "Duong Xuan Hoa",
+   "Le Van Thanh",
+   "Tran Quang Huy",
+   "Le Dinh Duy",
+   "Muhammad Hassan Raza Khan"
+  ]
+ },
+ "A Computer-Vision Based Application for Student Behavior Monitoring in Classroom": {
+  "doi": "10.3390/app9224729",
+  "matched_title": "A Computer-Vision Based Application for Student Behavior Monitoring in Classroom",
+  "score": 1.0,
+  "authors": [
+   "Bui Ngoc Anh",
+   "Ngo Tung Son",
+   "Phan Truong Lam",
+   "Le Phuong Chi",
+   "Nguyen Huu Tuan",
+   "Nguyen Cong Dat",
+   "Nguyen Huu Trung",
+   "Muhammad Umar Aftab",
+   "Tran Van Dinh"
+  ]
+ },
+ "Secure and dynamic access control for the Internet of Things (IoT) based traffic system": {
+  "doi": "10.7717/peerj-cs.471",
+  "matched_title": "Secure and dynamic access control for the Internet of Things (IoT) based traffic system",
+  "score": 1.0,
+  "authors": [
+   "Muhammad Umar Aftab",
+   "Ariyo Oluwasanmi",
+   "Abdullah Alharbi",
+   "Osama Sohaib",
+   "Xuyun Nie",
+   "Zhiguang Qin",
+   "Son Tung Ngo"
+  ]
+ },
+ "Improving Recurrent Neural Networks with Predictive Propagation for Sequence Labelling": {
+  "doi": "10.1007/978-3-030-04167-0_41",
+  "matched_title": "Improving Recurrent Neural Networks with Predictive Propagation for Sequence Labelling",
+  "score": 1.0,
+  "authors": [
+   "Son N. Tran",
+   "Qing Zhang",
+   "Anthony Nguyen",
+   "Xuan-Son Vu",
+   "Son Ngo"
+  ]
+ },
+ "Experimental and Computational Approaches for the Classification and Correlation of Temperament (Mizaj) and Uterine Dystemperament (Su’-I-Mizaj Al-Rahim) in Abnormal …": {
+  "doi": "10.1155/2022/5718501",
+  "matched_title": "Experimental and Computational Approaches for the Classification and Correlation of Temperament (\n                    <i>Mizaj</i>\n                    ) and Uterine Dystemperament (\n                    <i>Su’-I-Mizaj Al-Rahim</i>\n                    ) in Abnormal Vaginal Discharge (\n                    <i>Sayalan Al-Rahim</i>\n                    ) Based on Clinical Analysis Using Support Vector Machine",
+  "score": 1.0,
+  "authors": [
+   "Arshiya Sultana",
+   "Wajeeha Begum",
+   "Rushda Saeedi",
+   "Khaleequr Rahman",
+   "Md Belal Bin Heyat",
+   "Faijan Akhtar",
+   "Ngo Tung Son",
+   "Hadaate Ullah"
+  ]
+ }
+}

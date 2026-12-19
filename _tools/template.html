@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ngo Tung Son, PhD</title>
+  <meta name="description" content="Ngo Tung Son, PhD – Lecturer, Faculty of Information Assurance, FPT University, Hanoi Campus">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #111; --muted: #666; --line: #e3e3e3; --bg: #fff; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6; -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    header { padding: 56px 0 28px; display: flex; align-items: center; gap: 28px; }
+    .avatar { flex: none; width: 132px; height: 132px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
+    h1 { font-size: clamp(30px, 5vw, 40px); font-weight: 700; line-height: 1.15; margin: 0 0 6px; letter-spacing: -.01em; }
+    h1 .deg { font-weight: 400; color: var(--muted); }
+    .role { font-size: 16px; margin: 0; }
+
+    .tabs { position: sticky; top: 0; z-index: 5; background: var(--bg); display: flex; gap: 28px; border-bottom: 1px solid var(--line); }
+    .tabs button {
+      font: inherit; font-size: 15px; background: none; border: 0; color: var(--muted);
+      padding: 14px 0 12px; border-bottom: 2px solid transparent; margin-bottom: -1px; cursor: pointer;
+    }
+    .tabs button:hover { color: var(--ink); }
+    .tabs button[aria-selected="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+
+    main { padding: 36px 0 24px; min-height: 60vh; }
+    [role="tabpanel"][hidden] { display: none; }
+
+    /* About me */
+    #about h2 {
+      font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em;
+      margin: 36px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--ink);
+    }
+    #about h2:first-child { margin-top: 0; }
+    .info { display: grid; grid-template-columns: 120px 1fr; gap: 8px 24px; margin: 0; }
+    .info dt { color: var(--muted); }
+    .info dd { margin: 0; }
+    .info a { text-decoration: none; border-bottom: 1px solid var(--line); }
+    .info a:hover { border-bottom-color: var(--ink); }
+    .interests { margin: 0; padding-left: 1.2em; }
+    .interests li { padding: 2px 0; }
+    .cv { list-style: none; margin: 0; padding: 0; }
+    .cv li { display: grid; grid-template-columns: 170px 1fr; gap: 24px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .cv li:last-child { border-bottom: 0; }
+    .cv .when { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .cv .what b { font-weight: 600; }
+    .cv .what span { display: block; color: var(--muted); }
+
+    /* Publications */
+    #publications h3 { font-size: 20px; font-weight: 700; margin: 32px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); }
+    #publications h3:first-child { margin-top: 0; }
+    .refs { margin: 0; padding-left: 1.2em; font-size: 15px; list-style: disc; }
+    .refs li { padding: 6px 0; }
+    .refs li::marker { color: var(--ink); }
+    .refs strong { font-weight: 700; }
+
+    /* Photos */
+    .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 24px; }
+    .gallery figure { margin: 0; }
+    .gallery a { display: block; overflow: hidden; background: #f2f2f2; }
+    .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition: opacity .2s; }
+    .gallery a:hover img { opacity: .85; }
+    .gallery figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+    .lightbox {
+      position: fixed; inset: 0; z-index: 20; background: rgba(0, 0, 0, .92);
+      display: flex; align-items: center; justify-content: center; padding: 24px 64px;
+    }
+    .lightbox[hidden] { display: none; }
+    .lightbox figure { margin: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; }
+    .lightbox img { max-width: 100%; max-height: calc(100vh - 110px); object-fit: contain; }
+    .lightbox figcaption { color: #ddd; font-size: 14px; margin-top: 12px; text-align: center; max-width: 760px; }
+    .lightbox button { position: absolute; background: none; border: 0; color: #fff; font: 300 44px/1 system-ui, sans-serif; cursor: pointer; padding: 8px 14px; opacity: .8; }
+    .lightbox button:hover { opacity: 1; }
+    .lb-close { top: 10px; right: 12px; }
+    .lb-prev { left: 8px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 8px; top: 50%; transform: translateY(-50%); }
+
+    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; padding: 24px 0 40px; }
+
+    @media (max-width: 640px) {
+      header { padding-top: 32px; flex-direction: column; align-items: flex-start; gap: 18px; }
+      .avatar { width: 104px; height: 104px; }
+      .info { grid-template-columns: 1fr; gap: 0; }
+      .info dd { margin-bottom: 10px; }
+      .cv li { grid-template-columns: 1fr; gap: 0; }
+      .refs { font-size: 14px; }
+      .gallery { grid-template-columns: 1fr; gap: 24px; }
+      .lightbox { padding: 16px 8px; }
+      .lb-prev, .lb-next { top: auto; bottom: 8px; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img class="avatar" src="avatar.jpg" alt="Ngo Tung Son" width="132" height="132">
+      <div>
+        <h1>Ngo Tung Son<span class="deg">, PhD</span></h1>
+        <p class="role">Lecturer, Faculty of Information Assurance, FPT University, Hanoi Campus</p>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="tab-about" aria-controls="about" data-tab="about">About me</button>
+      <button role="tab" id="tab-publications" aria-controls="publications" data-tab="publications">Publications</button>
+      <button role="tab" id="tab-photos" aria-controls="photos" data-tab="photos">Photos</button>
+    </nav>
+
+    <main>
+      <section role="tabpanel" id="about" aria-labelledby="tab-about">
+        <h2>Affiliation &amp; Contact</h2>
+        <dl class="info">
+          <dt>Position</dt>
+          <dd>Lecturer in Information Technology, Faculty of Information Assurance, FPT University, Hanoi Campus</dd>
+          <dt>Laboratory</dt>
+          <dd>Information Assurance Laboratory (Lab-IA), FPT University, Hanoi Campus</dd>
+          <dt>Office</dt>
+          <dd>Room 101, Delta Building, FPT University, Hanoi Campus</dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:sonn69@fe.edu.vn">sonn69@fe.edu.vn</a> &nbsp;·&nbsp; <a href="mailto:sonnt5@fpt.edu.vn">sonnt5@fpt.edu.vn</a></dd>
+        </dl>
+
+        <h2>Research Interests</h2>
+        <ul class="interests">
+          <li>Intelligent and Adaptive Systems</li>
+          <li>Agentic AI Applications</li>
+          <li>Application Security and AI Security</li>
+        </ul>
+
+        <h2>Professional Experience</h2>
+        <ul class="cv">
+          <li><span class="when">Jun 2015 – Present</span><span class="what"><b>Lecturer in Information Technology</b><span>FPT University, Hanoi Campus, Vietnam</span></span></li>
+          <li><span class="when">Jan 2023 – Jun 2025</span><span class="what"><b>General Manager</b><span>KIS Vietnam, Hanoi, Vietnam</span></span></li>
+          <li><span class="when">Jun 2015 – Dec 2017</span><span class="what"><b>Co-founder &amp; Chief Technology Officer</b><span>Hung Vuong Technology, Hanoi, Vietnam</span></span></li>
+          <li><span class="when">Oct 2014 – May 2015</span><span class="what"><b>R&amp;D Engineer</b><span>Panasonic R&amp;D Vietnam, Hanoi, Vietnam</span></span></li>
+          <li><span class="when">Sep 2013 – Oct 2014</span><span class="what"><b>R&amp;D Engineer</b><span>Laboratory of Theoretical and Applied Computer Science (LITA), University of Lorraine, France</span></span></li>
+          <li><span class="when">Jan 2012 – Mar 2013</span><span class="what"><b>Solution Architecture Engineer</b><span>Harvey Nash Vietnam, Vietnam</span></span></li>
+          <li><span class="when">Jan 2010 – Jan 2012</span><span class="what"><b>Software Developer</b><span>VTC Online, Vietnam</span></span></li>
+          <li><span class="when">Jul 2008 – Dec 2009</span><span class="what"><b>Software Developer</b><span>FPT Software, Vietnam</span></span></li>
+        </ul>
+      </section>
+
+      <section role="tabpanel" id="publications" aria-labelledby="tab-publications" hidden>
+        {{REFERENCES}}
+      </section>
+
+      <section role="tabpanel" id="photos" aria-labelledby="tab-photos" hidden>
+        <div class="gallery">
+          {{PHOTOS}}
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lb-close" type="button" aria-label="Close">×</button>
+      <button class="lb-prev" type="button" aria-label="Previous photo">‹</button>
+      <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+      <button class="lb-next" type="button" aria-label="Next photo">›</button>
+    </div>
+
+    <footer>© <span id="year"></span> Ngo Tung Son</footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Tabs: the address keeps the open tab (#publications)
+    var buttons = document.querySelectorAll('[role="tab"]');
+    var panels = document.querySelectorAll('[role="tabpanel"]');
+    function show(id, push) {
+      if (id !== 'publications' && id !== 'photos') id = 'about';
+      buttons.forEach(function (b) { var on = b.dataset.tab === id; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; });
+      panels.forEach(function (p) { p.hidden = p.id !== id; });
+      if (push) history.replaceState(null, '', id === 'about' ? location.pathname : '#' + id);
+    }
+    buttons.forEach(function (b, i) {
+      b.addEventListener('click', function () { show(b.dataset.tab, true); });
+      b.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        var next = buttons[(i + (e.key === 'ArrowRight' ? 1 : buttons.length - 1)) % buttons.length];
+        next.focus(); show(next.dataset.tab, true);
+      });
+    });
+    window.addEventListener('hashchange', function () { show(location.hash.slice(1), false); });
+    show(location.hash.slice(1), false);
+
+    // Photo viewer
+    var links = Array.prototype.slice.call(document.querySelectorAll('.gallery a'));
+    var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    var cur = 0;
+    function openPhoto(i) {
+      cur = (i + links.length) % links.length;
+      var a = links[cur];
+      lbImg.src = a.getAttribute('href');
+      lbImg.alt = a.querySelector('img').alt;
+      lbCap.textContent = a.parentNode.querySelector('figcaption').textContent;
+      lb.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+    function closePhoto() { lb.hidden = true; document.body.style.overflow = ''; }
+    links.forEach(function (a, i) { a.addEventListener('click', function (e) { e.preventDefault(); openPhoto(i); }); });
+    lb.querySelector('.lb-close').addEventListener('click', closePhoto);
+    lb.querySelector('.lb-prev').addEventListener('click', function () { openPhoto(cur - 1); });
+    lb.querySelector('.lb-next').addEventListener('click', function () { openPhoto(cur + 1); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) closePhoto(); });
+    document.addEventListener('keydown', function (e) {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') closePhoto();
+      if (e.key === 'ArrowLeft') openPhoto(cur - 1);
+      if (e.key === 'ArrowRight') openPhoto(cur + 1);
+    });
+  </script>
+</body>
+</html>

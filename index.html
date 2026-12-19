@@ -1,316 +1,349 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ngô Tùng Sơn, PhD</title>
-  <meta name="description" content="Ngô Tùng Sơn, PhD – Faculty of Information Assurance">
+  <title>Ngo Tung Son, PhD</title>
+  <meta name="description" content="Ngo Tung Son, PhD – Lecturer, Faculty of Information Assurance, FPT University, Hanoi Campus">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg: #f7f6f2;
-      --card: #ffffff;
-      --ink: #1c2230;
-      --muted: #5d6474;
-      --line: #e4e2da;
-      --accent: #1f4e79;
-      --accent-soft: #e8eef5;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #11151c;
-        --card: #181d26;
-        --ink: #e7e9ee;
-        --muted: #9aa2b1;
-        --line: #2a313d;
-        --accent: #7fb0e0;
-        --accent-soft: #1d2a3a;
-      }
-    }
+    :root { --ink: #111; --muted: #666; --line: #e3e3e3; --bg: #fff; }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
     body {
-      margin: 0;
+      margin: 0; background: var(--bg); color: var(--ink);
       font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
+      line-height: 1.6; -webkit-font-smoothing: antialiased;
     }
+    a { color: inherit; }
     .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
 
-    header.top {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 20px 0;
-    }
-    .brand { font-family: "Lora", serif; font-weight: 600; letter-spacing: .02em; }
-    nav { display: flex; gap: 20px; align-items: center; font-size: 14px; }
-    nav a { color: var(--muted); text-decoration: none; }
-    nav a:hover { color: var(--accent); }
-    .lang {
-      border: 1px solid var(--line); background: var(--card); color: var(--ink);
-      border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer;
-    }
-    .lang:hover { border-color: var(--accent); }
+    header { padding: 56px 0 28px; display: flex; align-items: center; gap: 28px; }
+    .avatar { flex: none; width: 132px; height: 132px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
+    h1 { font-size: clamp(30px, 5vw, 40px); font-weight: 700; line-height: 1.15; margin: 0 0 6px; letter-spacing: -.01em; }
+    h1 .deg { font-weight: 400; color: var(--muted); }
+    .role { font-size: 16px; margin: 0; }
 
-    .hero {
-      display: grid; grid-template-columns: 150px 1fr; gap: 36px; align-items: center;
-      padding: 56px 0 48px;
+    .tabs { position: sticky; top: 0; z-index: 5; background: var(--bg); display: flex; gap: 28px; border-bottom: 1px solid var(--line); }
+    .tabs button {
+      font: inherit; font-size: 15px; background: none; border: 0; color: var(--muted);
+      padding: 14px 0 12px; border-bottom: 2px solid transparent; margin-bottom: -1px; cursor: pointer;
     }
-    .avatar {
-      width: 150px; height: 150px; border-radius: 50%;
-      background: linear-gradient(145deg, var(--accent), #3b7bb5);
-      color: #fff; display: grid; place-items: center;
-      font-family: "Lora", serif; font-size: 52px; font-weight: 600; letter-spacing: .02em;
-      box-shadow: 0 10px 30px rgba(31, 78, 121, .22);
-      overflow: hidden;
-    }
-    .avatar img { width: 100%; height: 100%; object-fit: cover; }
-    h1 {
-      font-family: "Lora", serif; font-weight: 600;
-      font-size: clamp(30px, 5vw, 42px); line-height: 1.15; margin: 0 0 8px;
-    }
-    h1 .deg { color: var(--muted); font-weight: 500; }
-    .role {
-      display: inline-block; background: var(--accent-soft); color: var(--accent);
-      font-weight: 500; font-size: 15px; padding: 5px 14px; border-radius: 999px; margin-bottom: 16px;
-    }
-    .lead { color: var(--muted); margin: 0; max-width: 560px; }
+    .tabs button:hover { color: var(--ink); }
+    .tabs button[aria-selected="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
 
-    section { padding: 44px 0; border-bottom: 1px solid var(--line); }
-    section:last-of-type { border-bottom: 0; }
-    h2 {
-      font-family: "Lora", serif; font-weight: 600; font-size: 22px;
-      margin: 0 0 20px; display: flex; align-items: center; gap: 12px;
-    }
-    h2::before { content: ""; width: 22px; height: 3px; background: var(--accent); border-radius: 2px; }
-    p { margin: 0 0 14px; }
+    main { padding: 36px 0 24px; min-height: 60vh; }
+    [role="tabpanel"][hidden] { display: none; }
 
-    .pubs { border-top: 1px solid var(--line); }
-    .pubs-note { color: var(--muted); font-size: 14px; }
-    .pubs-note a, .pubs a.t { color: var(--accent); text-decoration: none; }
-    .pubs-note a:hover, .pubs a.t:hover { text-decoration: underline; }
-    .years {
-      position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px;
-      padding: 12px 0; margin-bottom: 8px; background: var(--bg);
+    /* About me */
+    #about h2 {
+      font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em;
+      margin: 36px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--ink);
     }
-    .years a {
-      font-size: 13px; color: var(--muted); text-decoration: none;
-      border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 3px 11px;
-    }
-    .years a:hover { color: var(--accent); border-color: var(--accent); }
-    .year { scroll-margin-top: 64px; margin-top: 22px; }
-    .year h3 {
-      font-family: "Lora", serif; font-size: 20px; font-weight: 600; margin: 0 0 6px;
-      padding-bottom: 6px; border-bottom: 1px solid var(--line);
-    }
-    .year h3 span { font-family: "Be Vietnam Pro", sans-serif; font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 6px; }
-    .year ol { list-style: none; margin: 0; padding: 0; }
-    .year li { padding: 12px 0; border-bottom: 1px dashed var(--line); }
-    .year li:last-child { border-bottom: 0; }
-    .pubs a.t { font-weight: 500; line-height: 1.45; }
-    .pubs .a { font-size: 14px; color: var(--muted); margin-top: 3px; }
-    .pubs .a strong { color: var(--ink); font-weight: 600; }
-    .pubs .v { font-size: 13.5px; color: var(--muted); font-style: italic; }
+    #about h2:first-child { margin-top: 0; }
+    .info { display: grid; grid-template-columns: 120px 1fr; gap: 8px 24px; margin: 0; }
+    .info dt { color: var(--muted); }
+    .info dd { margin: 0; }
+    .info a { text-decoration: none; border-bottom: 1px solid var(--line); }
+    .info a:hover { border-bottom-color: var(--ink); }
+    .interests { margin: 0; padding-left: 1.2em; }
+    .interests li { padding: 2px 0; }
+    .cv { list-style: none; margin: 0; padding: 0; }
+    .cv li { display: grid; grid-template-columns: 170px 1fr; gap: 24px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .cv li:last-child { border-bottom: 0; }
+    .cv .when { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .cv .what b { font-weight: 600; }
+    .cv .what span { display: block; color: var(--muted); }
 
-    footer { color: var(--muted); font-size: 13px; padding: 28px 0 40px; text-align: center; }
+    /* Publications */
+    #publications h3 { font-size: 20px; font-weight: 700; margin: 32px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); }
+    #publications h3:first-child { margin-top: 0; }
+    .refs { margin: 0; padding-left: 1.2em; font-size: 15px; list-style: disc; }
+    .refs li { padding: 6px 0; }
+    .refs li::marker { color: var(--ink); }
+    .refs strong { font-weight: 700; }
 
-    [data-lang-en] { display: none; }
-    html[lang="en"] [data-lang-vi] { display: none; }
-    html[lang="en"] [data-lang-en] { display: revert; }
+    /* Photos */
+    .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 24px; }
+    .gallery figure { margin: 0; }
+    .gallery a { display: block; overflow: hidden; background: #f2f2f2; }
+    .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition: opacity .2s; }
+    .gallery a:hover img { opacity: .85; }
+    .gallery figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+    .lightbox {
+      position: fixed; inset: 0; z-index: 20; background: rgba(0, 0, 0, .92);
+      display: flex; align-items: center; justify-content: center; padding: 24px 64px;
+    }
+    .lightbox[hidden] { display: none; }
+    .lightbox figure { margin: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; }
+    .lightbox img { max-width: 100%; max-height: calc(100vh - 110px); object-fit: contain; }
+    .lightbox figcaption { color: #ddd; font-size: 14px; margin-top: 12px; text-align: center; max-width: 760px; }
+    .lightbox button { position: absolute; background: none; border: 0; color: #fff; font: 300 44px/1 system-ui, sans-serif; cursor: pointer; padding: 8px 14px; opacity: .8; }
+    .lightbox button:hover { opacity: 1; }
+    .lb-close { top: 10px; right: 12px; }
+    .lb-prev { left: 8px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 8px; top: 50%; transform: translateY(-50%); }
+
+    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; padding: 24px 0 40px; }
 
     @media (max-width: 640px) {
-      nav a { display: none; }
-      .hero { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 20px; padding-top: 32px; }
-      .lead { margin: 0 auto; }
+      header { padding-top: 32px; flex-direction: column; align-items: flex-start; gap: 18px; }
+      .avatar { width: 104px; height: 104px; }
+      .info { grid-template-columns: 1fr; gap: 0; }
+      .info dd { margin-bottom: 10px; }
+      .cv li { grid-template-columns: 1fr; gap: 0; }
+      .refs { font-size: 14px; }
+      .gallery { grid-template-columns: 1fr; gap: 24px; }
+      .lightbox { padding: 16px 8px; }
+      .lb-prev, .lb-next { top: auto; bottom: 8px; transform: none; }
     }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="top">
-      <div class="brand">NTS</div>
-      <nav>
-        <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
-      </nav>
+    <header>
+      <img class="avatar" src="avatar.jpg" alt="Ngo Tung Son" width="132" height="132">
+      <div>
+        <h1>Ngo Tung Son<span class="deg">, PhD</span></h1>
+        <p class="role">Lecturer, Faculty of Information Assurance, FPT University, Hanoi Campus</p>
+      </div>
     </header>
 
-    <div class="hero">
-      <!-- Để dùng ảnh thật: thay "NS" bằng <img src="photo.jpg" alt="Ngô Tùng Sơn"> -->
-      <div class="avatar" aria-hidden="true">NS</div>
-      <div>
-        <h1>Ngô Tùng Sơn<span class="deg">, PhD</span></h1>
-        <div class="role">Faculty of Information Assurance</div>
-        <p class="lead">
-          <span data-lang-vi>Giảng viên, Khoa An toàn Thông tin. Quan tâm đến giảng dạy và nghiên cứu trong lĩnh vực đảm bảo an toàn thông tin và an ninh mạng.</span>
-          <span data-lang-en>Lecturer, Faculty of Information Assurance, with a focus on teaching and research in information assurance and cybersecurity.</span>
-        </p>
-      </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="tab-about" aria-controls="about" data-tab="about">About me</button>
+      <button role="tab" id="tab-publications" aria-controls="publications" data-tab="publications">Publications</button>
+      <button role="tab" id="tab-photos" aria-controls="photos" data-tab="photos">Photos</button>
+    </nav>
+
+    <main>
+      <section role="tabpanel" id="about" aria-labelledby="tab-about">
+        <h2>Affiliation &amp; Contact</h2>
+        <dl class="info">
+          <dt>Position</dt>
+          <dd>Lecturer in Information Technology, Faculty of Information Assurance, FPT University, Hanoi Campus</dd>
+          <dt>Laboratory</dt>
+          <dd>Information Assurance Laboratory (Lab-IA), FPT University, Hanoi Campus</dd>
+          <dt>Office</dt>
+          <dd>Room 101, Delta Building, FPT University, Hanoi Campus</dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:sonn69@fe.edu.vn">sonn69@fe.edu.vn</a> &nbsp;·&nbsp; <a href="mailto:sonnt5@fpt.edu.vn">sonnt5@fpt.edu.vn</a></dd>
+        </dl>
+
+        <h2>Research Interests</h2>
+        <ul class="interests">
+          <li>Intelligent and Adaptive Systems</li>
+          <li>Agentic AI Applications</li>
+          <li>Application Security and AI Security</li>
+        </ul>
+
+        <h2>Professional Experience</h2>
+        <ul class="cv">
+          <li><span class="when">Jun 2015 – Present</span><span class="what"><b>Lecturer in Information Technology</b><span>FPT University, Hanoi Campus, Vietnam</span></span></li>
+          <li><span class="when">Jan 2023 – Jun 2025</span><span class="what"><b>General Manager</b><span>KIS Vietnam, Hanoi, Vietnam</span></span></li>
+          <li><span class="when">Jun 2015 – Dec 2017</span><span class="what"><b>Co-founder &amp; Chief Technology Officer</b><span>Hung Vuong Technology, Hanoi, Vietnam</span></span></li>
+          <li><span class="when">Oct 2014 – May 2015</span><span class="what"><b>R&amp;D Engineer</b><span>Panasonic R&amp;D Vietnam, Hanoi, Vietnam</span></span></li>
+          <li><span class="when">Sep 2013 – Oct 2014</span><span class="what"><b>R&amp;D Engineer</b><span>Laboratory of Theoretical and Applied Computer Science (LITA), University of Lorraine, France</span></span></li>
+          <li><span class="when">Jan 2012 – Mar 2013</span><span class="what"><b>Solution Architecture Engineer</b><span>Harvey Nash Vietnam, Vietnam</span></span></li>
+          <li><span class="when">Jan 2010 – Jan 2012</span><span class="what"><b>Software Developer</b><span>VTC Online, Vietnam</span></span></li>
+          <li><span class="when">Jul 2008 – Dec 2009</span><span class="what"><b>Software Developer</b><span>FPT Software, Vietnam</span></span></li>
+        </ul>
+      </section>
+
+      <section role="tabpanel" id="publications" aria-labelledby="tab-publications" hidden>
+        <h3>2026</h3>
+        <ul class="refs">
+          <li>A. N. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, and M. D. Hoang, “UAV-supported ambient backscatter communication with IRS-assisted MEC and uplink NOMA for IoT networks: performance analysis and optimization,” <i>Telecommunication Systems</i>, vol. 89, no. 4, Art. no. 159, 2026.</li>
+          <li>C. P. Le, T. Q. Huynh, T. H. G. Vu, <strong>T. S. Ngo</strong>, and S. K. T. Nguyen, “A systematic survey of Nash equilibrium variants and their solution methods and applications in multi-agent problems,” <i>Discover Computing</i>, vol. 29, no. 1, Art. no. 686, 2026.</li>
+          <li>M. P. Trong, <strong>T. S. Ngo</strong>, V. T. Giang, B. H. Viet, L. N. Hai, and D. T. Tung, “A process-centric review of large language models in graphical user interface testing: architectures, lifecycle impact, and challenges,” <i>PeerJ Computer Science</i>, vol. 12, Art. no. e3695, 2026.</li>
+          <li>C. D. Bui, H. H. Nguyen, T. Q. Ngo, H. K. Vu-Thi, C. H. Nguyen, D. V. Nguyen, and <strong>T. S. Ngo</strong>, “A systematic survey of LLM-based text-to-SQL: methodologies, security vulnerabilities, and future challenges,” <i>PeerJ Computer Science</i>, vol. 12, Art. no. e3773, 2026.</li>
+          <li>M. P. Trong, <strong>T. S. Ngo</strong>, V. T. Giang, B. H. Viet, and D. T. Tung, “A Business Process-Centric Approach for LLM-Driven Functional Test Generation,” <i>IEEE Access</i>, 2026.</li>
+          <li><strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, and M. D. Hoang, “Backscatter Communication and NOMA in UAV-Assisted MEC IoT Networks,” in <i>ICT for Intelligent Systems: Proc. ICTIS 2025, vol. 8</i>, 2026, p. 313.</li>
+          <li>A. N. Nguyen, G. H. Nguyen, K. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, M. D. Hoang, T. D. Trinh, T. A. Hoang, and C. So-In, “On the performance and optimization of energy-efficient secrecy computation offloading for multiantenna UAV-enabled NOMA-MEC with aerial friendly jamming,” <i>IEEE Open Journal of the Communications Society</i>, 2026.</li>
+        </ul>
+        <h3>2025</h3>
+        <ul class="refs">
+          <li>A. N. Nguyen, M. D. Hoang, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, T. D. Trinh, T. A. Hoang, and H. D. Le, “Offloading Performance for UAV-Assisted MEC with RSMA-Enabled Ambient Backscatter Communication in IoT Network,” in <i>Proc. International Conference on Information Technology and Intelligence</i>, 2025, pp. 78–89.</li>
+          <li>A. N. Nguyen, H. D. Le, A. D. Le, V. K. Nguyen, N. A. Bui, <strong>T. S. Ngo</strong>, M. D. Hoang, and P. C. Le, “BackCom and NOMA in UAV-Assisted MEC IoT Networks: Outage Offloading Probability,” in <i>Proc. International Conference on Computational Technologies for Research in Data Analytics</i> (Lecture Notes in Networks and Systems), 2025, pp. 309–320.</li>
+          <li>A. N. Nguyen, D. C. Hoang, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, M. D. Hoang, T. D. Trinh, and C. So-In, “Secure task offloading and optimization for UAV-assisted NOMA-MEC system with friendly jamming,” <i>Physical Communication</i>, vol. 72, Art. no. 102707, 2025.</li>
+          <li>G. H. Nguyen, A. N. Nguyen, K. Nguyen, M. S. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, M. D. Hoang, T. D. Trinh, and T. A. Hoang, “Secure Computation Offloading Analysis for WPT-enabled UAV-assisted MEC Incorporating NOMA with Friendly Jammer in IoT Networks,” <i>Telecommunication Systems</i>, vol. 88, no. 3, Art. no. 98, 2025.</li>
+          <li>M. S. Nguyen, A. N. Nguyen, <strong>T. S. Ngo</strong>, P. C. Le, N. A. Bui, M. D. Hoang, and T. D. Trinh, “A NOMA-MEC and SC/MRC Enabled Framework in UAV-Relayed Networks: Performance Offloading Analysis,” in <i>Proc. International Conference on Computing and Communication Networks</i>, 2025, pp. 138–148.</li>
+          <li>G. H. Nguyen, A. N. Nguyen, <strong>T. S. Ngo</strong>, P. C. Le, N. A. Bui, M. D. Hoang, and T. D. Trinh, “UAV-Enabled Wireless Power Transfer Cooperative NOMA-Based MEC in IoT Networks with Imperfect CSI and SIC,” in <i>Proc. International Conference on Computing and Communication Networks</i>, 2025, pp. 116–124.</li>
+          <li>A. N. Nguyen, H. D. Le, G. H. Nguyen, K. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, M. D. Hoang, T. D. Trinh, and T. A. Hoang, “Energy outage analysis for NOMA-based UAV-MEC with Imperfect CSI and SIC in IoT network,” in <i>Computational Intelligence in Engineering Science</i> (Communications in Computer and Information Science), 2025, pp. 306–318.</li>
+          <li>G. H. Nguyen, A. N. Nguyen, <strong>T. S. Ngo</strong>, M. D. Hoang, N. A. Bui, P. C. Le, T. D. Trinh, T. A. Hoang, K. Nguyen, and M. S. Nguyen, “Performance Analysis of Backscatter Communication Under Energy Outage for MEC-Aided UAV-Enabled NOMA in IoT Networks,” in <i>Proc. International Conference on Sustainable Computing</i>, 2025, pp. 569–585.</li>
+          <li>K. Nguyen, G. H. Nguyen, A. N. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, M. D. Hoang, T. D. Trinh, and T. A. Hoang, “Performance Analysis of Rate-Splitting Multiple Access for Enhanced Computation Offloading in UAV-Enabled MEC Within IoT Networks,” in <i>Proc. International Conference on Sustainable Computing</i>, 2025, pp. 283–300.</li>
+          <li>G. H. Nguyen, A. N. Nguyen, K. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, M. D. Hoang, T. D. Trinh, and T. A. Hoang, “Secrecy Offloading of UAV-Assisted MEC Cooperative Hybrid NOMA-TDMA Framework with Friendly Jammer in IoT Network,” <i>Wireless Personal Communications</i>, vol. 142, no. 1, pp. 237–262, 2025.</li>
+          <li>Q. T. Tran, D. P. Nguyen, T. V. Nguyen, D. M. Dinh, H. L. Vu, A. N. Nguyen, T. A. Hoang, and <strong>T. S. Ngo</strong>, “Enhancing cybersecurity awareness among users and employees: a practical approach,” in <i>Proc. 2025 Joint International Conference on Digital Arts, Media and Technology with ECTI Northern Section Conference on Electrical, Electronics, Computer and Telecommunications Engineering (ECTI DAMT &amp; NCON)</i>, 2025, pp. 617–622.</li>
+          <li>G. H. Nguyen, K. Nguyen, M. T. Luu, A. N. Nguyen, and <strong>T. S. Ngo</strong>, “Automated framework for active directory security and compliance through continuous monitoring and attack path validation,” in <i>Proc. 2025 Joint International Conference on Digital Arts, Media and Technology with ECTI Northern Section Conference on Electrical, Electronics, Computer and Telecommunications Engineering (ECTI DAMT &amp; NCON)</i>, 2025, pp. 287–292.</li>
+        </ul>
+        <h3>2024</h3>
+        <ul class="refs">
+          <li>A. N. Nguyen, G. H. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, and M. D. Hoang, “Secrecy offloading performance analysis for UAV relay-assisted NOMA MEC system,” in <i>Proc. 2024 28th International Computer Science and Engineering Conference (ICSEC)</i>, 2024, pp. 1–6.</li>
+          <li>G. H. Nguyen, A. N. Nguyen, M. S. Nguyen, K. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, and M. D. Hoang, “Secrecy offloading analysis of UAV-assisted NOMA-MEC incorporating WPT in IoT networks,” in <i>Proc. 2024 28th International Computer Science and Engineering Conference (ICSEC)</i>, 2024, pp. 1–6.</li>
+          <li>T. T. T. Thi, H. H. Tran, M. Q. Do, N. N. Nguyen, T. S. Trinh, M. T. Luu, A. N. Nguyen, and <strong>T. S. Ngo</strong>, “Deception-based proactive defense against ransomware in vmware esxi systems,” in <i>Proc. 2024 Asian Conference on Communication and Networks (ASIANComNet)</i>, 2024, pp. 1–6.</li>
+          <li>A. N. Nguyen, G. H. Nguyen, K. Nguyen, M. S. Nguyen, <strong>T. S. Ngo</strong>, M. D. Hoang, T. D. Trinh, and T. A. Hoang, “Performance analysis of UAV relay NOMA-MEC in IoT network: offloading and optimization,” in <i>Proc. 2024 Asian Conference on Communication and Networks (ASIANComNet)</i>, 2024, pp. 1–6.</li>
+          <li>G. H. Nguyen, A. N. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, M. D. Hoang, T. D. Trinh, and M. T. Luu, “Offloading performance for UAV-aided NOMA-MEC with WPT-enabled for IoT networks,” in <i>Proc. 2024 Asian Conference on Communication and Networks (ASIANComNet)</i>, 2024, pp. 1–6.</li>
+          <li>A. N. Nguyen, <strong>T. S. Ngo</strong>, M. D. Hoang, P. C. Le, N. A. Bui, T. D. Trinh, G. H. Nguyen, and M. S. Nguyen, “Secrecy offloading analysis for UAV-assisted NOMA-MEC in IoT networks with imperfect CSI,” in <i>Proc. International Conference on Intelligence of Things</i>, 2024, pp. 349–360.</li>
+          <li>G. H. Nguyen, A. N. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, M. D. Hoang, T. D. Trinh, K. Nguyen, and M. S. Nguyen, “Performance analysis of an UAV-assisted NOMA-based on MEC in IoT network with wireless power transfer,” in <i>Proc. International Conference on Intelligence of Things</i>, 2024, pp. 24–36.</li>
+          <li>T. G. Nguyen, T. N. Nguyen, D. K. Vu, N. L. Bui, V. H. Nguyen, M. T. Luu, A. N. Nguyen, and <strong>T. S. Ngo</strong>, “Detecting fileless malware on windows with att&amp;ck: A practical approach,” in <i>Proc. 2024 International Conference on Electrical, Computer and Energy Technologies (ICECET)</i>, 2024, pp. 1–6.</li>
+          <li>A. N. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, and M. D. Hoang, “Secrecy offloading analysis of NOMA-based UAV-aided MEC in IoT networks with imperfect CSI and SIC,” <i>EAI Endorsed Transactions on Scalable Information Systems</i>, vol. 12, no. 1, pp. 1–10, 2024.</li>
+        </ul>
+        <h3>2023</h3>
+        <ul class="refs">
+          <li>A. N. Nguyen, <strong>T. S. Ngo</strong>, N. A. Bui, P. C. Le, and G. H. Nguyen, “UAV-aided uplink NOMA based on MEC in IoT networks: Secrecy offloading and Optimization,” in <i>Proc. International Conference on Safety and Security in IoT</i>, 2023, pp. 131–146.</li>
+          <li><strong>T. S. Ngo</strong>, T. T. N. Ha, J. B. Jaafar, B. N. Anh, and T. T. Giang, “Some metaheuristics for tourist trip design problem,” in <i>Proc. 2023 IEEE Symposium on Industrial Electronics &amp; Applications (ISIEA)</i>, 2023, pp. 1–10.</li>
+          <li>H. Q. Thang, V. T. H. Giang, <strong>T. S. Ngo</strong>, and B. N. Anh, “Teaching assignment based on NASH equilibrium and genetic algorithm,” in <i>Proc. 2023 IEEE symposium on industrial electronics &amp; applications (ISIEA)</i>, 2023, pp. 1–7.</li>
+          <li>B. N. Anh, N. H. Giang, N. Q. Hai, T. N. Minh, <strong>T. S. Ngo</strong>, and B. D. Chien, “An university student dropout detector based on academic data,” in <i>Proc. 2023 IEEE Symposium on Industrial Electronics &amp; Applications (ISIEA)</i>, 2023, pp. 1–8.</li>
+          <li>B. D. Trung, <strong>T. S. Ngo</strong>, N. D. Tung, K. A. Son, B. N. Anh, and P. T. Lam, “Educational data mining: A systematic review on the applications of classical methods and deep learning until 2022,” in <i>Proc. 2023 IEEE Symposium on Industrial Electronics &amp; Applications (ISIEA)</i>, 2023, pp. 1–15.</li>
+          <li>P. V. T. Minh, N. D. D. Viet, <strong>T. S. Ngo</strong>, B. N. Anh, and J. Jaafar, “RelaHash: deep hashing with relative position,” <i>IEEE Access</i>, vol. 11, pp. 30094–30108, 2023.</li>
+        </ul>
+        <h3>2022</h3>
+        <ul class="refs">
+          <li><strong>T. S. Ngo</strong>, J. Jaafar, A. A. Izzatdin, G. T. Tong, and A. N. Bui, “Some metaheuristic algorithms for solving multiple cross-functional team selection problems,” <i>PeerJ Computer Science</i>, Art. no. e1063, 2022.</li>
+          <li>C. T. Nguyen, G. H. Nguyen, L. K. Pham, A. T. D. Nguyen, D. V. D. Nguyen, <strong>T. S. Ngo</strong>, and A. N. Bui, “A deep learning based application for recognition and preventing sensitive image,” in <i>Proc. 10th International Conference on Computer and Communications Management</i>, 2022, pp. 102–108.</li>
+          <li><strong>T. S. Ngo</strong>, J. Jaafar, I. A. Aziz, G. T. Tong, G. H. Nguyen, and A. N. Bui, “Different Approaches of Evolutionary Algorithms to Multiple Objective RCPSP,” in <i>Proc. 7th International Conference on Big Data and Computing</i>, 2022, pp. 58–66.</li>
+          <li><strong>T. S. Ngo</strong>, J. Jaafar, I. A. Aziz, M. U. Aftab, H. G. Nguyen, and N. A. Bui, “Metaheuristic algorithms based on compromise programming for the multi-objective urban shipment problem,” <i>Entropy</i>, vol. 24, no. 3, Art. no. 388, 2022.</li>
+          <li>A. Sultana, W. Begum, R. Saeedi, K. Rahman, M. B. B. Heyat, F. Akhtar, <strong>T. S. Ngo</strong>, and H. Ullah, “Experimental and Computational Approaches for the Classification and Correlation of Temperament (Mizaj) and Uterine Dystemperament (Su’-I-Mizaj Al-Rahim) in Abnormal Vaginal Discharge (Sayalan Al-Rahim) Based on Clinical Analysis Using Support Vector Machine,” <i>Complexity</i>, vol. 2022, no. 1, Art. no. 5718501, 2022.</li>
+        </ul>
+        <h3>2021</h3>
+        <ul class="refs">
+          <li><strong>T. S. Ngo</strong>, J. Jaafar, T. V. Doan, D. P. Lac, and A. N. Bui, “The effectiveness of reference point selection methods for compromise programming in multi-criteria learning path search algorithm,” in <i>Proc. 2021 4th International Conference on Information Management and Management Science</i>, 2021, pp. 296–302.</li>
+          <li><strong>T. S. Ngo</strong>, J. Jaafar, I. A. Aziz, and G. H. Nguyen, “Introduction to a compromise programming based method for complex scheduling and planning problems,” in <i>Proc. 2021 4th International Conference on Information Management and Management Science</i>, 2021, pp. 265–272.</li>
+          <li><strong>T. S. Ngo</strong>, J. Jaafar, I. A. Aziz, B. N. Anh, H. D. Binh, and M. U. Aftab, “A Compromise Programming to Task Assignment Problem in Software Development Project,” <i>CMC-Computers, Materials &amp; Continua</i>, vol. 69, no. 3, pp. 3429–3444, 2021.</li>
+          <li><strong>T. S. Ngo</strong>, J. B. Jaafar, I. A. Aziz, G. H. Nguyen, and A. N. Bui, “Genetic Algorithm for Solving Multi-Objective Optimization in Examination Timetabling Problem,” <i>International Journal of Emerging Technologies in Learning (iJET)</i>, vol. 16, no. 11, pp. 4–24, 2021.</li>
+          <li>M. U. Aftab, A. Oluwasanmi, A. Alharbi, O. Sohaib, X. Nie, Z. Qin, and <strong>T. S. Ngo</strong>, “Secure and dynamic access control for the Internet of Things (IoT) based traffic system,” <i>PeerJ Computer Science</i>, 2021.</li>
+          <li><strong>T. S. Ngo</strong>, J. Jaafar, I. A. Aziz, and B. N. Anh, “Meta-Heuristic Algorithms for Learning Path Recommender at MOOC,” <i>IEEE Access</i>, vol. 9, pp. 59093–59107, 2021.</li>
+          <li>V. T. Dat, P. Q. Huy, N. D. Tra, T. H. Anh, B. N. Anh, and <strong>T. S. Ngo</strong>, “A deep learning based implementation for self-driving car,” in <i>Proc. 2021 10th International Conference on Software and Computer Applications</i>, 2021, pp. 279–287.</li>
+          <li><strong>T. S. Ngo</strong>, J. Jaafar, N. H. Giang, and B. N. Anh, “A Genetic Algorithm for Multi-Objective Optimization in Complex Course Timetabling,” in <i>Proc. 2021 10th International Conference on Software and Computer Applications</i>, 2021, pp. 229–237.</li>
+          <li><strong>T. S. Ngo</strong>, J. Jaafar, I. A. Aziz, and B. N. Anh, “A compromise programming for multi-objective task assignment problem,” <i>Computers</i>, vol. 10, no. 2, Art. no. 15, 2021.</li>
+          <li>A. Oluwasanmi, M. U. Aftab, Z. Qin, <strong>T. S. Ngo</strong>, T. V. Doan, S. B. Nguyen, and S. H. Nguyen, “Transfer learning and semisupervised adversarial detection and classification of COVID‐19 in CT images,” <i>Complexity</i>, vol. 2021, no. 1, Art. no. 6680455, 2021.</li>
+          <li>A. Oluwasammi, M. U. Aftab, Z. Qin, <strong>T. S. Ngo</strong>, T. V. Doan, S. B. Nguyen, S. H. Nguyen, and G. H. Nguyen, “Features to text: a comprehensive survey of deep learning on semantic segmentation and image captioning,” <i>Complexity</i>, vol. 2021, no. 1, Art. no. 5538927, 2021.</li>
+        </ul>
+        <h3>2020</h3>
+        <ul class="refs">
+          <li><strong>T. S. Ngo</strong>, B. N. Anh, K. Q. Tuan, N. B. Son, N. H. Son, and J. Jaafar, “An analysis of the effectiveness of emergency distance learning under COVID-19,” in <i>Proc. 2020 International Conference on Control, Robotics and Intelligent System</i>, 2020, pp. 136–143.</li>
+          <li>P. N. Hai, N. M. Tien, H. T. Hieu, P. Q. Chung, N. T. Son, P. N. Ha, and <strong>T. S. Ngo</strong>, “An empirical research on the effectiveness of different LSTM architectures on vietnamese stock market,” in <i>Proc. 2020 International Conference on Control, Robotics and Intelligent System</i>, 2020, pp. 144–149.</li>
+          <li><strong>T. S. Ngo</strong>, N. A. Bui, and J. Jafreezal, “A Decision Support Tool for Multi-Objectives Teaching Assignment Problem,” <i>Preprints</i>, 2020.</li>
+          <li>S. N. Tran, <strong>T. S. Ngo</strong>, Q. Zhang, and M. Karunanithi, “Mixed-dependency models for multi-resident activity recognition in smart homes,” <i>Multimedia Tools and Applications</i>, vol. 79, no. 31, pp. 23445–23460, 2020.</li>
+          <li><strong>T. S. Ngo</strong>, “Some Algorithms to Solve a Bi-Objectives Problem for Team Selection,” <i>Applied Sciences</i>, vol. 10, no. 8, Art. no. 2700, 2020.</li>
+          <li><strong>T. S. Ngo</strong>, B. N. Anh, T. Q. Ban, L. P. Chi, B. D. Chien, D. X. Hoa, L. V. Thanh, T. Q. Huy, L. D. Duy, and M. H. R. Khan, “Implementing CCTV-based attendance taking support system using deep face recognition: A case study at FPT polytechnic college,” <i>Symmetry</i>, vol. 12, no. 2, Art. no. 307, 2020.</li>
+          <li>L. D. Duy, N. T. Anh, <strong>T. S. Ngo</strong>, N. V. Tung, N. B. Duong, and M. H. R. Khan, “Deep learning in semantic segmentation of rust in images,” in <i>Proc. 2020 9th International Conference on Software and Computer Applications</i>, 2020.</li>
+          <li>M. U. Aftab, Y. Munir, A. Oluwasanmi, Z. Qin, M. H. Aziz, <strong>T. S. Ngo</strong>, and V. D. Tran, “A hybrid access control model with dynamic COI for secure localization of satellite and IoT-based vehicles,” <i>IEEE Access</i>, vol. 8, pp. 24196–24208, 2020.</li>
+          <li>G. N. Pham, <strong>T. S. Ngo</strong>, A. N. Bui, B. Q. Tran, T. V. Dinh, and S. H. Lee, “Edges of interpolating tetrahedron based encryption algorithm for 3D printing model,” <i>Journal of Advances in Information Technology</i>, vol. 11, no. 2, pp. 84–90, 2020.</li>
+        </ul>
+        <h3>2019</h3>
+        <ul class="refs">
+          <li>G. N. Pham, <strong>T. S. Ngo</strong>, A. N. Bui, D. V. Tran, S. H. Lee, and K. R. Kwon, “Vector map random encryption algorithm based on multi-scale simplification and Gaussian distribution,” <i>Applied Sciences</i>, vol. 9, no. 22, Art. no. 4889, 2019.</li>
+          <li>S. N. Tran, D. Nguyen, <strong>T. S. Ngo</strong>, X. S. Vu, L. Hoang, and Q. Zhang, “On multi-resident activity recognition in ambient smart-homes,” <i>Artificial Intelligence Review</i>, pp. 1–17, 2019.</li>
+          <li>B. N. Anh, <strong>T. S. Ngo</strong>, P. T. Lam, L. P. Chi, N. H. Tuan, N. C. Dat, N. H. Trung, M. U. Aftab, and T. V. Dinh, “A Computer-Vision Based Application for Student Behavior Monitoring in Classroom,” <i>Applied Sciences</i>, vol. 9, no. 22, Art. no. 4729, 2019.</li>
+          <li>M. U. Aftab, Z. Qin, K. Hussain, Z. Jamali, <strong>T. S. Ngo</strong>, N. V. Nam, and T. V. Dinh, “Negative authorization by implementing negative attributes in attribute-based access control model for internet of medical things,” in <i>Proc. 2019 15th International Conference on Semantics, Knowledge and Grids (SKG)</i>, 2019, pp. 167–174.</li>
+          <li>M. U. Aftab, Z. Qin, N. W. Hundera, O. Ariyo, Zakria, and <strong>T. S. Ngo</strong>, “Permission-Based Separation of Duty in Dynamic Role-Based Access Control Model,” <i>Symmetry</i>, 2019.</li>
+          <li>S. N. Tran and <strong>T. S. Ngo</strong>, “Probabilistic approaches for music similarity using restricted Boltzmann machines,” <i>Neural Computing and Applications</i>, pp. 1–10, 2019.</li>
+          <li>T. Q. Ban, B. N. Anh, and <strong>T. S. Ngo</strong>, “Survey of Hyperledger Blockchain Frameworks: Case Study in FPT University's Cryptocurrency Wallets,” in <i>Proc. 2019 8th International Conference on Software and Computer Applications</i>, 2019, pp. 472–480.</li>
+          <li><strong>T. S. Ngo</strong>, L. P. Chi, and P. T. Lam, “Combination of Facial Recognition and Interaction with Academic Portal in Automatic Attendance System,” in <i>Proc. 2019 8th International Conference on Software and Computer Applications</i>, 2019, pp. 299–305.</li>
+          <li>N. T. Duy, T. T. Thuy, L. T. Chung, and <strong>T. S. Ngo</strong>, “DC programming and DCA for Secure Guarantee with Null Space Beamforming in Two-Way Relay Networks,” in <i>Proc. 2019 8th International Conference on Software and Computer Applications</i>, 2019, pp. 529–532.</li>
+          <li><strong>T. S. Ngo</strong>, B. N. Anh, and T. T. Thuy, “DCA-Based Algorithm for Cross-Functional Team Selection,” in <i>Proc. 2019 8th International Conference on Software and Computer Applications</i>, 2019, pp. 125–129.</li>
+          <li>T. T. Thuy, N. V. Nam, and <strong>T. S. Ngo</strong>, “DC Programming and DCA for Power Minimization Problem in Multi-User Beamforming Networks,” in <i>Proc. 2019 8th International Conference on Software and Computer Applications</i>, 2019, pp. 564–568.</li>
+          <li>T. P. Quang, K. H. T. Thi, B. T. Ngoc, T. P. Dinh, T. B. Thanh, H. A. N. Thi, <strong>T. S. Ngo</strong>, et al., “The ecology and saponins of Vietnamese ginseng–Panax vietnamensis var. fuscidiscus in north Vietnam,” <i>Asian J. Agric. Biol.</i>, vol. 7, pp. 334–343, 2019.</li>
+        </ul>
+        <h3>2018</h3>
+        <ul class="refs">
+          <li>S. N. Tran, Q. Zhang, A. Nguyen, X. S. Vu, and <strong>T. S. Ngo</strong>, “Improving Recurrent Neural Networks with Predictive Propagation for Sequence Labelling,” in <i>Neural Information Processing: 25th International Conference, ICONIP 2018</i> (Lecture Notes in Computer Science), 2018, pp. 452–462.</li>
+          <li>M. A. Hossin, M. Shil, V. Thanh, and <strong>T. S. Ngo</strong>, “An adjustable window-based FIR filter and its application in audio signal de-noising,” in <i>Proc. 2018 3rd International Conference on Robotics and Automation Engineering (ICRAE)</i>, 2018, pp. 248–252.</li>
+          <li><strong>T. S. Ngo</strong>, D. X. Hoa, and V. Thanh, “Learning Sparse Representation from Multiple-source Data for Relative Similarity in Music,” in <i>Proc. 2018 International Conference on Computational Intelligence and Intelligent Systems</i>, 2018, pp. 1–4.</li>
+          <li><strong>T. S. Ngo</strong>, L. V. Thanh, T. Q. Ban, D. X. Hoa, and B. N. Anh, “An Analyze on Effectiveness of Candlestick Reversal Patterns for Vietnamese Stock Market,” in <i>Proc. 2018 International Conference on Information Management &amp; Management Science</i>, 2018, pp. 89–93.</li>
+          <li><strong>T. S. Ngo</strong>, T. B. Duong, B. N. Anh, and L. V. Thanh, “A Decision Support Tool for Cross-Functional Team Selection: Case Study in ACM-ICPC Team Selection,” in <i>Proc. 2018 International Conference on Information Management &amp; Management Science</i>, 2018, pp. 133–138.</li>
+        </ul>
+        <h3>2017</h3>
+        <ul class="refs">
+          <li><strong>T. S. Ngo</strong>, D. H. Dat, N. Q. Trung, and B. N. Anh, “Combination of Dimensionality Reduction and User Clustering for Collaborative-Filtering,” in <i>Proc. 2017 International Conference on Computer Science and Artificial Intelligence</i>, 2017, pp. 125–130.</li>
+          <li><strong>T. S. Ngo</strong> and B. N. Anh, “Smoke Detection Algorithm for Outdoor Environment Based on Image Processing,” <i>International Journal of Computer Science and Software Engineering</i>, vol. 6, no. 8, Art. no. 186, 2017.</li>
+          <li><strong>T. S. Ngo</strong>, B. N. Anh, T. Q. Ban, and T. B. Duong, “A method to construct automatic object bounding-box estimation system using 3D cameras,” <i>International Journal of Science and Research (IJSR)</i>, vol. 6, no. 7, pp. 961–965, 2017.</li>
+        </ul>
+        <h3>2016</h3>
+        <ul class="refs">
+          <li>V. N. Dinh, M. V. Ho, V. C. Nguyen, <strong>T. S. Ngo</strong>, and E. Charles, “The Analyzes of Network-on-Chip Architectures Based on NOXIM Simulator,” in <i>Advances in Information and Communication Technology</i> (Advances in Intelligent Systems and Computing), 2016, pp. 603–611.</li>
+        </ul>
+      </section>
+
+      <section role="tabpanel" id="photos" aria-labelledby="tab-photos" hidden>
+        <div class="gallery">
+          <figure><a href="photos/01.webp" data-i="0"><img src="photos/01-thumb.webp" alt="With colleagues at the Information Assurance Laboratory (Lab-IA), FPT University." width="720" height="480" loading="lazy"></a><figcaption>With colleagues at the Information Assurance Laboratory (Lab-IA), FPT University.</figcaption></figure>
+          <figure><a href="photos/02.webp" data-i="1"><img src="photos/02-thumb.webp" alt="With colleagues welcoming the delegation from Military Commercial Joint Stock Bank (MB Bank) to FPT University." width="720" height="480" loading="lazy"></a><figcaption>With colleagues welcoming the delegation from Military Commercial Joint Stock Bank (MB Bank) to FPT University.</figcaption></figure>
+          <figure><a href="photos/03.webp" data-i="2"><img src="photos/03-thumb.webp" alt="Training session for FPT University students." width="720" height="480" loading="lazy"></a><figcaption>Training session for FPT University students.</figcaption></figure>
+          <figure><a href="photos/04.webp" data-i="3"><img src="photos/04-thumb.webp" alt="Meeting with Japanese journalists to share insights on IT education in Vietnam." width="720" height="480" loading="lazy"></a><figcaption>Meeting with Japanese journalists to share insights on IT education in Vietnam.</figcaption></figure>
+          <figure><a href="photos/05.webp" data-i="4"><img src="photos/05-thumb.webp" alt="Research orientation session for Information Assurance students." width="720" height="480" loading="lazy"></a><figcaption>Research orientation session for Information Assurance students.</figcaption></figure>
+          <figure><a href="photos/06.webp" data-i="5"><img src="photos/06-thumb.webp" alt="Meeting and working with experts from the Quantum AI &amp; Cybersecurity Institute (QACI), FPT Corporation." width="720" height="480" loading="lazy"></a><figcaption>Meeting and working with experts from the Quantum AI &amp; Cybersecurity Institute (QACI), FPT Corporation.</figcaption></figure>
+          <figure><a href="photos/07.webp" data-i="6"><img src="photos/07-thumb.webp" alt="With a group of students after their graduation thesis defense." width="720" height="480" loading="lazy"></a><figcaption>With a group of students after their graduation thesis defense.</figcaption></figure>
+          <figure><a href="photos/08.webp" data-i="7"><img src="photos/08-thumb.webp" alt="Talk on Shift-Left Security in the Software Development Life Cycle (SDLC)." width="720" height="480" loading="lazy"></a><figcaption>Talk on Shift-Left Security in the Software Development Life Cycle (SDLC).</figcaption></figure>
+          <figure><a href="photos/09.webp" data-i="8"><img src="photos/09-thumb.webp" alt="Presenting a joint project carried out with DENSO Vietnam." width="720" height="480" loading="lazy"></a><figcaption>Presenting a joint project carried out with DENSO Vietnam.</figcaption></figure>
+          <figure><a href="photos/10.webp" data-i="9"><img src="photos/10-thumb.webp" alt="Discussing AI applications with the management team of DENSO Vietnam." width="720" height="480" loading="lazy"></a><figcaption>Discussing AI applications with the management team of DENSO Vietnam.</figcaption></figure>
+          <figure><a href="photos/11.webp" data-i="10"><img src="photos/11-thumb.webp" alt="Talk on Agentic AI for FPT University students." width="720" height="480" loading="lazy"></a><figcaption>Talk on Agentic AI for FPT University students.</figcaption></figure>
+          <figure><a href="photos/12.webp" data-i="11"><img src="photos/12-thumb.webp" alt="Trekking the Tà Năng – Phan Dũng trail." width="720" height="480" loading="lazy"></a><figcaption>Trekking the Tà Năng – Phan Dũng trail.</figcaption></figure>
+          <figure><a href="photos/13.webp" data-i="12"><img src="photos/13-thumb.webp" alt="Training customs and forest ranger officers of Vietnam on using and deploying AI applications." width="720" height="480" loading="lazy"></a><figcaption>Training customs and forest ranger officers of Vietnam on using and deploying AI applications.</figcaption></figure>
+          <figure><a href="photos/14.webp" data-i="13"><img src="photos/14-thumb.webp" alt="Training members of the Hai Phong City Youth Union on AI applications and information security awareness." width="720" height="480" loading="lazy"></a><figcaption>Training members of the Hai Phong City Youth Union on AI applications and information security awareness.</figcaption></figure>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lb-close" type="button" aria-label="Close">×</button>
+      <button class="lb-prev" type="button" aria-label="Previous photo">‹</button>
+      <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+      <button class="lb-next" type="button" aria-label="Next photo">›</button>
     </div>
 
-    <!-- PUBS:START -->
-    <section id="publications" class="pubs">
-      <h2><span data-lang-vi>Công bố khoa học</span><span data-lang-en>Publications</span></h2>
-      <p class="pubs-note"><span data-lang-vi>82 công bố, sắp xếp theo năm gần nhất. Nguồn:</span><span data-lang-en>82 publications, newest first. Source:</span> <a href="https://scholar.google.com/citations?user=HUFV96EAAAAJ" target="_blank" rel="noopener">Google Scholar</a></p>
-      <nav class="years" aria-label="Years"><a href="#y2026">2026</a><a href="#y2025">2025</a><a href="#y2024">2024</a><a href="#y2023">2023</a><a href="#y2022">2022</a><a href="#y2021">2021</a><a href="#y2020">2020</a><a href="#y2019">2019</a><a href="#y2018">2018</a><a href="#y2017">2017</a><a href="#y2016">2016</a></nav>
-      <div class="year" id="y2026">
-        <h3>2026 <span>7</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:WbkHhVStYXYC" target="_blank" rel="noopener">UAV-supported ambient backscatter communication with IRS-assisted MEC and uplink NOMA for IoT networks: performance analysis and optimization</a><div class="a">AN Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang</div><div class="v">Telecommunication Systems 89 (4), 159</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:u9iWguZQMMsC" target="_blank" rel="noopener">A systematic survey of Nash equilibrium variants and their solution methods and applications in multi-agent problems</a><div class="a">CP Le, TQ Huynh, THG Vu, <strong>ST Ngo</strong>, SKT Nguyen</div><div class="v">Discover Computing 29 (1), 686</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:SP6oXDckpogC" target="_blank" rel="noopener">A process-centric review of large language models in graphical user interface testing: architectures, lifecycle impact, and challenges</a><div class="a">MP Trong, <strong>NT Son</strong>, VT Giang, BH Viet, LN Hai, DT Tung</div><div class="v">PeerJ Computer Science 12, e3695</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:uWQEDVKXjbEC" target="_blank" rel="noopener">A systematic survey of LLM-based text-to-SQL: methodologies, security vulnerabilities, and future challenges</a><div class="a">CD Bui, HH Nguyen, TQ Ngo, HK Vu-Thi, CH Nguyen, D Van Nguyen, ...</div><div class="v">PeerJ Computer Science 12, e3773</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:nb7KW1ujOQ8C" target="_blank" rel="noopener">A Business Process-Centric Approach for LLM-Driven Functional Test Generation</a><div class="a">MP Trong, <strong>NT Son</strong>, VT Giang, BH Viet, DT Tung</div><div class="v">IEEE Access</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:b0M2c_1WBrUC" target="_blank" rel="noopener">Backscatter Communication and NOMA in UAV-Assisted MEC IoT Networks</a><div class="a"><strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang</div><div class="v">ICT for Intelligent Systems: Proceedings of ICTIS 2025, Volume 8, 313</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:NhqRSupF_l8C" target="_blank" rel="noopener">On the performance and optimization of energy-efficient secrecy computation offloading for multiantenna UAV-enabled NOMA-MEC with aerial friendly jamming</a><div class="a">AN Nguyen, GH Nguyen, K Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang, ...</div><div class="v">IEEE Open Journal of the Communications Society</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2025">
-        <h3>2025 <span>12</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:Tiz5es2fbqcC" target="_blank" rel="noopener">Offloading Performance for UAV-Assisted MEC with RSMA-Enabled Ambient Backscatter Communication in IoT Network</a><div class="a">AN Nguyen, MD Hoang, <strong>TS Ngo</strong>, NA Bui, PC Le, TD Trinh, TA Hoang, ...</div><div class="v">International Conference on Information Technology and Intelligence, 78-89</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:p2g8aNsByqUC" target="_blank" rel="noopener">BackCom and NOMA in UAV-Assisted MEC IoT Networks: Outage Offloading Probability</a><div class="a">AN Nguyen, HD Le, AD Le, VK Nguyen, NA Bui, <strong>TS Ngo</strong>, MD Hoang, ...</div><div class="v">International Conference on Computational Technologies for Research in Data …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:fPk4N6BV_jEC" target="_blank" rel="noopener">Secure task offloading and optimization for UAV-assisted NOMA-MEC system with friendly jamming</a><div class="a">AN Nguyen, DC Hoang, <strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang, TD Trinh, ...</div><div class="v">Physical Communication 72, 102707</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:4OULZ7Gr8RgC" target="_blank" rel="noopener">Secure Computation Offloading Analysis for WPT-enabled UAV-assisted MEC Incorporating NOMA with Friendly Jammer in IoT Networks: G.-H. Nguyen et al.</a><div class="a">GH Nguyen, AN Nguyen, K Nguyen, MS Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, ...</div><div class="v">Telecommunication Systems 88 (3), 98</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:UxriW0iASnsC" target="_blank" rel="noopener">A NOMA-MEC and SC/MRC Enabled Framework in UAV-Relayed Networks: Performance Offloading Analysis</a><div class="a">MS Nguyen, AN Nguyen, <strong>TS Ngo</strong>, PC Le, NA Bui, MD Hoang, TD Trinh</div><div class="v">International Conference on Computing and Communication Networks, 138-148</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:KxtntwgDAa4C" target="_blank" rel="noopener">UAV-Enabled Wireless Power Transfer Cooperative NOMA-Based MEC in IoT Networks with Imperfect CSI and SIC</a><div class="a">GH Nguyen, AN Nguyen, <strong>TS Ngo</strong>, PC Le, NA Bui, MD Hoang, TD Trinh</div><div class="v">International Conference on Computing and Communication Networks, 116-124</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:dfsIfKJdRG4C" target="_blank" rel="noopener">Energy outage analysis for NOMA-based UAV-MEC with Imperfect CSI and SIC in IoT network</a><div class="a">AN Nguyen, HD Le, GH Nguyen, K Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, ...</div><div class="v">International Conference on Computational Intelligence in Engineering …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:P5F9QuxV20EC" target="_blank" rel="noopener">Performance Analysis of Backscatter Communication Under Energy Outage for MEC-Aided UAV-Enabled NOMA in IoT Networks</a><div class="a">GH Nguyen, AN Nguyen, <strong>TS Ngo</strong>, MD Hoang, NA Bui, PC Le, TD Trinh, ...</div><div class="v">International Conference on Sustainable Computing, 569-585</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:1sJd4Hv_s6UC" target="_blank" rel="noopener">Performance Analysis of Rate-Splitting Multiple Access for Enhanced Computation Offloading in UAV-Enabled MEC Within IoT Networks</a><div class="a">K Nguyen, GH Nguyen, AN Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang, ...</div><div class="v">International Conference on Sustainable Computing, 283-300</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:cFHS6HbyZ2cC" target="_blank" rel="noopener">Secrecy Offloading of UAV-Assisted MEC Cooperative Hybrid NOMA-TDMA Framework with Friendly Jammer in IoT Network: G.-H. Nguyen et al.</a><div class="a">GH Nguyen, AN Nguyen, K Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang, ...</div><div class="v">Wireless Personal Communications 142 (1), 237-262</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:zA6iFVUQeVQC" target="_blank" rel="noopener">Enhancing cybersecurity awareness among users and employees: a practical approach</a><div class="a">QT Tran, DP Nguyen, TV Nguyen, DM Dinh, HL Vu, AN Nguyen, ...</div><div class="v">2025 Joint International Conference on Digital Arts, Media and Technology …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:rO6llkc54NcC" target="_blank" rel="noopener">Automated framework for active directory security and compliance through continuous monitoring and attack path validation</a><div class="a">GH Nguyen, K Nguyen, MT Luu, AN Nguyen, <strong>TS Ngo</strong></div><div class="v">2025 Joint International Conference on Digital Arts, Media and Technology …</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2024">
-        <h3>2024 <span>9</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:ldfaerwXgEUC" target="_blank" rel="noopener">Secrecy offloading performance analysis for UAV relay-assisted NOMA MEC system</a><div class="a">AN Nguyen, GH Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang</div><div class="v">2024 28th International Computer Science and Engineering Conference (ICSEC), 1-6</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:2P1L_qKh6hAC" target="_blank" rel="noopener">Secrecy offloading analysis of UAV-assisted NOMA-MEC incorporating WPT in IoT networks</a><div class="a">GH Nguyen, AN Nguyen, MS Nguyen, K Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, ...</div><div class="v">2024 28th International Computer Science and Engineering Conference (ICSEC), 1-6</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:3s1wT3WcHBgC" target="_blank" rel="noopener">Deception-based proactive defense against ransomware in vmware esxi systems</a><div class="a">TTT Thi, HH Tran, MQ Do, NN Nguyen, TS Trinh, MT Luu, AN Nguyen, ...</div><div class="v">2024 Asian Conference on Communication and Networks (ASIANComNet), 1-6</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:ZHo1McVdvXMC" target="_blank" rel="noopener">Performance analysis of UAV relay NOMA-MEC in IoT network: offloading and optimization</a><div class="a">AN Nguyen, GH Nguyen, K Nguyen, MS Nguyen, <strong>TS Ngo</strong>, MD Hoang, ...</div><div class="v">2024 Asian Conference on Communication and Networks (ASIANComNet), 1-6</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:SeFeTyx0c_EC" target="_blank" rel="noopener">Offloading performance for UAV-aided NOMA-MEC with WPT-enabled for IoT networks</a><div class="a">GH Nguyen, AN Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang, TD Trinh, ...</div><div class="v">2024 Asian Conference on Communication and Networks (ASIANComNet), 1-6</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:HoB7MX3m0LUC" target="_blank" rel="noopener">Secrecy offloading analysis for UAV-assisted NOMA-MEC in IoT networks with imperfect CSI</a><div class="a">AN Nguyen, <strong>TS Ngo</strong>, MD Hoang, PC Le, NA Bui, TD Trinh, GH Nguyen, ...</div><div class="v">International Conference on Intelligence of Things, 349-360</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:M05iB0D1s5AC" target="_blank" rel="noopener">Performance analysis of an UAV-assisted NOMA-based on MEC in IoT network with wireless power transfer</a><div class="a">GH Nguyen, AN Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang, TD Trinh, ...</div><div class="v">International Conference on Intelligence of Things, 24-36</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:70eg2SAEIzsC" target="_blank" rel="noopener">Detecting fileless malware on windows with att&amp;ck: A practical approach</a><div class="a">TG Nguyen, TN Nguyen, DK Vu, NL Bui, VH Nguyen, MT Luu, AN Nguyen, ...</div><div class="v">2024 International Conference on Electrical, Computer and Energy …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:35N4QoGY0k4C" target="_blank" rel="noopener">Secrecy offloading analysis of NOMA-based UAV-aided MEC in IoT networks with imperfect CSI and SIC</a><div class="a">AN Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, MD Hoang</div><div class="v">EAI Endorsed Transactions on Scalable Information Systems 12 (1), 1-10</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2023">
-        <h3>2023 <span>7</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:RYcK_YlVTxYC" target="_blank" rel="noopener">UAV-aided uplink NOMA based on MEC in IoT networks: Secrecy offloading and Optimization</a><div class="a">AN Nguyen, <strong>TS Ngo</strong>, NA Bui, PC Le, GH Nguyen</div><div class="v">International Conference on Safety and Security in IoT, 131-146</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:OU6Ihb5iCvQC" target="_blank" rel="noopener">&quot; PrEP4U&quot;: how edutainment, student outreach and multisector engagement are helping youth in Vietnam access HIV prevention and sexual healthcare</a><div class="a">TT Tran, TM Le, TLV Tran, TK Cao, MCH Vu, KE Green, D Nguyen, ...</div><div class="v">JOURNAL OF THE INTERNATIONAL AIDS SOCIETY 26</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:J_g5lzvAfSwC" target="_blank" rel="noopener">Some metaheuristics for tourist trip design problem</a><div class="a"><strong>NT Son</strong>, TTN Ha, JB Jaafar, BN Anh, TT Giang</div><div class="v">2023 IEEE Symposium on Industrial Electronics &amp; Applications (ISIEA), 1-10</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:NaGl4SEjCO4C" target="_blank" rel="noopener">Teaching assignment based on NASH equilibrium and genetic algorithm</a><div class="a">HQ Thang, VTH Giang, <strong>NT Son</strong>, BN Anh</div><div class="v">2023 IEEE symposium on industrial electronics &amp; applications (ISIEA), 1-7</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:RGFaLdJalmkC" target="_blank" rel="noopener">An university student dropout detector based on academic data</a><div class="a">BN Anh, NH Giang, NQ Hai, TN Minh, <strong>NT Son</strong>, BD Chien</div><div class="v">2023 IEEE Symposium on Industrial Electronics &amp; Applications (ISIEA), 1-8</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:ns9cj8rnVeAC" target="_blank" rel="noopener">Educational data mining: A systematic review on the applications of classical methods and deep learning until 2022</a><div class="a">BD Trung, <strong>NT Son</strong>, ND Tung, KA Son, BN Anh, PT Lam</div><div class="v">2023 IEEE Symposium on Industrial Electronics &amp; Applications (ISIEA), 1-15</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:BqipwSGYUEgC" target="_blank" rel="noopener">RelaHash: deep hashing with relative position</a><div class="a">PVT Minh, NDD Viet, <strong>NT Son</strong>, BN Anh, J Jaafar</div><div class="v">IEEE Access 11, 30094-30108</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2022">
-        <h3>2022 <span>5</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:JV2RwH3_ST0C" target="_blank" rel="noopener">Some metaheuristic algorithms for solving multiple cross-functional team selection problems</a><div class="a"><strong>ST Ngo</strong>, J Jaafar, AA Izzatdin, GT Tong, AN Bui</div><div class="v">PeerJ Computer Science, e1063</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:YFjsv_pBGBYC" target="_blank" rel="noopener">A deep learning based application for recognition and preventing sensitive image</a><div class="a">CT Nguyen, GH Nguyen, LK Pham, ATD Nguyen, DVD Nguyen, <strong>ST Ngo</strong>, ...</div><div class="v">Proceedings of the 10th International Conference on Computer and …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:hMod-77fHWUC" target="_blank" rel="noopener">Different Approaches of Evolutionary Algorithms to Multiple Objective RCPSP</a><div class="a"><strong>ST Ngo</strong>, J Jaafar, IA Aziz, GT Tong, GH Nguyen, AN Bui</div><div class="v">Proceedings of the 7th International Conference on Big Data and Computing, 58-66</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:M3NEmzRMIkIC" target="_blank" rel="noopener">Metaheuristic algorithms based on compromise programming for the multi-objective urban shipment problem</a><div class="a"><strong>TS Ngo</strong>, J Jaafar, IA Aziz, MU Aftab, HG Nguyen, NA Bui</div><div class="v">Entropy 24 (3), 388</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:NMxIlDl6LWMC" target="_blank" rel="noopener">Experimental and Computational Approaches for the Classification and Correlation of Temperament (Mizaj) and Uterine Dystemperament (Su’-I-Mizaj Al-Rahim) in Abnormal …</a><div class="a">A Sultana, W Begum, R Saeedi, K Rahman, MB Bin Heyat, F Akhtar, ...</div><div class="v">Complexity 2022 (1), 5718501</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2021">
-        <h3>2021 <span>11</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:TFP_iSt0sucC" target="_blank" rel="noopener">The effectiveness of reference point selection methods for compromise programming in multi-criteria learning path search algorithm</a><div class="a">S Tung Ngo, J Jaafar, T Van Doan, D Phan Lac, A Ngoc Bui</div><div class="v">Proceedings of the 4th International Conference on Information Management …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:bEWYMUwI8FkC" target="_blank" rel="noopener">Introduction to a compromise programming based method for complex scheduling and planning problems</a><div class="a">S Tung Ngo, J Jaafar, I Abdul Aziz, G Hoang Nguyen</div><div class="v">Proceedings of the 4th International Conference on Information Management …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:iH-uZ7U-co4C" target="_blank" rel="noopener">A Compromise Programming to Task Assignment Problem in Software Development Project</a><div class="a"><strong>NT Son</strong>, J Jaafar, IA Aziz, BN Anh, HD Binh, MU Aftab</div><div class="v">CMC-COMPUTERS MATERIALS &amp; CONTINUA 69 (3), 3429-3444</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:_Qo2XoVZTnwC" target="_blank" rel="noopener">Genetic Algorithm for Solving Multi-Objective Optimization in Examination Timetabling Problem</a><div class="a"><strong>ST Ngo</strong>, JB Jaafar, IA Aziz, GH Nguyen, AN Bui</div><div class="v">International Journal of Emerging Technologies in Learning (iJET) 16 (11), 4-24</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:e5wmG9Sq2KIC" target="_blank" rel="noopener">Secure and dynamic access control for the Internet of Things (IoT) based traffic system</a><div class="a">NST Aftab MU, Oluwasanmi A, Alharbi A, Sohaib O, Nie X, Qin Z</div><div class="v">PeerJ Computer Science</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:R3hNpaxXUhUC" target="_blank" rel="noopener">Meta-Heuristic Algorithms for Learning Path Recommender at MOOC</a><div class="a"><strong>NT Son</strong>, J Jaafar, IA Aziz, BN Anh</div><div class="v">IEEE Access 9, 59093 - 59107</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:j3f4tGmQtD8C" target="_blank" rel="noopener">A deep learning based implementation for self-driving car</a><div class="a">V Thanh Dat, P Quang Huy, N Dinh Tra, T Hai Anh, B Ngoc Anh, ...</div><div class="v">Proceedings of the 2021 10th International Conference on Software and …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:4JMBOYKVnBMC" target="_blank" rel="noopener">A Genetic Algorithm for Multi-Objective Optimization in Complex Course Timetabling</a><div class="a"><strong>NT Son</strong>, J Jaafar, NH Giang, BN Anh</div><div class="v">ICSCA 2021: 2021 10th International Conference on Software and Computer …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:mB3voiENLucC" target="_blank" rel="noopener">A compromise programming for multi-objective task assignment problem</a><div class="a"><strong>ST Ngo</strong>, J Jaafar, IA Aziz, BN Anh</div><div class="v">Computers 10 (2), 15</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:TQgYirikUcIC" target="_blank" rel="noopener">Transfer learning and semisupervised adversarial detection and classification of COVID‐19 in CT images</a><div class="a">A Oluwasanmi, MU Aftab, Z Qin, <strong>ST Ngo</strong>, TV Doan, SB Nguyen, ...</div><div class="v">Complexity 2021 (1), 6680455</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:HDshCWvjkbEC" target="_blank" rel="noopener">Features to text: a comprehensive survey of deep learning on semantic segmentation and image captioning</a><div class="a">A Oluwasammi, MU Aftab, Z Qin, <strong>ST Ngo</strong>, TV Doan, SB Nguyen, ...</div><div class="v">Complexity 2021 (1), 5538927</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2020">
-        <h3>2020 <span>10</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:-f6ydRqryjwC" target="_blank" rel="noopener">An analysis of the effectiveness of emergency distance learning under COVID-19</a><div class="a"><strong>N Tung Son</strong>, B Ngoc Anh, K Quoc Tuan, N Ba Son, N Hoang Son, J Jaafar</div><div class="v">Proceedings of the 2020 1st International Conference on Control, Robotics …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:hC7cP41nSMkC" target="_blank" rel="noopener">An empirical research on the effectiveness of different LSTM architectures on vietnamese stock market</a><div class="a">P Ngoc Hai, N Manh Tien, H Trung Hieu, P Quoc Chung, N Thanh Son, ...</div><div class="v">Proceedings of the 2020 1st International Conference on Control, Robotics …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:_xSYboBqXhAC" target="_blank" rel="noopener">Withdrawn: A Multi-Objective Optimization for Resource-Constrained Project Schedule Problem</a><div class="a"><strong>TS Ngo</strong>, J Jaafar</div><div class="v">Preprints</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:9ZlFYXVOiuMC" target="_blank" rel="noopener">A Decision Support Tool for Multi-Objectives Teaching Assignment Problem</a><div class="a"><strong>TS Ngo</strong>, NA Bui, J Jafreezal</div><div class="v">Preprints</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:QIV2ME_5wuYC" target="_blank" rel="noopener">Mixed-dependency models for multi-resident activity recognition in smart homes</a><div class="a">SN Tran, <strong>TS Ngo</strong>, Q Zhang, M Karunanithi</div><div class="v">Multimedia Tools and Applications 79 (31), 23445-23460</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:mVmsd5A6BfQC" target="_blank" rel="noopener">Some Algorithms to Solve a Bi-Objectives Problem for Team Selection</a><div class="a"><strong>NT Son</strong></div><div class="v">Applied Sciences 10 (8), 2700</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:4TOpqqG69KYC" target="_blank" rel="noopener">Implementing CCTV-based attendance taking support system using deep face recognition: A case study at FPT polytechnic college</a><div class="a"><strong>NT Son</strong>, BN Anh, TQ Ban, LP Chi, BD Chien, DX Hoa, LV Thanh, TQ Huy, ...</div><div class="v">Symmetry 12 (2), 307</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:aqlVkmm33-oC" target="_blank" rel="noopener">Deep learning in semantic segmentation of rust in images</a><div class="a">LD Duy, NT Anh, <strong>NT Son</strong>, NV Tung, NB Duong, MHR Khan</div><div class="v">Proceedings of the 2020 9th International Conference on Software and …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:YOwf2qJgpHMC" target="_blank" rel="noopener">A hybrid access control model with dynamic COI for secure localization of satellite and IoT-based vehicles</a><div class="a">MU Aftab, Y Munir, A Oluwasanmi, Z Qin, MH Aziz, <strong>NT Son</strong>, VD Tran</div><div class="v">IEEE access 8, 24196-24208</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:4DMP91E08xMC" target="_blank" rel="noopener">Edges of interpolating tetrahedron based encryption algorithm for 3D printing model</a><div class="a">P Giao N, <strong>NT Son</strong>, AN Bui, BQ Tran, TV Dinh, SH Lee</div><div class="v">Journal of advances in information technology 11 (2), 84-90</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2019">
-        <h3>2019 <span>12</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:ULOm3_A8WrAC" target="_blank" rel="noopener">Vector map random encryption algorithm based on multi-scale simplification and Gaussian distribution</a><div class="a">GN Pham, <strong>ST Ngo</strong>, AN Bui, DV Tran, SH Lee, KR Kwon</div><div class="v">Applied Sciences 9 (22), 4889</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:Zph67rFs4hoC" target="_blank" rel="noopener">On multi-resident activity recognition in ambient smart-homes</a><div class="a">MK Son N. Tran, Dung Nguyen, <strong>Tung-Son Ngo</strong>, Xuan-Son Vu, Long Hoang, Qing Zhang</div><div class="v">Artificial Intelligence Review, 1-17</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:KlAtU1dfN6UC" target="_blank" rel="noopener">A Computer-Vision Based Application for Student Behavior Monitoring in Classroom</a><div class="a">TVD Bui Ngoc Anh,<strong>Ngo Tung Son</strong> ,Phan Truong Lam, Le Phuong Chi, Nguyen Huu ...</div><div class="v">Applied Sciences 9 (22), 4729</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:M3ejUd6NZC8C" target="_blank" rel="noopener">Negative authorization by implementing negative attributes in attribute-based access control model for internet of medical things</a><div class="a">MU Aftab, Z Qin, K Hussain, Z Jamali, <strong>NT Son</strong>, N Van Nam, T Van Dinh</div><div class="v">2019 15th International Conference on Semantics, Knowledge and Grids (SKG …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:hqOjcs7Dif8C" target="_blank" rel="noopener">Permission-Based Separation of Duty in Dynamic Role-Based Access Control Model</a><div class="a">DTV Aftab MU, Qin Z, Hundera NW, Ariyo O, Zakria, Son NT</div><div class="v">Symmetry</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:UebtZRa9Y70C" target="_blank" rel="noopener">Probabilistic approaches for music similarity using restricted Boltzmann machines</a><div class="a">AAG Son N. Tran, <strong>Son Ngo</strong></div><div class="v">Neural Computing and Applications, 1–10</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:3fE2CSJIrl8C" target="_blank" rel="noopener">Survey of Hyperledger Blockchain Frameworks: Case Study in FPT University&#x27;s Cryptocurrency Wallets</a><div class="a">TVD Tran Quy Ban, Bui Ngoc Anh, <strong>Ngo Tung Son</strong></div><div class="v">ICSCA &#x27;19 Proceedings of the 2019 8th International Conference on Software …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:MXK_kJrjxJIC" target="_blank" rel="noopener">Combination of Facial Recognition and Interaction with Academic Portal in Automatic Attendance System</a><div class="a">TVD <strong>Ngo TUng Son</strong>, Le Phuong Chi, Phan Truong Lam</div><div class="v">ICSCA &#x27;19 Proceedings of the 2019 8th International Conference on Software …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:8k81kl-MbHgC" target="_blank" rel="noopener">DC programming and DCA for Secure Guarantee with Null Space Beamforming in Two-Way Relay Networks</a><div class="a">TVD Nguyen The Duy, Tran Thi Thuy, Luong Thuy Chung, <strong>Ngo Tung Son</strong></div><div class="v">ICSCA &#x27;19 Proceedings of the 2019 8th International Conference on Software …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:5nxA0vEk-isC" target="_blank" rel="noopener">DCA-Based Algorithm for Cross-Functional Team Selection</a><div class="a">TVD <strong>Ngo Tung Son</strong>, Bui Ngoc Anh, Tran Thi thuy</div><div class="v">ICSCA &#x27;19 Proceedings of the 2019 8th International Conference on Software …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:0EnyYjriUFMC" target="_blank" rel="noopener">DC Programming and DCA for Power Minimization Problem in Multi-User Beamforming Networks</a><div class="a">TVD Tran Thi Thuy, Nguyen Van Nam, <strong>Ngo Tung Son</strong></div><div class="v">ICSCA &#x27;19 Proceedings of the 2019 8th International Conference on Software …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:XiSMed-E-HIC" target="_blank" rel="noopener">The ecology and saponins of Vietnamese ginseng–Panax vietnamensis var. fuscidiscus in north Vietnam</a><div class="a">TP Quang, KHT Thi, BT Ngoc, TP Dinh, TB Thanh, HAN Thi, <strong>NT Son</strong>, ...</div><div class="v">Asian J Agric Biol 7, 334-343</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2018">
-        <h3>2018 <span>5</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:_FxGoFyzp5QC" target="_blank" rel="noopener">Improving Recurrent Neural Networks with Predictive Propagation for Sequence Labelling</a><div class="a">SN Son N Tran, Qing Zhang, Anthony Nguyen, Xuan-Son Vu</div><div class="v">Neural Information Processing 25th International Conference, ICONIP 2018 …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:roLk4NBRz8UC" target="_blank" rel="noopener">An adjustable window-based FIR filter and its application in audio signal de-noising</a><div class="a">MA Hossin, M Shil, V Thanh, <strong>NT Son</strong></div><div class="v">2018 3rd International Conference on Robotics and Automation Engineering …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:Se3iqnhoufwC" target="_blank" rel="noopener">Learning Sparse Representation from Multiple-source Data for Relative Similarity in Music</a><div class="a"><strong>Ngo Tung Son</strong>, Duong Xuan Hoa, Vu Thanh</div><div class="v">2018 International Conference on Computational Intelligence and Intelligent …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:Y0pCki6q_DkC" target="_blank" rel="noopener">An Analyze on Effectiveness of Candlestick Reversal Patterns for Vietnamese Stock Market</a><div class="a"><strong>NT Son</strong>, LV Thanh, TQ Ban, DX Hoa, BN Anh</div><div class="v">IMMS &#x27;18 Proceedings of the 2018 International Conference on Information …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:Tyk-4Ss8FVUC" target="_blank" rel="noopener">A Decision Support Tool for Cross-Functional Team Selection: Case Study in ACM-ICPC Team Selection</a><div class="a"><strong>NT Son</strong>, TB Duong, BN Anh, LV Thanh</div><div class="v">IMMS &#x27;18 Proceedings of the 2018 International Conference on Information …</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2017">
-        <h3>2017 <span>3</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:eQOLeE2rZwMC" target="_blank" rel="noopener">Combination of Dimensionality Reduction and User Clustering for Collaborative-Filtering</a><div class="a"><strong>NT Son</strong>, DH Dat, NQ Trung, BN Anh</div><div class="v">CSAI 2017: Proceedings of the 2017 International Conference on Computer …</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:bFI3QPDXJZMC" target="_blank" rel="noopener">Smoke Detection Algorithm for Outdoor Environment Based on Image Processing</a><div class="a"><strong>NT Son</strong>, BN Anh</div><div class="v">International Journal of Computer Science and Software Engineering 6 (8), 186</div></li>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:O3NaXMp0MMsC" target="_blank" rel="noopener">A method to construct automatic object bounding-box estimation system using 3D cameras</a><div class="a"><strong>NT Son</strong>, BN Anh, TQ Ban, TB Duong</div><div class="v">International Journal of Science and Research (IJSR) 6 (7), 961-965</div></li>
-        </ol>
-      </div>
-      <div class="year" id="y2016">
-        <h3>2016 <span>1</span></h3>
-        <ol>
-          <li><a class="t" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=HUFV96EAAAAJ&amp;pagesize=100&amp;sortby=pubdate&amp;citation_for_view=HUFV96EAAAAJ:qjMakFHDy7sC" target="_blank" rel="noopener">The Analyzes of Network-on-Chip Architectures Based on NOXIM Simulator</a><div class="a">VN Dinh, MV Ho, VC Nguyen, <strong>TS Ngo</strong>, E Charles</div><div class="v">International Conference on Advances in Information and Communication …</div></li>
-        </ol>
-      </div>
-    </section>
-    <!-- PUBS:END -->
-
-    <footer>© <span id="year"></span> Ngô Tùng Sơn, PhD</footer>
+    <footer>© <span id="year"></span> Ngo Tung Son</footer>
   </div>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
-    const root = document.documentElement;
-    const btn = document.getElementById('langBtn');
-    function setLang(lang) {
-      root.lang = lang;
-      btn.textContent = lang === 'vi' ? 'EN' : 'VI';
-      try { localStorage.setItem('lang', lang); } catch (e) {}
+
+    // Tabs: the address keeps the open tab (#publications)
+    var buttons = document.querySelectorAll('[role="tab"]');
+    var panels = document.querySelectorAll('[role="tabpanel"]');
+    function show(id, push) {
+      if (id !== 'publications' && id !== 'photos') id = 'about';
+      buttons.forEach(function (b) { var on = b.dataset.tab === id; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; });
+      panels.forEach(function (p) { p.hidden = p.id !== id; });
+      if (push) history.replaceState(null, '', id === 'about' ? location.pathname : '#' + id);
     }
-    let saved = null;
-    try { saved = localStorage.getItem('lang'); } catch (e) {}
-    setLang(saved || 'vi');
-    btn.addEventListener('click', () => setLang(root.lang === 'vi' ? 'en' : 'vi'));
+    buttons.forEach(function (b, i) {
+      b.addEventListener('click', function () { show(b.dataset.tab, true); });
+      b.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        var next = buttons[(i + (e.key === 'ArrowRight' ? 1 : buttons.length - 1)) % buttons.length];
+        next.focus(); show(next.dataset.tab, true);
+      });
+    });
+    window.addEventListener('hashchange', function () { show(location.hash.slice(1), false); });
+    show(location.hash.slice(1), false);
+
+    // Photo viewer
+    var links = Array.prototype.slice.call(document.querySelectorAll('.gallery a'));
+    var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    var cur = 0;
+    function openPhoto(i) {
+      cur = (i + links.length) % links.length;
+      var a = links[cur];
+      lbImg.src = a.getAttribute('href');
+      lbImg.alt = a.querySelector('img').alt;
+      lbCap.textContent = a.parentNode.querySelector('figcaption').textContent;
+      lb.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+    function closePhoto() { lb.hidden = true; document.body.style.overflow = ''; }
+    links.forEach(function (a, i) { a.addEventListener('click', function (e) { e.preventDefault(); openPhoto(i); }); });
+    lb.querySelector('.lb-close').addEventListener('click', closePhoto);
+    lb.querySelector('.lb-prev').addEventListener('click', function () { openPhoto(cur - 1); });
+    lb.querySelector('.lb-next').addEventListener('click', function () { openPhoto(cur + 1); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) closePhoto(); });
+    document.addEventListener('keydown', function (e) {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') closePhoto();
+      if (e.key === 'ArrowLeft') openPhoto(cur - 1);
+      if (e.key === 'ArrowRight') openPhoto(cur + 1);
+    });
   </script>
 </body>
 </html>

@@ -1,0 +1,642 @@
+[
+ {
+  "year": "2026",
+  "title": "UAV-supported ambient backscatter communication with IRS-assisted MEC and uplink NOMA for IoT networks: performance analysis and optimization",
+  "authors": "AN Nguyen, TS Ngo, NA Bui, PC Le, MD Hoang",
+  "venue": "Telecommunication Systems 89 (4), 159",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:WbkHhVStYXYC"
+ },
+ {
+  "year": "2026",
+  "title": "A systematic survey of Nash equilibrium variants and their solution methods and applications in multi-agent problems",
+  "authors": "CP Le, TQ Huynh, THG Vu, ST Ngo, SKT Nguyen",
+  "venue": "Discover Computing 29 (1), 686",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:u9iWguZQMMsC"
+ },
+ {
+  "year": "2026",
+  "title": "A process-centric review of large language models in graphical user interface testing: architectures, lifecycle impact, and challenges",
+  "authors": "MP Trong, NT Son, VT Giang, BH Viet, LN Hai, DT Tung",
+  "venue": "PeerJ Computer Science 12, e3695",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:SP6oXDckpogC"
+ },
+ {
+  "year": "2026",
+  "title": "A systematic survey of LLM-based text-to-SQL: methodologies, security vulnerabilities, and future challenges",
+  "authors": "CD Bui, HH Nguyen, TQ Ngo, HK Vu-Thi, CH Nguyen, D Van Nguyen, ...",
+  "venue": "PeerJ Computer Science 12, e3773",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:uWQEDVKXjbEC"
+ },
+ {
+  "year": "2026",
+  "title": "A Business Process-Centric Approach for LLM-Driven Functional Test Generation",
+  "authors": "MP Trong, NT Son, VT Giang, BH Viet, DT Tung",
+  "venue": "IEEE Access",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:nb7KW1ujOQ8C"
+ },
+ {
+  "year": "2026",
+  "title": "Backscatter Communication and NOMA in UAV-Assisted MEC IoT Networks",
+  "authors": "TS Ngo, NA Bui, PC Le, MD Hoang",
+  "venue": "ICT for Intelligent Systems: Proceedings of ICTIS 2025, Volume 8, 313",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:b0M2c_1WBrUC"
+ },
+ {
+  "year": "2026",
+  "title": "On the performance and optimization of energy-efficient secrecy computation offloading for multiantenna UAV-enabled NOMA-MEC with aerial friendly jamming",
+  "authors": "AN Nguyen, GH Nguyen, K Nguyen, TS Ngo, NA Bui, PC Le, MD Hoang, ...",
+  "venue": "IEEE Open Journal of the Communications Society",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:NhqRSupF_l8C"
+ },
+ {
+  "year": "2025",
+  "title": "Offloading Performance for UAV-Assisted MEC with RSMA-Enabled Ambient Backscatter Communication in IoT Network",
+  "authors": "AN Nguyen, MD Hoang, TS Ngo, NA Bui, PC Le, TD Trinh, TA Hoang, ...",
+  "venue": "International Conference on Information Technology and Intelligence, 78-89",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:Tiz5es2fbqcC"
+ },
+ {
+  "year": "2025",
+  "title": "BackCom and NOMA in UAV-Assisted MEC IoT Networks: Outage Offloading Probability",
+  "authors": "AN Nguyen, HD Le, AD Le, VK Nguyen, NA Bui, TS Ngo, MD Hoang, ...",
+  "venue": "International Conference on Computational Technologies for Research in Data …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:p2g8aNsByqUC"
+ },
+ {
+  "year": "2025",
+  "title": "Secure task offloading and optimization for UAV-assisted NOMA-MEC system with friendly jamming",
+  "authors": "AN Nguyen, DC Hoang, TS Ngo, NA Bui, PC Le, MD Hoang, TD Trinh, ...",
+  "venue": "Physical Communication 72, 102707",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:fPk4N6BV_jEC"
+ },
+ {
+  "year": "2025",
+  "title": "Secure Computation Offloading Analysis for WPT-enabled UAV-assisted MEC Incorporating NOMA with Friendly Jammer in IoT Networks: G.-H. Nguyen et al.",
+  "authors": "GH Nguyen, AN Nguyen, K Nguyen, MS Nguyen, TS Ngo, NA Bui, PC Le, ...",
+  "venue": "Telecommunication Systems 88 (3), 98",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:4OULZ7Gr8RgC"
+ },
+ {
+  "year": "2025",
+  "title": "A NOMA-MEC and SC/MRC Enabled Framework in UAV-Relayed Networks: Performance Offloading Analysis",
+  "authors": "MS Nguyen, AN Nguyen, TS Ngo, PC Le, NA Bui, MD Hoang, TD Trinh",
+  "venue": "International Conference on Computing and Communication Networks, 138-148",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:UxriW0iASnsC"
+ },
+ {
+  "year": "2025",
+  "title": "UAV-Enabled Wireless Power Transfer Cooperative NOMA-Based MEC in IoT Networks with Imperfect CSI and SIC",
+  "authors": "GH Nguyen, AN Nguyen, TS Ngo, PC Le, NA Bui, MD Hoang, TD Trinh",
+  "venue": "International Conference on Computing and Communication Networks, 116-124",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:KxtntwgDAa4C"
+ },
+ {
+  "year": "2025",
+  "title": "Energy outage analysis for NOMA-based UAV-MEC with Imperfect CSI and SIC in IoT network",
+  "authors": "AN Nguyen, HD Le, GH Nguyen, K Nguyen, TS Ngo, NA Bui, PC Le, ...",
+  "venue": "International Conference on Computational Intelligence in Engineering …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:dfsIfKJdRG4C"
+ },
+ {
+  "year": "2025",
+  "title": "Performance Analysis of Backscatter Communication Under Energy Outage for MEC-Aided UAV-Enabled NOMA in IoT Networks",
+  "authors": "GH Nguyen, AN Nguyen, TS Ngo, MD Hoang, NA Bui, PC Le, TD Trinh, ...",
+  "venue": "International Conference on Sustainable Computing, 569-585",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:P5F9QuxV20EC"
+ },
+ {
+  "year": "2025",
+  "title": "Performance Analysis of Rate-Splitting Multiple Access for Enhanced Computation Offloading in UAV-Enabled MEC Within IoT Networks",
+  "authors": "K Nguyen, GH Nguyen, AN Nguyen, TS Ngo, NA Bui, PC Le, MD Hoang, ...",
+  "venue": "International Conference on Sustainable Computing, 283-300",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:1sJd4Hv_s6UC"
+ },
+ {
+  "year": "2025",
+  "title": "Secrecy Offloading of UAV-Assisted MEC Cooperative Hybrid NOMA-TDMA Framework with Friendly Jammer in IoT Network: G.-H. Nguyen et al.",
+  "authors": "GH Nguyen, AN Nguyen, K Nguyen, TS Ngo, NA Bui, PC Le, MD Hoang, ...",
+  "venue": "Wireless Personal Communications 142 (1), 237-262",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:cFHS6HbyZ2cC"
+ },
+ {
+  "year": "2025",
+  "title": "Enhancing cybersecurity awareness among users and employees: a practical approach",
+  "authors": "QT Tran, DP Nguyen, TV Nguyen, DM Dinh, HL Vu, AN Nguyen, ...",
+  "venue": "2025 Joint International Conference on Digital Arts, Media and Technology …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:zA6iFVUQeVQC"
+ },
+ {
+  "year": "2025",
+  "title": "Automated framework for active directory security and compliance through continuous monitoring and attack path validation",
+  "authors": "GH Nguyen, K Nguyen, MT Luu, AN Nguyen, TS Ngo",
+  "venue": "2025 Joint International Conference on Digital Arts, Media and Technology …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:rO6llkc54NcC"
+ },
+ {
+  "year": "2024",
+  "title": "Secrecy offloading performance analysis for UAV relay-assisted NOMA MEC system",
+  "authors": "AN Nguyen, GH Nguyen, TS Ngo, NA Bui, PC Le, MD Hoang",
+  "venue": "2024 28th International Computer Science and Engineering Conference (ICSEC), 1-6",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:ldfaerwXgEUC"
+ },
+ {
+  "year": "2024",
+  "title": "Secrecy offloading analysis of UAV-assisted NOMA-MEC incorporating WPT in IoT networks",
+  "authors": "GH Nguyen, AN Nguyen, MS Nguyen, K Nguyen, TS Ngo, NA Bui, PC Le, ...",
+  "venue": "2024 28th International Computer Science and Engineering Conference (ICSEC), 1-6",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:2P1L_qKh6hAC"
+ },
+ {
+  "year": "2024",
+  "title": "Deception-based proactive defense against ransomware in vmware esxi systems",
+  "authors": "TTT Thi, HH Tran, MQ Do, NN Nguyen, TS Trinh, MT Luu, AN Nguyen, ...",
+  "venue": "2024 Asian Conference on Communication and Networks (ASIANComNet), 1-6",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:3s1wT3WcHBgC"
+ },
+ {
+  "year": "2024",
+  "title": "Performance analysis of UAV relay NOMA-MEC in IoT network: offloading and optimization",
+  "authors": "AN Nguyen, GH Nguyen, K Nguyen, MS Nguyen, TS Ngo, MD Hoang, ...",
+  "venue": "2024 Asian Conference on Communication and Networks (ASIANComNet), 1-6",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:ZHo1McVdvXMC"
+ },
+ {
+  "year": "2024",
+  "title": "Offloading performance for UAV-aided NOMA-MEC with WPT-enabled for IoT networks",
+  "authors": "GH Nguyen, AN Nguyen, TS Ngo, NA Bui, PC Le, MD Hoang, TD Trinh, ...",
+  "venue": "2024 Asian Conference on Communication and Networks (ASIANComNet), 1-6",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:SeFeTyx0c_EC"
+ },
+ {
+  "year": "2024",
+  "title": "Secrecy offloading analysis for UAV-assisted NOMA-MEC in IoT networks with imperfect CSI",
+  "authors": "AN Nguyen, TS Ngo, MD Hoang, PC Le, NA Bui, TD Trinh, GH Nguyen, ...",
+  "venue": "International Conference on Intelligence of Things, 349-360",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:HoB7MX3m0LUC"
+ },
+ {
+  "year": "2024",
+  "title": "Performance analysis of an UAV-assisted NOMA-based on MEC in IoT network with wireless power transfer",
+  "authors": "GH Nguyen, AN Nguyen, TS Ngo, NA Bui, PC Le, MD Hoang, TD Trinh, ...",
+  "venue": "International Conference on Intelligence of Things, 24-36",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:M05iB0D1s5AC"
+ },
+ {
+  "year": "2024",
+  "title": "Detecting fileless malware on windows with att&ck: A practical approach",
+  "authors": "TG Nguyen, TN Nguyen, DK Vu, NL Bui, VH Nguyen, MT Luu, AN Nguyen, ...",
+  "venue": "2024 International Conference on Electrical, Computer and Energy …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:70eg2SAEIzsC"
+ },
+ {
+  "year": "2024",
+  "title": "Secrecy offloading analysis of NOMA-based UAV-aided MEC in IoT networks with imperfect CSI and SIC",
+  "authors": "AN Nguyen, TS Ngo, NA Bui, PC Le, MD Hoang",
+  "venue": "EAI Endorsed Transactions on Scalable Information Systems 12 (1), 1-10",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:35N4QoGY0k4C"
+ },
+ {
+  "year": "2023",
+  "title": "UAV-aided uplink NOMA based on MEC in IoT networks: Secrecy offloading and Optimization",
+  "authors": "AN Nguyen, TS Ngo, NA Bui, PC Le, GH Nguyen",
+  "venue": "International Conference on Safety and Security in IoT, 131-146",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:RYcK_YlVTxYC"
+ },
+ {
+  "year": "2023",
+  "title": "Some metaheuristics for tourist trip design problem",
+  "authors": "NT Son, TTN Ha, JB Jaafar, BN Anh, TT Giang",
+  "venue": "2023 IEEE Symposium on Industrial Electronics & Applications (ISIEA), 1-10",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:J_g5lzvAfSwC"
+ },
+ {
+  "year": "2023",
+  "title": "Teaching assignment based on NASH equilibrium and genetic algorithm",
+  "authors": "HQ Thang, VTH Giang, NT Son, BN Anh",
+  "venue": "2023 IEEE symposium on industrial electronics & applications (ISIEA), 1-7",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:NaGl4SEjCO4C"
+ },
+ {
+  "year": "2023",
+  "title": "An university student dropout detector based on academic data",
+  "authors": "BN Anh, NH Giang, NQ Hai, TN Minh, NT Son, BD Chien",
+  "venue": "2023 IEEE Symposium on Industrial Electronics & Applications (ISIEA), 1-8",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:RGFaLdJalmkC"
+ },
+ {
+  "year": "2023",
+  "title": "Educational data mining: A systematic review on the applications of classical methods and deep learning until 2022",
+  "authors": "BD Trung, NT Son, ND Tung, KA Son, BN Anh, PT Lam",
+  "venue": "2023 IEEE Symposium on Industrial Electronics & Applications (ISIEA), 1-15",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:ns9cj8rnVeAC"
+ },
+ {
+  "year": "2023",
+  "title": "RelaHash: deep hashing with relative position",
+  "authors": "PVT Minh, NDD Viet, NT Son, BN Anh, J Jaafar",
+  "venue": "IEEE Access 11, 30094-30108",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:BqipwSGYUEgC"
+ },
+ {
+  "year": "2022",
+  "title": "Some metaheuristic algorithms for solving multiple cross-functional team selection problems",
+  "authors": "ST Ngo, J Jaafar, AA Izzatdin, GT Tong, AN Bui",
+  "venue": "PeerJ Computer Science, e1063",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:JV2RwH3_ST0C"
+ },
+ {
+  "year": "2022",
+  "title": "A deep learning based application for recognition and preventing sensitive image",
+  "authors": "CT Nguyen, GH Nguyen, LK Pham, ATD Nguyen, DVD Nguyen, ST Ngo, ...",
+  "venue": "Proceedings of the 10th International Conference on Computer and …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:YFjsv_pBGBYC"
+ },
+ {
+  "year": "2022",
+  "title": "Different Approaches of Evolutionary Algorithms to Multiple Objective RCPSP",
+  "authors": "ST Ngo, J Jaafar, IA Aziz, GT Tong, GH Nguyen, AN Bui",
+  "venue": "Proceedings of the 7th International Conference on Big Data and Computing, 58-66",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:hMod-77fHWUC"
+ },
+ {
+  "year": "2022",
+  "title": "Metaheuristic algorithms based on compromise programming for the multi-objective urban shipment problem",
+  "authors": "TS Ngo, J Jaafar, IA Aziz, MU Aftab, HG Nguyen, NA Bui",
+  "venue": "Entropy 24 (3), 388",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:M3NEmzRMIkIC"
+ },
+ {
+  "year": "2022",
+  "title": "Experimental and Computational Approaches for the Classification and Correlation of Temperament (Mizaj) and Uterine Dystemperament (Su’-I-Mizaj Al-Rahim) in Abnormal …",
+  "authors": "A Sultana, W Begum, R Saeedi, K Rahman, MB Bin Heyat, F Akhtar, ...",
+  "venue": "Complexity 2022 (1), 5718501",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:NMxIlDl6LWMC"
+ },
+ {
+  "year": "2021",
+  "title": "The effectiveness of reference point selection methods for compromise programming in multi-criteria learning path search algorithm",
+  "authors": "S Tung Ngo, J Jaafar, T Van Doan, D Phan Lac, A Ngoc Bui",
+  "venue": "Proceedings of the 4th International Conference on Information Management …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:TFP_iSt0sucC"
+ },
+ {
+  "year": "2021",
+  "title": "Introduction to a compromise programming based method for complex scheduling and planning problems",
+  "authors": "S Tung Ngo, J Jaafar, I Abdul Aziz, G Hoang Nguyen",
+  "venue": "Proceedings of the 4th International Conference on Information Management …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:bEWYMUwI8FkC"
+ },
+ {
+  "year": "2021",
+  "title": "A Compromise Programming to Task Assignment Problem in Software Development Project",
+  "authors": "NT Son, J Jaafar, IA Aziz, BN Anh, HD Binh, MU Aftab",
+  "venue": "CMC-COMPUTERS MATERIALS & CONTINUA 69 (3), 3429-3444",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:iH-uZ7U-co4C"
+ },
+ {
+  "year": "2021",
+  "title": "Genetic Algorithm for Solving Multi-Objective Optimization in Examination Timetabling Problem",
+  "authors": "ST Ngo, JB Jaafar, IA Aziz, GH Nguyen, AN Bui",
+  "venue": "International Journal of Emerging Technologies in Learning (iJET) 16 (11), 4-24",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:_Qo2XoVZTnwC"
+ },
+ {
+  "year": "2021",
+  "title": "Secure and dynamic access control for the Internet of Things (IoT) based traffic system",
+  "authors": "NST Aftab MU, Oluwasanmi A, Alharbi A, Sohaib O, Nie X, Qin Z",
+  "venue": "PeerJ Computer Science",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:e5wmG9Sq2KIC"
+ },
+ {
+  "year": "2021",
+  "title": "Meta-Heuristic Algorithms for Learning Path Recommender at MOOC",
+  "authors": "NT Son, J Jaafar, IA Aziz, BN Anh",
+  "venue": "IEEE Access 9, 59093 - 59107",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:R3hNpaxXUhUC"
+ },
+ {
+  "year": "2021",
+  "title": "A deep learning based implementation for self-driving car",
+  "authors": "V Thanh Dat, P Quang Huy, N Dinh Tra, T Hai Anh, B Ngoc Anh, ...",
+  "venue": "Proceedings of the 2021 10th International Conference on Software and …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:j3f4tGmQtD8C"
+ },
+ {
+  "year": "2021",
+  "title": "A Genetic Algorithm for Multi-Objective Optimization in Complex Course Timetabling",
+  "authors": "NT Son, J Jaafar, NH Giang, BN Anh",
+  "venue": "ICSCA 2021: 2021 10th International Conference on Software and Computer …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:4JMBOYKVnBMC"
+ },
+ {
+  "year": "2021",
+  "title": "A compromise programming for multi-objective task assignment problem",
+  "authors": "ST Ngo, J Jaafar, IA Aziz, BN Anh",
+  "venue": "Computers 10 (2), 15",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:mB3voiENLucC"
+ },
+ {
+  "year": "2021",
+  "title": "Transfer learning and semisupervised adversarial detection and classification of COVID‐19 in CT images",
+  "authors": "A Oluwasanmi, MU Aftab, Z Qin, ST Ngo, TV Doan, SB Nguyen, ...",
+  "venue": "Complexity 2021 (1), 6680455",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:TQgYirikUcIC"
+ },
+ {
+  "year": "2021",
+  "title": "Features to text: a comprehensive survey of deep learning on semantic segmentation and image captioning",
+  "authors": "A Oluwasammi, MU Aftab, Z Qin, ST Ngo, TV Doan, SB Nguyen, ...",
+  "venue": "Complexity 2021 (1), 5538927",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:HDshCWvjkbEC"
+ },
+ {
+  "year": "2020",
+  "title": "An analysis of the effectiveness of emergency distance learning under COVID-19",
+  "authors": "N Tung Son, B Ngoc Anh, K Quoc Tuan, N Ba Son, N Hoang Son, J Jaafar",
+  "venue": "Proceedings of the 2020 1st International Conference on Control, Robotics …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:-f6ydRqryjwC"
+ },
+ {
+  "year": "2020",
+  "title": "An empirical research on the effectiveness of different LSTM architectures on vietnamese stock market",
+  "authors": "P Ngoc Hai, N Manh Tien, H Trung Hieu, P Quoc Chung, N Thanh Son, ...",
+  "venue": "Proceedings of the 2020 1st International Conference on Control, Robotics …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:hC7cP41nSMkC"
+ },
+ {
+  "year": "2020",
+  "title": "A Decision Support Tool for Multi-Objectives Teaching Assignment Problem",
+  "authors": "TS Ngo, NA Bui, J Jafreezal",
+  "venue": "Preprints",
+  "type": "other",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:9ZlFYXVOiuMC"
+ },
+ {
+  "year": "2020",
+  "title": "Mixed-dependency models for multi-resident activity recognition in smart homes",
+  "authors": "SN Tran, TS Ngo, Q Zhang, M Karunanithi",
+  "venue": "Multimedia Tools and Applications 79 (31), 23445-23460",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:QIV2ME_5wuYC"
+ },
+ {
+  "year": "2020",
+  "title": "Some Algorithms to Solve a Bi-Objectives Problem for Team Selection",
+  "authors": "NT Son",
+  "venue": "Applied Sciences 10 (8), 2700",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:mVmsd5A6BfQC"
+ },
+ {
+  "year": "2020",
+  "title": "Implementing CCTV-based attendance taking support system using deep face recognition: A case study at FPT polytechnic college",
+  "authors": "NT Son, BN Anh, TQ Ban, LP Chi, BD Chien, DX Hoa, LV Thanh, TQ Huy, ...",
+  "venue": "Symmetry 12 (2), 307",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:4TOpqqG69KYC"
+ },
+ {
+  "year": "2020",
+  "title": "Deep learning in semantic segmentation of rust in images",
+  "authors": "LD Duy, NT Anh, NT Son, NV Tung, NB Duong, MHR Khan",
+  "venue": "Proceedings of the 2020 9th International Conference on Software and …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:aqlVkmm33-oC"
+ },
+ {
+  "year": "2020",
+  "title": "A hybrid access control model with dynamic COI for secure localization of satellite and IoT-based vehicles",
+  "authors": "MU Aftab, Y Munir, A Oluwasanmi, Z Qin, MH Aziz, NT Son, VD Tran",
+  "venue": "IEEE access 8, 24196-24208",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:YOwf2qJgpHMC"
+ },
+ {
+  "year": "2020",
+  "title": "Edges of interpolating tetrahedron based encryption algorithm for 3D printing model",
+  "authors": "P Giao N, NT Son, AN Bui, BQ Tran, TV Dinh, SH Lee",
+  "venue": "Journal of advances in information technology 11 (2), 84-90",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:4DMP91E08xMC"
+ },
+ {
+  "year": "2019",
+  "title": "Vector map random encryption algorithm based on multi-scale simplification and Gaussian distribution",
+  "authors": "GN Pham, ST Ngo, AN Bui, DV Tran, SH Lee, KR Kwon",
+  "venue": "Applied Sciences 9 (22), 4889",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:ULOm3_A8WrAC"
+ },
+ {
+  "year": "2019",
+  "title": "On multi-resident activity recognition in ambient smart-homes",
+  "authors": "MK Son N. Tran, Dung Nguyen, Tung-Son Ngo, Xuan-Son Vu, Long Hoang, Qing Zhang",
+  "venue": "Artificial Intelligence Review, 1-17",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:Zph67rFs4hoC"
+ },
+ {
+  "year": "2019",
+  "title": "A Computer-Vision Based Application for Student Behavior Monitoring in Classroom",
+  "authors": "TVD Bui Ngoc Anh,Ngo Tung Son ,Phan Truong Lam, Le Phuong Chi, Nguyen Huu ...",
+  "venue": "Applied Sciences 9 (22), 4729",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:KlAtU1dfN6UC"
+ },
+ {
+  "year": "2019",
+  "title": "Negative authorization by implementing negative attributes in attribute-based access control model for internet of medical things",
+  "authors": "MU Aftab, Z Qin, K Hussain, Z Jamali, NT Son, N Van Nam, T Van Dinh",
+  "venue": "2019 15th International Conference on Semantics, Knowledge and Grids (SKG …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:M3ejUd6NZC8C"
+ },
+ {
+  "year": "2019",
+  "title": "Permission-Based Separation of Duty in Dynamic Role-Based Access Control Model",
+  "authors": "DTV Aftab MU, Qin Z, Hundera NW, Ariyo O, Zakria, Son NT",
+  "venue": "Symmetry",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:hqOjcs7Dif8C"
+ },
+ {
+  "year": "2019",
+  "title": "Probabilistic approaches for music similarity using restricted Boltzmann machines",
+  "authors": "AAG Son N. Tran, Son Ngo",
+  "venue": "Neural Computing and Applications, 1–10",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:UebtZRa9Y70C"
+ },
+ {
+  "year": "2019",
+  "title": "Survey of Hyperledger Blockchain Frameworks: Case Study in FPT University's Cryptocurrency Wallets",
+  "authors": "TVD Tran Quy Ban, Bui Ngoc Anh, Ngo Tung Son",
+  "venue": "ICSCA '19 Proceedings of the 2019 8th International Conference on Software …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:3fE2CSJIrl8C"
+ },
+ {
+  "year": "2019",
+  "title": "Combination of Facial Recognition and Interaction with Academic Portal in Automatic Attendance System",
+  "authors": "TVD Ngo TUng Son, Le Phuong Chi, Phan Truong Lam",
+  "venue": "ICSCA '19 Proceedings of the 2019 8th International Conference on Software …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:MXK_kJrjxJIC"
+ },
+ {
+  "year": "2019",
+  "title": "DC programming and DCA for Secure Guarantee with Null Space Beamforming in Two-Way Relay Networks",
+  "authors": "TVD Nguyen The Duy, Tran Thi Thuy, Luong Thuy Chung, Ngo Tung Son",
+  "venue": "ICSCA '19 Proceedings of the 2019 8th International Conference on Software …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:8k81kl-MbHgC"
+ },
+ {
+  "year": "2019",
+  "title": "DCA-Based Algorithm for Cross-Functional Team Selection",
+  "authors": "TVD Ngo Tung Son, Bui Ngoc Anh, Tran Thi thuy",
+  "venue": "ICSCA '19 Proceedings of the 2019 8th International Conference on Software …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:5nxA0vEk-isC"
+ },
+ {
+  "year": "2019",
+  "title": "DC Programming and DCA for Power Minimization Problem in Multi-User Beamforming Networks",
+  "authors": "TVD Tran Thi Thuy, Nguyen Van Nam, Ngo Tung Son",
+  "venue": "ICSCA '19 Proceedings of the 2019 8th International Conference on Software …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:0EnyYjriUFMC"
+ },
+ {
+  "year": "2019",
+  "title": "The ecology and saponins of Vietnamese ginseng–Panax vietnamensis var. fuscidiscus in north Vietnam",
+  "authors": "TP Quang, KHT Thi, BT Ngoc, TP Dinh, TB Thanh, HAN Thi, NT Son, ...",
+  "venue": "Asian J Agric Biol 7, 334-343",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:XiSMed-E-HIC"
+ },
+ {
+  "year": "2018",
+  "title": "Improving Recurrent Neural Networks with Predictive Propagation for Sequence Labelling",
+  "authors": "SN Son N Tran, Qing Zhang, Anthony Nguyen, Xuan-Son Vu",
+  "venue": "Neural Information Processing 25th International Conference, ICONIP 2018 …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:_FxGoFyzp5QC"
+ },
+ {
+  "year": "2018",
+  "title": "An adjustable window-based FIR filter and its application in audio signal de-noising",
+  "authors": "MA Hossin, M Shil, V Thanh, NT Son",
+  "venue": "2018 3rd International Conference on Robotics and Automation Engineering …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:roLk4NBRz8UC"
+ },
+ {
+  "year": "2018",
+  "title": "Learning Sparse Representation from Multiple-source Data for Relative Similarity in Music",
+  "authors": "Ngo Tung Son, Duong Xuan Hoa, Vu Thanh",
+  "venue": "2018 International Conference on Computational Intelligence and Intelligent …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:Se3iqnhoufwC"
+ },
+ {
+  "year": "2018",
+  "title": "An Analyze on Effectiveness of Candlestick Reversal Patterns for Vietnamese Stock Market",
+  "authors": "NT Son, LV Thanh, TQ Ban, DX Hoa, BN Anh",
+  "venue": "IMMS '18 Proceedings of the 2018 International Conference on Information …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:Y0pCki6q_DkC"
+ },
+ {
+  "year": "2018",
+  "title": "A Decision Support Tool for Cross-Functional Team Selection: Case Study in ACM-ICPC Team Selection",
+  "authors": "NT Son, TB Duong, BN Anh, LV Thanh",
+  "venue": "IMMS '18 Proceedings of the 2018 International Conference on Information …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:Tyk-4Ss8FVUC"
+ },
+ {
+  "year": "2017",
+  "title": "Combination of Dimensionality Reduction and User Clustering for Collaborative-Filtering",
+  "authors": "NT Son, DH Dat, NQ Trung, BN Anh",
+  "venue": "CSAI 2017: Proceedings of the 2017 International Conference on Computer …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:eQOLeE2rZwMC"
+ },
+ {
+  "year": "2017",
+  "title": "Smoke Detection Algorithm for Outdoor Environment Based on Image Processing",
+  "authors": "NT Son, BN Anh",
+  "venue": "International Journal of Computer Science and Software Engineering 6 (8), 186",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:bFI3QPDXJZMC"
+ },
+ {
+  "year": "2017",
+  "title": "A method to construct automatic object bounding-box estimation system using 3D cameras",
+  "authors": "NT Son, BN Anh, TQ Ban, TB Duong",
+  "venue": "International Journal of Science and Research (IJSR) 6 (7), 961-965",
+  "type": "journal",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:O3NaXMp0MMsC"
+ },
+ {
+  "year": "2016",
+  "title": "The Analyzes of Network-on-Chip Architectures Based on NOXIM Simulator",
+  "authors": "VN Dinh, MV Ho, VC Nguyen, TS Ngo, E Charles",
+  "venue": "International Conference on Advances in Information and Communication …",
+  "type": "conference",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HUFV96EAAAAJ&citation_for_view=HUFV96EAAAAJ:qjMakFHDy7sC"
+ }
+]
