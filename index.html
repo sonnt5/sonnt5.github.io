@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ngô Tùng Sơn, PhD</title>
+  <meta name="description" content="Ngô Tùng Sơn, PhD – Faculty of Information Assurance">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --card: #ffffff;
+      --ink: #1c2230;
+      --muted: #5d6474;
+      --line: #e4e2da;
+      --accent: #1f4e79;
+      --accent-soft: #e8eef5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11151c;
+        --card: #181d26;
+        --ink: #e7e9ee;
+        --muted: #9aa2b1;
+        --line: #2a313d;
+        --accent: #7fb0e0;
+        --accent-soft: #1d2a3a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    header.top {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 0;
+    }
+    .brand { font-family: "Lora", serif; font-weight: 600; letter-spacing: .02em; }
+    nav { display: flex; gap: 20px; align-items: center; font-size: 14px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--accent); }
+    .lang {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink);
+      border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer;
+    }
+    .lang:hover { border-color: var(--accent); }
+
+    .hero {
+      display: grid; grid-template-columns: 150px 1fr; gap: 36px; align-items: center;
+      padding: 56px 0 48px; border-bottom: 1px solid var(--line);
+    }
+    .avatar {
+      width: 150px; height: 150px; border-radius: 50%;
+      background: linear-gradient(145deg, var(--accent), #3b7bb5);
+      color: #fff; display: grid; place-items: center;
+      font-family: "Lora", serif; font-size: 52px; font-weight: 600; letter-spacing: .02em;
+      box-shadow: 0 10px 30px rgba(31, 78, 121, .22);
+      overflow: hidden;
+    }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; }
+    h1 {
+      font-family: "Lora", serif; font-weight: 600;
+      font-size: clamp(30px, 5vw, 42px); line-height: 1.15; margin: 0 0 8px;
+    }
+    h1 .deg { color: var(--muted); font-weight: 500; }
+    .role {
+      display: inline-block; background: var(--accent-soft); color: var(--accent);
+      font-weight: 500; font-size: 15px; padding: 5px 14px; border-radius: 999px; margin-bottom: 16px;
+    }
+    .lead { color: var(--muted); margin: 0; max-width: 560px; }
+
+    section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+    section:last-of-type { border-bottom: 0; }
+    h2 {
+      font-family: "Lora", serif; font-weight: 600; font-size: 22px;
+      margin: 0 0 20px; display: flex; align-items: center; gap: 12px;
+    }
+    h2::before { content: ""; width: 22px; height: 3px; background: var(--accent); border-radius: 2px; }
+    p { margin: 0 0 14px; }
+
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 16px; font-weight: 600; }
+    .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+    .facts { display: grid; grid-template-columns: 160px 1fr; gap: 10px 24px; margin: 0; }
+    .facts dt { color: var(--muted); font-size: 14px; }
+    .facts dd { margin: 0; font-weight: 500; }
+
+    .contact a {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--ink); text-decoration: none;
+      border: 1px solid var(--line); background: var(--card);
+      padding: 10px 16px; border-radius: 10px; margin: 0 10px 10px 0;
+    }
+    .contact a:hover { border-color: var(--accent); color: var(--accent); }
+    .contact svg { width: 18px; height: 18px; fill: currentColor; }
+
+    footer { color: var(--muted); font-size: 13px; padding: 28px 0 40px; text-align: center; }
+
+    [data-lang-en] { display: none; }
+    html[lang="en"] [data-lang-vi] { display: none; }
+    html[lang="en"] [data-lang-en] { display: revert; }
+
+    @media (max-width: 640px) {
+      nav a { display: none; }
+      .hero { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 20px; padding-top: 32px; }
+      .lead { margin: 0 auto; }
+      .facts { grid-template-columns: 1fr; gap: 2px; }
+      .facts dd { margin-bottom: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand">NTS</div>
+      <nav>
+        <a href="#about"><span data-lang-vi>Giới thiệu</span><span data-lang-en>About</span></a>
+        <a href="#research"><span data-lang-vi>Nghiên cứu</span><span data-lang-en>Research</span></a>
+        <a href="#contact"><span data-lang-vi>Liên hệ</span><span data-lang-en>Contact</span></a>
+        <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <!-- Để dùng ảnh thật: thay "NS" bằng <img src="photo.jpg" alt="Ngô Tùng Sơn"> -->
+      <div class="avatar" aria-hidden="true">NS</div>
+      <div>
+        <h1>Ngô Tùng Sơn<span class="deg">, PhD</span></h1>
+        <div class="role">Faculty of Information Assurance</div>
+        <p class="lead">
+          <span data-lang-vi>Giảng viên, Khoa An toàn Thông tin. Quan tâm đến giảng dạy và nghiên cứu trong lĩnh vực đảm bảo an toàn thông tin và an ninh mạng.</span>
+          <span data-lang-en>Lecturer, Faculty of Information Assurance, with a focus on teaching and research in information assurance and cybersecurity.</span>
+        </p>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2><span data-lang-vi>Giới thiệu</span><span data-lang-en>About</span></h2>
+      <dl class="facts">
+        <dt><span data-lang-vi>Họ và tên</span><span data-lang-en>Name</span></dt>
+        <dd>Ngô Tùng Sơn</dd>
+        <dt><span data-lang-vi>Học vị</span><span data-lang-en>Degree</span></dt>
+        <dd><span data-lang-vi>Tiến sĩ (PhD)</span><span data-lang-en>Doctor of Philosophy (PhD)</span></dd>
+        <dt><span data-lang-vi>Đơn vị công tác</span><span data-lang-en>Position</span></dt>
+        <dd>Faculty of Information Assurance</dd>
+      </dl>
+    </section>
+
+    <section id="research">
+      <h2><span data-lang-vi>Lĩnh vực quan tâm</span><span data-lang-en>Areas of Interest</span></h2>
+      <div class="grid">
+        <div class="card">
+          <h3><span data-lang-vi>An toàn thông tin</span><span data-lang-en>Information Assurance</span></h3>
+          <p><span data-lang-vi>Bảo đảm tính bí mật, toàn vẹn và sẵn sàng của hệ thống thông tin.</span><span data-lang-en>Protecting the confidentiality, integrity and availability of information systems.</span></p>
+        </div>
+        <div class="card">
+          <h3><span data-lang-vi>An ninh mạng</span><span data-lang-en>Cybersecurity</span></h3>
+          <p><span data-lang-vi>Phát hiện, phòng chống và ứng phó với các mối đe dọa trên không gian mạng.</span><span data-lang-en>Detecting, preventing and responding to threats in cyberspace.</span></p>
+        </div>
+        <div class="card">
+          <h3><span data-lang-vi>Giảng dạy</span><span data-lang-en>Teaching</span></h3>
+          <p><span data-lang-vi>Đào tạo sinh viên ngành An toàn Thông tin.</span><span data-lang-en>Educating students in the Information Assurance program.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2><span data-lang-vi>Liên hệ</span><span data-lang-en>Contact</span></h2>
+      <a href="https://github.com/sonnt5" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+        github.com/sonnt5
+      </a>
+    </section>
+
+    <footer>© <span id="year"></span> Ngô Tùng Sơn, PhD</footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const root = document.documentElement;
+    const btn = document.getElementById('langBtn');
+    function setLang(lang) {
+      root.lang = lang;
+      btn.textContent = lang === 'vi' ? 'EN' : 'VI';
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+    }
+    let saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    setLang(saved || 'vi');
+    btn.addEventListener('click', () => setLang(root.lang === 'vi' ? 'en' : 'vi'));
+  </script>
+</body>
+</html>
