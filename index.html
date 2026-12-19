@@ -57,7 +57,7 @@
 
     .hero {
       display: grid; grid-template-columns: 150px 1fr; gap: 36px; align-items: center;
-      padding: 56px 0 48px; border-bottom: 1px solid var(--line);
+      padding: 56px 0 48px;
     }
     .avatar {
       width: 150px; height: 150px; border-radius: 50%;
@@ -130,9 +130,6 @@
     <header class="top">
       <div class="brand">NTS</div>
       <nav>
-        <a href="#about"><span data-lang-vi>Giới thiệu</span><span data-lang-en>About</span></a>
-        <a href="#research"><span data-lang-vi>Nghiên cứu</span><span data-lang-en>Research</span></a>
-        <a href="#contact"><span data-lang-vi>Liên hệ</span><span data-lang-en>Contact</span></a>
         <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
       </nav>
     </header>
@@ -150,43 +147,6 @@
       </div>
     </div>
 
-    <section id="about">
-      <h2><span data-lang-vi>Giới thiệu</span><span data-lang-en>About</span></h2>
-      <dl class="facts">
-        <dt><span data-lang-vi>Họ và tên</span><span data-lang-en>Name</span></dt>
-        <dd>Ngô Tùng Sơn</dd>
-        <dt><span data-lang-vi>Học vị</span><span data-lang-en>Degree</span></dt>
-        <dd><span data-lang-vi>Tiến sĩ (PhD)</span><span data-lang-en>Doctor of Philosophy (PhD)</span></dd>
-        <dt><span data-lang-vi>Đơn vị công tác</span><span data-lang-en>Position</span></dt>
-        <dd>Faculty of Information Assurance</dd>
-      </dl>
-    </section>
-
-    <section id="research">
-      <h2><span data-lang-vi>Lĩnh vực quan tâm</span><span data-lang-en>Areas of Interest</span></h2>
-      <div class="grid">
-        <div class="card">
-          <h3><span data-lang-vi>An toàn thông tin</span><span data-lang-en>Information Assurance</span></h3>
-          <p><span data-lang-vi>Bảo đảm tính bí mật, toàn vẹn và sẵn sàng của hệ thống thông tin.</span><span data-lang-en>Protecting the confidentiality, integrity and availability of information systems.</span></p>
-        </div>
-        <div class="card">
-          <h3><span data-lang-vi>An ninh mạng</span><span data-lang-en>Cybersecurity</span></h3>
-          <p><span data-lang-vi>Phát hiện, phòng chống và ứng phó với các mối đe dọa trên không gian mạng.</span><span data-lang-en>Detecting, preventing and responding to threats in cyberspace.</span></p>
-        </div>
-        <div class="card">
-          <h3><span data-lang-vi>Giảng dạy</span><span data-lang-en>Teaching</span></h3>
-          <p><span data-lang-vi>Đào tạo sinh viên ngành An toàn Thông tin.</span><span data-lang-en>Educating students in the Information Assurance program.</span></p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <h2><span data-lang-vi>Liên hệ</span><span data-lang-en>Contact</span></h2>
-      <a href="https://github.com/sonnt5" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
-        github.com/sonnt5
-      </a>
-    </section>
 
     <footer>© <span id="year"></span> Ngô Tùng Sơn, PhD</footer>
   </div>
