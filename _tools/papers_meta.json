@@ -1414,7 +1414,7 @@
   "score": 1.0,
   "matched_title": "Solving the examination timetabling problem: a fairness-aware objective with genetic algorithm, tabu search, and simulated annealing comparisons",
   "year": 2026,
-  "corresponding": true,
-  "corresponding_source": "Confirmed by Ngo Tung Son"
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
  }
 }
