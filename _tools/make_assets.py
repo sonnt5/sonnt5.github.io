@@ -36,11 +36,10 @@ def og_image():
     img.paste(Image.open(p('avatar.jpg')).convert('RGB').resize((A, A), Image.LANCZOS), (ax, ay), mask)
 
     tx = ax + A + 34
-    name, deg = 'Ngo Tung Son', ', PhD'
-    f1, f2, f3 = ImageFont.truetype(BOLD, 64), ImageFont.truetype(REG, 64), ImageFont.truetype(REG, 27)
+    name = 'Ngo Tung Son'
+    f1, f3 = ImageFont.truetype(BOLD, 64), ImageFont.truetype(REG, 27)
     ny = ay + 18
     d.text((tx, ny), name, font=f1, fill='white')
-    d.text((tx + d.textlength(name, font=f1), ny), deg, font=f2, fill=(205, 205, 205))
     d.text((tx, ny + 86), 'Lecturer, Faculty of Information Assurance', font=f3, fill=(235, 235, 235))
     d.text((tx, ny + 120), 'FPT University, Hanoi Campus', font=f3, fill=(235, 235, 235))
 
