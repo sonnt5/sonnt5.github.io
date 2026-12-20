@@ -1,0 +1,1420 @@
+{
+ "UAV-supported ambient backscatter communication with IRS-assisted MEC and uplink NOMA for IoT networks: performance analysis and optimization": {
+  "doi": "10.1007/s11235-026-01544-7",
+  "url": "https://doi.org/10.1007/s11235-026-01544-7",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "UAV-supported ambient backscatter communication with IRS-assisted MEC and uplink NOMA for IoT networks: performance analysis and optimization",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "A systematic survey of Nash equilibrium variants and their solution methods and applications in multi-agent problems": {
+  "doi": "10.1007/s10791-026-10651-7",
+  "url": "https://doi.org/10.1007/s10791-026-10651-7",
+  "authors": [
+   "Chi P. Le",
+   "Thang Q. Huynh",
+   "Thi-Huong-Giang Vu",
+   "Son T. Ngo",
+   "Son K. T. Nguyen"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A systematic survey of Nash equilibrium variants and their solution methods and applications in multi-agent problems",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "A process-centric review of large language models in graphical user interface testing: architectures, lifecycle impact, and challenges": {
+  "doi": "10.7717/peerj-cs.3695",
+  "url": "https://doi.org/10.7717/peerj-cs.3695",
+  "authors": [
+   "Mai Phu Trong",
+   "Ngo Tung Son",
+   "Vu Truong Giang",
+   "Bui Hoang Viet",
+   "Le Ngoc Hai",
+   "Dinh Thanh Tung"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A process-centric review of large language models in graphical user interface testing: architectures, lifecycle impact, and challenges",
+  "year": 2026,
+  "corresponding": true,
+  "corresponding_source": "Confirmed by Ngo Tung Son"
+ },
+ "A systematic survey of LLM-based text-to-SQL: methodologies, security vulnerabilities, and future challenges": {
+  "doi": "10.7717/peerj-cs.3773",
+  "url": "https://doi.org/10.7717/peerj-cs.3773",
+  "authors": [
+   "Chien Dinh Bui",
+   "Ha Hoang Nguyen",
+   "Tao Quoc Ngo",
+   "Huyen Khanh Vu-Thi",
+   "Chien Hong Nguyen",
+   "Duc Van Nguyen",
+   "Son Tung Ngo"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A systematic survey of LLM-based text-to-SQL: methodologies, security vulnerabilities, and future challenges",
+  "year": 2026,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "A Business Process-Centric Approach for LLM-Driven Functional Test Generation": {
+  "doi": "10.1109/access.2026.3671629",
+  "url": "https://doi.org/10.1109/access.2026.3671629",
+  "authors": [
+   "Mai Phu Trong",
+   "Ngo Tung Son",
+   "Le Ngoc Hai",
+   "Vu Truong Giang",
+   "Bui Hoang Viet",
+   "Dinh Thanh Tung"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A Business Process-Centric Approach for LLM-Driven Functional Test Generation",
+  "year": 2026,
+  "corresponding": true,
+  "corresponding_source": "Confirmed by Ngo Tung Son"
+ },
+ "Backscatter Communication and NOMA in UAV-Assisted MEC IoT Networks": {
+  "doi": "10.1007/978-981-96-8793-0_25",
+  "url": "https://doi.org/10.1007/978-981-96-8793-0_25",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Minh-Vuong Vu",
+   "Gia-Huy Nguyen",
+   "Khai Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Backscatter Communication and NOMA in UAV-Assisted MEC IoT Networks",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "On the performance and optimization of energy-efficient secrecy computation offloading for multiantenna UAV-enabled NOMA-MEC with aerial friendly jamming": {
+  "doi": "10.1109/ojcoms.2026.3656312",
+  "url": "https://doi.org/10.1109/ojcoms.2026.3656312",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Gia-Huy Nguyen",
+   "Khai Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang",
+   "Chakchai So-In"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "On the Performance and Optimization of Energy-Efficient Secrecy Computation Offloading for Multiantenna UAV-Enabled NOMA-MEC With Aerial Friendly Jamming",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Offloading Performance for UAV-Assisted MEC with RSMA-Enabled Ambient Backscatter Communication in IoT Network": {
+  "doi": "10.1007/978-3-032-29322-0_7",
+  "url": "https://doi.org/10.1007/978-3-032-29322-0_7",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Manh-Duc Hoang",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang",
+   "Hai-Dang Le"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Offloading Performance for UAV-Assisted MEC with RSMA-Enabled Ambient Backscatter Communication in IoT Network",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "BackCom and NOMA in UAV-Assisted MEC IoT Networks: Outage Offloading Probability": {
+  "doi": "10.1007/978-3-032-26898-3_29",
+  "url": "https://doi.org/10.1007/978-3-032-26898-3_29",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Hai-Dang Le",
+   "Anh-Duc Le",
+   "Van-Khanh Nguyen",
+   "Ngoc-Anh Bui",
+   "Tung-Son Ngo",
+   "Manh-Duc Hoang",
+   "Phuong-Chi Le"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "BackCom and NOMA in UAV-Assisted MEC IoT Networks: Outage Offloading Probability",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Secure task offloading and optimization for UAV-assisted NOMA-MEC system with friendly jamming": {
+  "doi": "10.1016/j.phycom.2025.102707",
+  "url": "https://doi.org/10.1016/j.phycom.2025.102707",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Dinh-Cuong Hoang",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Chakchai So-In"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Secure task offloading and optimization for UAV-assisted NOMA-MEC system with friendly jamming",
+  "year": 2025,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Secure Computation Offloading Analysis for WPT-enabled UAV-assisted MEC Incorporating NOMA with Friendly Jammer in IoT Networks: G.-H. Nguyen et al.": {
+  "doi": "10.1007/s11235-025-01331-w",
+  "url": "https://doi.org/10.1007/s11235-025-01331-w",
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Khai Nguyen",
+   "Minh-Sang Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Secure Computation Offloading Analysis for WPT-enabled UAV-assisted MEC Incorporating NOMA with Friendly Jammer in IoT Networks",
+  "year": 2025,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "A NOMA-MEC and SC/MRC Enabled Framework in UAV-Relayed Networks: Performance Offloading Analysis": {
+  "doi": "10.1007/978-3-032-18913-4_13",
+  "url": "https://doi.org/10.1007/978-3-032-18913-4_13",
+  "authors": [
+   "Minh-Sang Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Phuong-Chi Le",
+   "Ngoc-Anh Bui",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A NOMA-MEC and SC/MRC Enabled Framework in UAV-Relayed Networks: Performance Offloading Analysis",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "UAV-Enabled Wireless Power Transfer Cooperative NOMA-Based MEC in IoT Networks with Imperfect CSI and SIC": {
+  "doi": "10.1007/978-3-032-18913-4_11",
+  "url": "https://doi.org/10.1007/978-3-032-18913-4_11",
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Phuong-Chi Le",
+   "Ngoc-Anh Bui",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "UAV-Enabled Wireless Power Transfer Cooperative NOMA-Based MEC in IoT Networks with Imperfect CSI and SIC",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Energy outage analysis for NOMA-based UAV-MEC with Imperfect CSI and SIC in IoT network": {
+  "doi": "10.1007/978-3-031-98161-6_23",
+  "url": "https://doi.org/10.1007/978-3-031-98161-6_23",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Hai-Dang Le",
+   "Gia-Huy Nguyen",
+   "Khai Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Energy Outage Analysis for NOMA-Based UAV-MEC with Imperfect CSI and SIC in IoT Network",
+  "year": 2025,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Performance Analysis of Backscatter Communication Under Energy Outage for MEC-Aided UAV-Enabled NOMA in IoT Networks": {
+  "doi": "10.1007/978-981-95-6063-9_37",
+  "url": "https://doi.org/10.1007/978-981-95-6063-9_37",
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Manh-Duc Hoang",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang",
+   "Khai Nguyen",
+   "Minh-Sang Nguyen"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Performance Analysis of Backscatter Communication Under Energy Outage for MEC-Aided UAV-Enabled NOMA in IoT Networks",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Performance Analysis of Rate-Splitting Multiple Access for Enhanced Computation Offloading in UAV-Enabled MEC Within IoT Networks": {
+  "doi": "10.1007/978-981-95-6063-9_19",
+  "url": "https://doi.org/10.1007/978-981-95-6063-9_19",
+  "authors": [
+   "Khai Nguyen",
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Performance Analysis of Rate-Splitting Multiple Access for Enhanced Computation Offloading in UAV-Enabled MEC Within IoT Networks",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Secrecy Offloading of UAV-Assisted MEC Cooperative Hybrid NOMA-TDMA Framework with Friendly Jammer in IoT Network: G.-H. Nguyen et al.": {
+  "doi": "10.1007/s11277-025-11806-3",
+  "url": "https://doi.org/10.1007/s11277-025-11806-3",
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Khai Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Secrecy Offloading of UAV-Assisted MEC Cooperative Hybrid NOMA-TDMA Framework with Friendly Jammer in IoT Network",
+  "year": 2025,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Enhancing cybersecurity awareness among users and employees: a practical approach": {
+  "doi": "10.1109/ectidamtncon64748.2025.10962024",
+  "url": "https://doi.org/10.1109/ectidamtncon64748.2025.10962024",
+  "authors": [
+   "Quoc-Tuan Tran",
+   "Dang-Phong Nguyen",
+   "Tri-Vuong Nguyen",
+   "Duc-Minh Dinh",
+   "Hai-Lam Vu",
+   "Anh-Nhat Nguyen",
+   "Tuan-Anh Hoang",
+   "Tung-Son Ngo"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Enhancing Cybersecurity Awareness Among Users and Employees: A Practical Approach",
+  "year": 2025,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Automated framework for active directory security and compliance through continuous monitoring and attack path validation": {
+  "doi": "10.1109/ectidamtncon64748.2025.10962057",
+  "url": "https://doi.org/10.1109/ectidamtncon64748.2025.10962057",
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Khai Nguyen",
+   "Minh-Tri Luu",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Automated Framework for Active Directory Security and Compliance through Continuous Monitoring and Attack Path Validation",
+  "year": 2025,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Secrecy offloading performance analysis for UAV relay-assisted NOMA MEC system": {
+  "doi": "10.1109/icsec62781.2024.10770707",
+  "url": "https://doi.org/10.1109/icsec62781.2024.10770707",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Gia-Huy Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Secrecy Offloading Performance Analysis for UAV Relay-assisted NOMA MEC System",
+  "year": 2024,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Secrecy offloading analysis of UAV-assisted NOMA-MEC incorporating WPT in IoT networks": {
+  "doi": "10.1109/icsec62781.2024.10770735",
+  "url": "https://doi.org/10.1109/icsec62781.2024.10770735",
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Minh-Sang Nguyen",
+   "Khai Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Secrecy Offloading Analysis of UAV-assisted NOMA-MEC Incorporating WPT in IoT Networks",
+  "year": 2024,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Deception-based proactive defense against ransomware in vmware esxi systems": {
+  "doi": "10.1109/asiancomnet63184.2024.10811049",
+  "url": "https://doi.org/10.1109/asiancomnet63184.2024.10811049",
+  "authors": [
+   "Thanh-Tam Tran Thi",
+   "Hai-Ha Tran",
+   "Minh-Quan Do",
+   "Nhat-Nam Nguyen",
+   "Tung-Son Trinh",
+   "Minh-Tri Luu",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Deception-Based Proactive Defense Against Ransomware in VMWare ESXI Systems",
+  "year": 2024,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Performance analysis of UAV relay NOMA-MEC in IoT network: offloading and optimization": {
+  "doi": "10.1109/asiancomnet63184.2024.10811057",
+  "url": "https://doi.org/10.1109/asiancomnet63184.2024.10811057",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Gia-Huy Nguyen",
+   "Khai Nguyen",
+   "Minh-Sang Nguyen",
+   "Tung-Son Ngo",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Tuan-Anh Hoang"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Performance Analysis of UAV Relay NOMA-MEC in IoT Network: Offloading and Optimization",
+  "year": 2024,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Offloading performance for UAV-aided NOMA-MEC with WPT-enabled for IoT networks": {
+  "doi": "10.1109/asiancomnet63184.2024.10811021",
+  "url": "https://doi.org/10.1109/asiancomnet63184.2024.10811021",
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Minh-Tri Luu"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Offloading Performance for UAV-Aided NOMA-MEC with WPT-Enabled for IoT Networks",
+  "year": 2024,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Secrecy offloading analysis for UAV-assisted NOMA-MEC in IoT networks with imperfect CSI": {
+  "doi": "10.1007/978-3-031-75596-5_32",
+  "url": "https://doi.org/10.1007/978-3-031-75596-5_32",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Manh-Duc Hoang",
+   "Phuong-Chi Le",
+   "Ngoc-Anh Bui",
+   "Tien-Dat Trinh",
+   "Gia-Huy Nguyen",
+   "Minh-Sang Nguyen"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Secrecy Offloading Analysis for UAV-Assisted NOMA-MEC in IoT Networks with Imperfect CSI",
+  "year": 2024,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Performance analysis of an UAV-assisted NOMA-based on MEC in IoT network with wireless power transfer": {
+  "doi": "10.1007/978-3-031-75593-4_3",
+  "url": "https://doi.org/10.1007/978-3-031-75593-4_3",
+  "authors": [
+   "Gia-Huy Nguyen",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Manh-Duc Hoang",
+   "Tien-Dat Trinh",
+   "Khai Nguyen",
+   "Minh-Sang Nguyen"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Performance Analysis of an UAV-Assisted NOMA-Based on MEC in IoT Network with Wireless Power Transfer",
+  "year": 2024,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Detecting fileless malware on windows with att&ck: A practical approach": {
+  "doi": "10.1109/icecet61485.2024.10698218",
+  "url": "https://doi.org/10.1109/icecet61485.2024.10698218",
+  "authors": [
+   "Truong-Giang Nguyen",
+   "Thi-Nhu Nguyen",
+   "Dang-Khoa Vu",
+   "Ngoc-Linh Bui",
+   "Viet-Hung Nguyen",
+   "Minh-Tri Luu",
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo"
+  ],
+  "source": "Crossref",
+  "score": 0.972,
+  "matched_title": "Detecting Fileless Malware on Windows with ATT&amp;CK: A Practical Approach",
+  "year": 2024,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "UAV-aided uplink NOMA based on MEC in IoT networks: Secrecy offloading and Optimization": {
+  "doi": "10.1007/978-3-031-53028-9_8",
+  "url": "https://doi.org/10.1007/978-3-031-53028-9_8",
+  "authors": [
+   "Anh-Nhat Nguyen",
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Phuong-Chi Le",
+   "Gia-Huy Nguyen"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "UAV-aided uplink NOMA based on MEC in IoT networks: Secrecy offloading and Optimization",
+  "year": 2024,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Some metaheuristics for tourist trip design problem": {
+  "doi": "10.1109/isiea58478.2023.10212154",
+  "url": "https://doi.org/10.1109/isiea58478.2023.10212154",
+  "authors": [
+   "Ngo Tung Son",
+   "Tran Thi Nguyet Ha",
+   "JAFREEZAL B JAAFAR",
+   "Bui Ngoc Anh",
+   "Tong Truong Giang"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Some Metaheuristics for Tourist Trip Design Problem",
+  "year": 2023,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Teaching assignment based on NASH equilibrium and genetic algorithm": {
+  "doi": "10.1109/isiea58478.2023.10212338",
+  "url": "https://doi.org/10.1109/isiea58478.2023.10212338",
+  "authors": [
+   "Le Phuong Chi",
+   "Huynh Quyet Thang",
+   "Vu Thi Huong Giang",
+   "Ngo Tung Son",
+   "Bui Ngoc Anh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Teaching Assignment Based on NASH Equilibrium and Genetic Algorithm",
+  "year": 2023,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "An university student dropout detector based on academic data": {
+  "doi": "10.1109/isiea58478.2023.10212223",
+  "url": "https://doi.org/10.1109/isiea58478.2023.10212223",
+  "authors": [
+   "Bui Ngoc Anh",
+   "Nguyen Hoang Giang",
+   "Ngo Quang Hai",
+   "Trinh Nhat Minh",
+   "Ngo Tung Son",
+   "Bui Dinh Chien"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "An University Student Dropout Detector Based on Academic Data",
+  "year": 2023,
+  "corresponding": true,
+  "corresponding_source": "Confirmed by Ngo Tung Son"
+ },
+ "Educational data mining: A systematic review on the applications of classical methods and deep learning until 2022": {
+  "doi": "10.1109/isiea58478.2023.10212273",
+  "url": "https://doi.org/10.1109/isiea58478.2023.10212273",
+  "authors": [
+   "Bui Duc Trung",
+   "Ngo Tung Son",
+   "Nguyen Duy Tung",
+   "Kieu Anh Son",
+   "Bui Ngoc Anh",
+   "Phan Truong Lam"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Educational Data Mining: A Systematic Review on the Applications of Classical Methods and Deep Learning Until 2022",
+  "year": 2023,
+  "corresponding": true,
+  "corresponding_source": "Confirmed by Ngo Tung Son"
+ },
+ "RelaHash: deep hashing with relative position": {
+  "doi": "10.1109/access.2023.3259104",
+  "url": "https://doi.org/10.1109/access.2023.3259104",
+  "authors": [
+   "Pham Vu Thai Minh",
+   "Nguyen Dong Duc Viet",
+   "Ngo Tung Son",
+   "Bui Ngoc Anh",
+   "Jafreezal Jaafar"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "RelaHash: Deep Hashing With Relative Position",
+  "year": 2023,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Some metaheuristic algorithms for solving multiple cross-functional team selection problems": {
+  "doi": "10.7717/peerj-cs.1063",
+  "url": "https://doi.org/10.7717/peerj-cs.1063",
+  "authors": [
+   "Ngo Tung Son",
+   "Jafreezal Jaafar",
+   "Aziz Abdul Izzatdin",
+   "Giang Truong Tong",
+   "Bùi Ngọc Anh"
+  ],
+  "source": "OpenAlex",
+  "score": 1.0,
+  "matched_title": "Some metaheuristic algorithms for solving multiple cross-functional team selection problems",
+  "year": 2022,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "A deep learning based application for recognition and preventing sensitive image": {
+  "doi": "10.1145/3556223.3556239",
+  "url": "https://doi.org/10.1145/3556223.3556239",
+  "authors": [
+   "Chien Trong Nguyen",
+   "Giang Hoang Nguyen",
+   "Long Khac Pham",
+   "Anh-Truong Dinh Nguyen",
+   "Duc-Viet Dong Nguyen",
+   "Son Tung Ngo",
+   "Anh Ngoc Bui"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A Deep Learning Based Application for Recognition and Preventing Sensitive Image",
+  "year": 2022,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Different Approaches of Evolutionary Algorithms to Multiple Objective RCPSP": {
+  "doi": "10.1145/3545801.3545810",
+  "url": "https://doi.org/10.1145/3545801.3545810",
+  "authors": [
+   "Son Tung Ngo",
+   "Jafreezal Jaafar",
+   "Izzatdin Abdul Aziz",
+   "Giang Truong Tong",
+   "Giang Hoang Nguyen",
+   "Anh Ngoc Bui"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Different Approaches of Evolutionary Algorithms to Multiple Objective RCPSP",
+  "year": 2022,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Metaheuristic algorithms based on compromise programming for the multi-objective urban shipment problem": {
+  "doi": "10.3390/e24030388",
+  "url": "https://doi.org/10.3390/e24030388",
+  "authors": [
+   "Tung Son Ngo",
+   "Jafreezal Jaafar",
+   "Izzatdin Abdul Aziz",
+   "Muhammad Umar Aftab",
+   "Hoang Giang Nguyen",
+   "Ngoc Anh Bui"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Metaheuristic Algorithms Based on Compromise Programming for the Multi-Objective Urban Shipment Problem",
+  "year": 2022,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "The effectiveness of reference point selection methods for compromise programming in multi-criteria learning path search algorithm": {
+  "doi": "10.1145/3485190.3485236",
+  "url": "https://doi.org/10.1145/3485190.3485236",
+  "authors": [
+   "Son Tung Ngo",
+   "Jafreezal Jaafar",
+   "Thang Van Doan",
+   "Duong Phan Lac",
+   "Anh Ngoc Bui"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "The Effectiveness of Reference Point Selection Methods for Compromise Programming in Multi-Criteria Learning Path Search Algorithm",
+  "year": 2021,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Introduction to a compromise programming based method for complex scheduling and planning problems": {
+  "doi": "10.1145/3485190.3485231",
+  "url": "https://doi.org/10.1145/3485190.3485231",
+  "authors": [
+   "Son Tung Ngo",
+   "Jafreezal Jaafar",
+   "Izzatdin Abdul Aziz",
+   "Giang Hoang Nguyen"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Introduction to A Compromise Programming Based Method for Complex Scheduling and Planning Problems",
+  "year": 2021,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "A Compromise Programming to Task Assignment Problem in Software Development Project": {
+  "doi": "10.32604/cmc.2021.017710",
+  "url": "https://doi.org/10.32604/cmc.2021.017710",
+  "authors": [
+   "Ngo Tung Son",
+   "Jafreezal Jaafar",
+   "Izzatdin Abdul Aziz",
+   "Bui Ngoc Anh",
+   "Hoang Duc Binh",
+   "Muhammad Umar Aftab"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A Compromise Programming to Task Assignment Problem in Software Development Project",
+  "year": 2021,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Genetic Algorithm for Solving Multi-Objective Optimization in Examination Timetabling Problem": {
+  "doi": "10.3991/ijet.v16i11.21017",
+  "url": "https://doi.org/10.3991/ijet.v16i11.21017",
+  "authors": [
+   "Son Tung Ngo",
+   "Jafreezal B Jaafar",
+   "Izzatdin Abdul Aziz",
+   "Giang Hoang Nguyen",
+   "Anh Ngoc Bui"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Genetic Algorithm for Solving Multi-Objective Optimization in Examination Timetabling Problem",
+  "year": 2021,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Secure and dynamic access control for the Internet of Things (IoT) based traffic system": {
+  "doi": "10.7717/peerj-cs.471",
+  "url": "https://doi.org/10.7717/peerj-cs.471",
+  "authors": [
+   "Muhammad Umar Aftab",
+   "Ariyo Oluwasanmi",
+   "Abdullah Alharbi",
+   "Osama Sohaib",
+   "Xuyun Nie",
+   "Zhiguang Qin",
+   "Son Tung Ngo"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Secure and dynamic access control for the Internet of Things (IoT) based traffic system",
+  "year": 2021,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Meta-Heuristic Algorithms for Learning Path Recommender at MOOC": {
+  "doi": "10.1109/access.2021.3072222",
+  "url": "https://doi.org/10.1109/access.2021.3072222",
+  "authors": [
+   "Ngo Tung Son",
+   "Jafreezal Jaafar",
+   "Izzatdin Abdul Aziz",
+   "Bui Ngoc Anh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Meta-Heuristic Algorithms for Learning Path Recommender at MOOC",
+  "year": 2021,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "A deep learning based implementation for self-driving car": {
+  "doi": "10.1145/3457784.3457827",
+  "url": "https://doi.org/10.1145/3457784.3457827",
+  "authors": [
+   "Vu Thanh Dat",
+   "Phan Quang Huy",
+   "Nguyen Dinh Tra",
+   "Tran Hai Anh",
+   "Bui Ngoc Anh",
+   "Ngo Tung Son"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A Deep Learning Based Implementation for Self-Driving Car",
+  "year": 2021,
+  "corresponding": true,
+  "corresponding_source": "Confirmed by Ngo Tung Son"
+ },
+ "A Genetic Algorithm for Multi-Objective Optimization in Complex Course Timetabling": {
+  "doi": "10.1145/3457784.3457821",
+  "url": "https://doi.org/10.1145/3457784.3457821",
+  "authors": [
+   "Son Tung Ngo",
+   "Jaafar Jafreezal",
+   "Giang Hoang Nguyen",
+   "Anh Ngoc Bui"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A Genetic Algorithm for Multi-Objective Optimization in Complex Course Timetabling",
+  "year": 2021,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "A compromise programming for multi-objective task assignment problem": {
+  "doi": "10.3390/computers10020015",
+  "url": "https://doi.org/10.3390/computers10020015",
+  "authors": [
+   "Son Tung Ngo",
+   "Jafreezal Jaafar",
+   "Izzatdin Abdul Aziz",
+   "Bui Ngoc Anh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A Compromise Programming for Multi-Objective Task Assignment Problem",
+  "year": 2021,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Transfer learning and semisupervised adversarial detection and classification of COVID‐19 in CT images": {
+  "doi": "10.1155/2021/6680455",
+  "url": "https://doi.org/10.1155/2021/6680455",
+  "authors": [
+   "Ariyo Oluwasanmi",
+   "Muhammad Umar Aftab",
+   "Zhiguang Qin",
+   "Son Tung Ngo",
+   "Thang Van Doan",
+   "Son Ba Nguyen",
+   "Son Hoang Nguyen"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Transfer Learning and Semisupervised Adversarial Detection and Classification of COVID‐19 in CT Images",
+  "year": 2021,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Features to text: a comprehensive survey of deep learning on semantic segmentation and image captioning": {
+  "doi": "10.1155/2021/5538927",
+  "url": "https://doi.org/10.1155/2021/5538927",
+  "authors": [
+   "Ariyo Oluwasammi",
+   "Muhammad Umar Aftab",
+   "Zhiguang Qin",
+   "Son Tung Ngo",
+   "Thang Van Doan",
+   "Son Ba Nguyen",
+   "Son Hoang Nguyen",
+   "Giang Hoang Nguyen"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Features to Text: A Comprehensive Survey of Deep Learning on Semantic Segmentation and Image Captioning",
+  "year": 2021,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "An analysis of the effectiveness of emergency distance learning under COVID-19": {
+  "doi": "10.1145/3437802.3437826",
+  "url": "https://doi.org/10.1145/3437802.3437826",
+  "authors": [
+   "Ngo Tung Son",
+   "Bui Ngoc Anh",
+   "Kieu Quoc Tuan",
+   "Nguyen Ba Son",
+   "Nguyen Hoang Son",
+   "Jafreezal Jaafar"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "An Analysis of the Effectiveness of Emergency Distance Learning under COVID-19",
+  "year": 2020,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "An empirical research on the effectiveness of different LSTM architectures on vietnamese stock market": {
+  "doi": "10.1145/3437802.3437827",
+  "url": "https://doi.org/10.1145/3437802.3437827",
+  "authors": [
+   "Pham Ngoc Hai",
+   "Nguyen Manh Tien",
+   "Hoang Trung Hieu",
+   "Pham Quoc Chung",
+   "Nguyen Thanh Son",
+   "Pham Ngoc Ha",
+   "Ngo Tung Son"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "An Empirical Research on the Effectiveness of Different LSTM Architectures on Vietnamese Stock Market",
+  "year": 2020,
+  "corresponding": true,
+  "corresponding_source": "Confirmed by Ngo Tung Son"
+ },
+ "A Decision Support Tool for Multi-Objectives Teaching Assignment Problem": {
+  "doi": null,
+  "url": "https://www.preprints.org/manuscript/202008.0226/v2",
+  "authors": [
+   "Tung-Son Ngo",
+   "Ngoc-Anh Bui",
+   "Jaafar Jafreezal"
+  ],
+  "source": "OpenAlex",
+  "score": 1.0,
+  "matched_title": "A Decision Support Tool for Multi-Objectives Teaching Assignment Problem",
+  "year": 2020,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Mixed-dependency models for multi-resident activity recognition in smart homes": {
+  "doi": "10.1007/s11042-020-09093-0",
+  "url": "https://doi.org/10.1007/s11042-020-09093-0",
+  "authors": [
+   "Son N. Tran",
+   "Tung-Son Ngo",
+   "Qing Zhang",
+   "Mohan Karunanithi"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Mixed-dependency models for multi-resident activity recognition in smart homes",
+  "year": 2020,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Some Algorithms to Solve a Bi-Objectives Problem for Team Selection": {
+  "doi": "10.3390/app10082700",
+  "url": "https://doi.org/10.3390/app10082700",
+  "authors": [
+   "Tung Son Ngo",
+   "Ngoc Anh Bui",
+   "Thi Thuy Tran",
+   "Phuong Chi Le",
+   "Dinh Chien Bui",
+   "The Duy Nguyen",
+   "Lac Duong Phan",
+   "Quoc Tuan Kieu",
+   "Ba Son Nguyen",
+   "Son N. Tran"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Some Algorithms to Solve a Bi-Objectives Problem for Team Selection",
+  "year": 2020,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Implementing CCTV-based attendance taking support system using deep face recognition: A case study at FPT polytechnic college": {
+  "doi": "10.3390/sym12020307",
+  "url": "https://doi.org/10.3390/sym12020307",
+  "authors": [
+   "Ngo Tung Son",
+   "Bui Ngoc Anh",
+   "Tran Quy Ban",
+   "Le Phuong Chi",
+   "Bui Dinh Chien",
+   "Duong Xuan Hoa",
+   "Le Van Thanh",
+   "Tran Quang Huy",
+   "Le Dinh Duy",
+   "Muhammad Hassan Raza Khan"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Implementing CCTV-Based Attendance Taking Support System Using Deep Face Recognition: A Case Study at FPT Polytechnic College",
+  "year": 2020,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Deep learning in semantic segmentation of rust in images": {
+  "doi": "10.1145/3384544.3384606",
+  "url": "https://doi.org/10.1145/3384544.3384606",
+  "authors": null,
+  "source": "OpenAlex",
+  "score": 1.0,
+  "matched_title": "Deep Learning in Semantic Segmentation of Rust in Images",
+  "year": 2020,
+  "note": "OpenAlex author list looks truncated; Scholar authors kept, link only",
+  "corresponding": true,
+  "corresponding_source": "Confirmed by Ngo Tung Son"
+ },
+ "A hybrid access control model with dynamic COI for secure localization of satellite and IoT-based vehicles": {
+  "doi": "10.1109/access.2020.2969715",
+  "url": "https://doi.org/10.1109/access.2020.2969715",
+  "authors": [
+   "Muhammad Umar Aftab",
+   "Yasir Munir",
+   "Ariyo Oluwasanmi",
+   "Zhiguang Qin",
+   "Muhammad Haris Aziz",
+   "Zakria",
+   "Ngo Tung Son",
+   "Van Dinh Tran"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A Hybrid Access Control Model With Dynamic COI for Secure Localization of Satellite and IoT-Based Vehicles",
+  "year": 2020,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Edges of interpolating tetrahedron based encryption algorithm for 3D printing model": {
+  "doi": "10.12720/jait.11.2.84-90",
+  "url": "https://doi.org/10.12720/jait.11.2.84-90",
+  "authors": [
+   "Giao N. Pham",
+   "Son T. Ngo",
+   "Anh N. Bui",
+   "Ban Q. Tran",
+   "Dinh V. Tran",
+   "Suk-Hwan Lee"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Edges of Interpolating Tetrahedron Based Encryption Algorithm for 3D Printing Model",
+  "year": 2020,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Vector map random encryption algorithm based on multi-scale simplification and Gaussian distribution": {
+  "doi": "10.3390/app9224889",
+  "url": "https://doi.org/10.3390/app9224889",
+  "authors": [
+   "Giao N. Pham",
+   "Son T. Ngo",
+   "Anh N. Bui",
+   "Dinh V. Tran",
+   "Suk-Hwan Lee",
+   "Ki-Ryong Kwon"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Vector Map Random Encryption Algorithm Based on Multi-Scale Simplification and Gaussian Distribution",
+  "year": 2019,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "On multi-resident activity recognition in ambient smart-homes": {
+  "doi": "10.1007/s10462-019-09783-8",
+  "url": "https://doi.org/10.1007/s10462-019-09783-8",
+  "authors": [
+   "Son N. Tran",
+   "Dung Nguyen",
+   "Tung-Son Ngo",
+   "Xuan-Son Vu",
+   "Long Hoang",
+   "Qing Zhang",
+   "Mohan Karunanithi"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "On multi-resident activity recognition in ambient smart-homes",
+  "year": 2019,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "A Computer-Vision Based Application for Student Behavior Monitoring in Classroom": {
+  "doi": "10.3390/app9224729",
+  "url": "https://doi.org/10.3390/app9224729",
+  "authors": [
+   "Bui Ngoc Anh",
+   "Ngo Tung Son",
+   "Phan Truong Lam",
+   "Le Phuong Chi",
+   "Nguyen Huu Tuan",
+   "Nguyen Cong Dat",
+   "Nguyen Huu Trung",
+   "Muhammad Umar Aftab",
+   "Tran Van Dinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "A Computer-Vision Based Application for Student Behavior Monitoring in Classroom",
+  "year": 2019,
+  "corresponding": true,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Negative authorization by implementing negative attributes in attribute-based access control model for internet of medical things": {
+  "doi": "10.1109/skg49510.2019.00036",
+  "url": "https://doi.org/10.1109/skg49510.2019.00036",
+  "authors": [
+   "Muhammad Umar Aftab",
+   "Zhiguang Qin",
+   "Kashif Hussain",
+   "Zakria Jamali",
+   "Ngo Tung Son",
+   "Nguyen Van Nam",
+   "Tran Van Dinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Negative Authorization by Implementing Negative Attributes in Attribute-Based Access Control Model for Internet of Medical Things",
+  "year": 2019,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Permission-Based Separation of Duty in Dynamic Role-Based Access Control Model": {
+  "doi": "10.3390/sym11050669",
+  "url": "https://doi.org/10.3390/sym11050669",
+  "authors": [
+   "Muhammad Umar Aftab",
+   "Zhiguang Qin",
+   "Negalign Wake Hundera",
+   "Oluwasanmi Ariyo",
+   "Zakria",
+   "Ngo Tung Son",
+   "Tran Van Dinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Permission-Based Separation of Duty in Dynamic Role-Based Access Control Model",
+  "year": 2019,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Probabilistic approaches for music similarity using restricted Boltzmann machines": {
+  "doi": "10.1007/s00521-019-04106-y",
+  "url": "https://doi.org/10.1007/s00521-019-04106-y",
+  "authors": [
+   "Son N. Tran",
+   "Son Ngo",
+   "Artur d’Avila Garcez"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Probabilistic approaches for music similarity using restricted Boltzmann machines",
+  "year": 2019,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Survey of Hyperledger Blockchain Frameworks: Case Study in FPT University's Cryptocurrency Wallets": {
+  "doi": "10.1145/3316615.3316671",
+  "url": "https://doi.org/10.1145/3316615.3316671",
+  "authors": [
+   "Tran Quy Ban",
+   "Bùi Ngọc Anh",
+   "Ngo Tung Son",
+   "Tran Van Dinh"
+  ],
+  "source": "OpenAlex",
+  "score": 1.0,
+  "matched_title": "Survey of Hyperledger Blockchain Frameworks: Case Study in FPT University's Cryptocurrency Wallets",
+  "year": 2019,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Combination of Facial Recognition and Interaction with Academic Portal in Automatic Attendance System": {
+  "doi": "10.1145/3316615.3316638",
+  "url": "https://doi.org/10.1145/3316615.3316638",
+  "authors": [
+   "Ngo Tung Son",
+   "Le Phuong Chi",
+   "Phan Truong Lam",
+   "Tran Van Dinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Combination of Facial Recognition and Interaction with Academic Portal in Automatic Attendance System",
+  "year": 2019,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "DC programming and DCA for Secure Guarantee with Null Space Beamforming in Two-Way Relay Networks": {
+  "doi": "10.1145/3316615.3316687",
+  "url": "https://doi.org/10.1145/3316615.3316687",
+  "authors": [
+   "Nguyen The Duy",
+   "Tran Thi Thuy",
+   "Luong Thuy Chung",
+   "Ngo Tung Son",
+   "Tran Van Dinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "DC programming and DCA for Secure Guarantee with Null Space Beamforming in Two-Way Relay Networks",
+  "year": 2019,
+  "corresponding": true,
+  "corresponding_source": "Confirmed by Ngo Tung Son"
+ },
+ "DCA-Based Algorithm for Cross-Functional Team Selection": {
+  "doi": "10.1145/3316615.3316645",
+  "url": "https://doi.org/10.1145/3316615.3316645",
+  "authors": [
+   "Ngo Tung Son",
+   "Tran Thi Thuy",
+   "Bui Ngoc Anh",
+   "Tran Van Dinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "DCA-Based Algorithm for Cross-Functional Team Selection",
+  "year": 2019,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "DC Programming and DCA for Power Minimization Problem in Multi-User Beamforming Networks": {
+  "doi": "10.1145/3316615.3316665",
+  "url": "https://doi.org/10.1145/3316615.3316665",
+  "authors": [
+   "Tran Thi Thuy",
+   "Nguyen Van Nam",
+   "Ngo Tung Son",
+   "Tran Van Dinh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "DC Programming and DCA for Power Minimization Problem in Multi-User Beamforming Networks",
+  "year": 2019,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Improving Recurrent Neural Networks with Predictive Propagation for Sequence Labelling": {
+  "doi": "10.1007/978-3-030-04167-0_41",
+  "url": "https://doi.org/10.1007/978-3-030-04167-0_41",
+  "authors": [
+   "Son N. Tran",
+   "Qing Zhang",
+   "Anthony Nguyen",
+   "Xuan-Son Vu",
+   "Son Ngo"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Improving Recurrent Neural Networks with Predictive Propagation for Sequence Labelling",
+  "year": 2018,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "An adjustable window-based FIR filter and its application in audio signal de-noising": {
+  "doi": "10.1109/icrae.2018.8586723",
+  "url": "https://doi.org/10.1109/icrae.2018.8586723",
+  "authors": [
+   "Md Altab Hossin",
+   "Mitun Shil",
+   "Vu Thanh",
+   "Ngo Tung Son"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "An Adjustable Window-Based FIR Filter and Its Application in Audio Signal De-Noising",
+  "year": 2018,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Learning Sparse Representation from Multiple-source Data for Relative Similarity in Music": {
+  "doi": "10.1145/3293475.3293483",
+  "url": "https://doi.org/10.1145/3293475.3293483",
+  "authors": [
+   "Ngo Tung Son",
+   "Duong Xuan Hoa",
+   "Vu Thanh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Learning Sparse Representation from Multiple-source Data for Relative Similarity in Music",
+  "year": 2018,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "An Analyze on Effectiveness of Candlestick Reversal Patterns for Vietnamese Stock Market": {
+  "doi": "10.1145/3277139.3277161",
+  "url": "https://doi.org/10.1145/3277139.3277161",
+  "authors": [
+   "Ngo Tung Son",
+   "Le Van Thanh",
+   "Tran Quy Ban",
+   "Duong Xuan Hoa",
+   "Bui Ngoc Anh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "An analyze on effectiveness of candlestick reversal patterns for Vietnamese stock market",
+  "year": 2018,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "A Decision Support Tool for Cross-Functional Team Selection: Case Study in ACM-ICPC Team Selection": {
+  "doi": "10.1145/3277139.3277149",
+  "url": "https://doi.org/10.1145/3277139.3277149",
+  "authors": [
+   "Ngo Tung Son",
+   "Le Van Thanh",
+   "Tran Binh Duong",
+   "Bùi Ngọc Anh"
+  ],
+  "source": "OpenAlex",
+  "score": 1.0,
+  "matched_title": "A decision support tool for cross-functional team selection: case study in ACM-ICPC team selection",
+  "year": 2018,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Combination of Dimensionality Reduction and User Clustering for Collaborative-Filtering": {
+  "doi": "10.1145/3168390.3168405",
+  "url": "https://doi.org/10.1145/3168390.3168405",
+  "authors": [
+   "Ngo Tung Son",
+   "Dao Huy Dat",
+   "Nguyen Quang Trung",
+   "Bui Ngoc Anh"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Combination of Dimensionality Reduction and User Clustering for Collaborative-Filtering",
+  "year": 2017,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "The Analyzes of Network-on-Chip Architectures Based on NOXIM Simulator": {
+  "doi": "10.1007/978-3-319-49073-1_64",
+  "url": "https://doi.org/10.1007/978-3-319-49073-1_64",
+  "authors": [
+   "Van-Nam Dinh",
+   "Mau-Viet Ho",
+   "Van-Cuong Nguyen",
+   "Tung-Son Ngo",
+   "Effiong Charles"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "The Analyzes of Network-on-Chip Architectures Based on NOXIM Simulator",
+  "year": 2016,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "Experimental and Computational Approaches for the Classification and Correlation of Temperament (Mizaj) and Uterine Dystemperament (Su’-I-Mizaj Al-Rahim) in Abnormal …": {
+  "doi": "10.1155/2022/5718501",
+  "url": "https://doi.org/10.1155/2022/5718501",
+  "authors": [
+   "Arshiya Sultana",
+   "Wajeeha Begum",
+   "Rushda Saeedi",
+   "Khaleequr Rahman",
+   "Md Belal Bin Heyat",
+   "Faijan Akhtar",
+   "Ngo Tung Son",
+   "Hadaate Ullah"
+  ],
+  "source": "Crossref (DOI checked by hand)",
+  "score": null,
+  "matched_title": "Experimental and Computational Approaches for the Classification and Correlation of Temperament (\n                    <i>Mizaj</i>\n                    ) and Uterine Dystemperament (\n                    <i>Su’-I-Mizaj Al-Rahim</i>\n                    ) in Abnormal Vaginal Discharge (\n                    <i>Sayalan Al-Rahim</i>\n                    ) Based on Clinical Analysis Using Support Vector Machine",
+  "year": 2022,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ },
+ "A method to construct automatic object bounding-box estimation system using 3D cameras": {
+  "doi": "10.21275/art20175316",
+  "url": "https://doi.org/10.21275/art20175316",
+  "authors": null,
+  "source": "Crossref (DOI checked by hand)",
+  "score": null,
+  "matched_title": "A Method to Construct Automatic Object Bounding-Box Estimation System using 3D Cameras",
+  "year": 2017,
+  "corresponding": null,
+  "corresponding_source": null
+ },
+ "Solving the examination timetabling problem: a fairness-aware objective with genetic algorithm, tabu search, and simulated annealing comparisons": {
+  "doi": "10.7717/peerj-cs.4191",
+  "url": "https://doi.org/10.7717/peerj-cs.4191",
+  "authors": [
+   "Phuong Chi Le",
+   "Quyet-Thang Huynh",
+   "Thi-Huong-Giang Vu",
+   "Son Tung Ngo",
+   "Duy Tung Nguyen"
+  ],
+  "source": "Crossref",
+  "score": 1.0,
+  "matched_title": "Solving the examination timetabling problem: a fairness-aware objective with genetic algorithm, tabu search, and simulated annealing comparisons",
+  "year": 2026,
+  "corresponding": false,
+  "corresponding_source": "OpenAlex (is_corresponding)"
+ }
+}

@@ -8,6 +8,9 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 _FULL_PATH = os.path.join(_HERE, 'authors_full.json')
 # Full author lists from Crossref for entries Scholar cuts off (see crossref_authors.py).
 FULL = json.load(open(_FULL_PATH, encoding='utf-8')) if os.path.exists(_FULL_PATH) else {}
+_META_PATH = os.path.join(_HERE, 'papers_meta.json')
+# Publisher records (Crossref/OpenAlex): authoritative author list and order, and the paper's link (see resolve_papers.py).
+META = json.load(open(_META_PATH, encoding='utf-8')) if os.path.exists(_META_PATH) else {}
 _VEN_PATH = os.path.join(_HERE, 'venues_full.json')
 # Full venue names from Crossref for entries whose Scholar venue is cut off (see crossref_venues.py).
 VENUES = json.load(open(_VEN_PATH, encoding='utf-8')) if os.path.exists(_VEN_PATH) else {}
@@ -59,7 +62,11 @@ def initials(token):
 
 def name(raw):
     raw = re.sub(r'\s+', ' ', raw).strip()
-    if raw in ME_VARIANTS or sorted(re.split(r'[\s-]+', raw.lower())) == ['ngo', 'son', 'tung']:
+    if raw.isupper() and len(raw) > 4:  # "NGO TUNG SON" from some publishers
+        raw = raw.title()
+    tok = [x.strip('.') for x in re.split(r'[\s-]+', raw.lower())]
+    if raw in ME_VARIANTS or sorted(tok) == ['ngo', 'son', 'tung'] or (
+            len(tok) >= 2 and tok[-1] == 'ngo' and all(x in ('s', 't', 'son', 'tung') for x in tok[:-1])):  # "Son T. Ngo"
         return ME
     if raw in NAME_FIX:
         return NAME_FIX[raw]
@@ -145,8 +152,16 @@ def reference(p):
     if full and p['title'].rstrip().endswith('…'):
         title = re.sub(r'\s+', ' ', re.sub(r'<.*?>', '', full['matched_title'])).strip()
         title = re.sub(r'\(\s+', '(', re.sub(r'\s+\)', ')', title))
-    who = esc(authors(', '.join(full['authors']) if full else p['authors'])).replace(ME, '<strong>%s</strong>' % ME)
-    head = '%s, “%s,” ' % (who, esc(title))
+    meta = META.get(p['title']) or {}
+    src = meta.get('authors') or (full['authors'] if full else None)
+    who = esc(authors(', '.join(src)) if src else authors(p['authors']))
+    # Underlined when first author, or corresponding author per the publisher data (see resolve_papers.py).
+    mark = '<strong><u>%s</u></strong>' if who.startswith(ME) or meta.get('corresponding') else '<strong>%s</strong>'
+    who = who.replace(ME, mark % ME)
+    t = esc(title)
+    if meta.get('url'):
+        t = '<a href="%s" target="_blank" rel="noopener">%s</a>' % (html.escape(meta['url']), t)
+    head = '%s, “%s,” ' % (who, t)
     rec = VENUES.get(p['title'])
     if p['type'] == 'conference' and rec:
         name_, series = full_venue(rec)

@@ -1,6 +1,14 @@
 [
  {
   "year": "2026",
+  "title": "Solving the examination timetabling problem: a fairness-aware objective with genetic algorithm, tabu search, and simulated annealing comparisons",
+  "authors": "PC Le, QT Huynh, THG Vu, TS Ngo, DT Nguyen",
+  "venue": "PeerJ Computer Science 12, e4191",
+  "type": "journal",
+  "url": "https://peerj.com/articles/cs-4191/"
+ },
+ {
+  "year": "2026",
   "title": "UAV-supported ambient backscatter communication with IRS-assisted MEC and uplink NOMA for IoT networks: performance analysis and optimization",
   "authors": "AN Nguyen, TS Ngo, NA Bui, PC Le, MD Hoang",
   "venue": "Telecommunication Systems 89 (4), 159",
