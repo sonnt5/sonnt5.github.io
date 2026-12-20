@@ -84,6 +84,31 @@
     .cv .when { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
     .cv .what b { font-weight: 600; }
     .cv .what span { display: block; color: var(--muted); }
+    .cv li.has-detail { cursor: pointer; }
+    .cv li.has-detail .what b::after { content: "Details ›"; margin-left: 10px; font-size: 12px; font-weight: 500; color: var(--muted); border: 1px solid var(--line); border-radius: 10px; padding: 1px 8px; vertical-align: 2px; transition: background-color .15s, color .15s; }
+    .cv li.has-detail:hover .what b::after { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .cv li.has-detail:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+    /* Experience detail dialog */
+    .xd { border: 0; padding: 0; border-radius: 10px; width: min(620px, calc(100vw - 32px)); max-height: 85vh; color: var(--ink); box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+    .xd::backdrop { background: rgba(0,0,0,.55); }
+    .xd[open] { animation: xd-in .18s ease-out; }
+    @keyframes xd-in { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
+    .xd-body { padding: 26px 28px 24px; }
+    .xd-x { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: none; font: 300 26px/1 system-ui, sans-serif; cursor: pointer; color: var(--muted); }
+    .xd-x:hover { background: var(--hover); color: var(--ink); }
+    .xd-when { margin: 0; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .xd h3 { margin: 2px 40px 2px 0; font-size: 20px; line-height: 1.3; }
+    .xd-org { margin: 0 0 18px; color: var(--muted); }
+    .xd h4 { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; margin: 20px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); }
+    .xd ul { margin: 0; padding-left: 1.2em; }
+    .xd li + li { margin-top: 4px; }
+    .xd dl { margin: 0; display: grid; grid-template-columns: 150px 1fr; gap: 12px 16px; }
+    .xd dt { font-weight: 600; font-size: 14px; padding-top: 3px; }
+    .xd dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+    .xd .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip { font-size: 13px; border: 1px solid var(--line); border-radius: 14px; padding: 3px 10px; transition: background-color .15s, border-color .15s; }
+    .chip:hover { background: var(--hover); border-color: var(--ink); }
 
     /* Publications */
     #publications h3 { font-size: 20px; font-weight: 700; margin: 32px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); }
@@ -149,6 +174,10 @@
       .info { grid-template-columns: 1fr; gap: 0; }
       .info dd { margin-bottom: 10px; }
       .cv li { grid-template-columns: 1fr; gap: 0; }
+      .xd { width: 100vw; max-width: none; max-height: 100dvh; height: 100dvh; border-radius: 0; }
+      .xd-body { padding: 22px 18px; }
+      .xd dl { grid-template-columns: 1fr; gap: 4px; }
+      .xd dd { margin-bottom: 10px; }
       .refs { font-size: 14px; }
       .gallery { grid-template-columns: 1fr; gap: 24px; }
       .lightbox { padding: 16px 8px; }
@@ -205,14 +234,100 @@
 
         <h2>Professional Experience</h2>
         <ul class="cv">
-          <li><span class="when">Jun 2015 – Present</span><span class="what"><b>Lecturer in Information Technology</b><span>FPT University, Hanoi Campus, Vietnam</span></span></li>
-          <li><span class="when">Jan 2023 – Jun 2025</span><span class="what"><b>General Manager</b><span>KIS Vietnam, Hanoi, Vietnam</span></span></li>
-          <li><span class="when">Jun 2015 – Dec 2017</span><span class="what"><b>Co-founder &amp; Chief Technology Officer</b><span>Hung Vuong Technology, Hanoi, Vietnam</span></span></li>
-          <li><span class="when">Oct 2014 – May 2015</span><span class="what"><b>R&amp;D Engineer</b><span>Panasonic R&amp;D Vietnam, Hanoi, Vietnam</span></span></li>
-          <li><span class="when">Sep 2013 – Oct 2014</span><span class="what"><b>R&amp;D Engineer</b><span>Laboratory of Theoretical and Applied Computer Science (LITA), University of Lorraine, France</span></span></li>
-          <li><span class="when">Jan 2012 – Mar 2013</span><span class="what"><b>Solution Architecture Engineer</b><span>Harvey Nash Vietnam, Vietnam</span></span></li>
-          <li><span class="when">Jan 2010 – Jan 2012</span><span class="what"><b>Software Developer</b><span>VTC Online, Vietnam</span></span></li>
-          <li><span class="when">Jul 2008 – Dec 2009</span><span class="what"><b>Software Developer</b><span>FPT Software, Vietnam</span></span></li>
+          <li><span class="when">Jun 2015 – Present</span><span class="what"><b>Lecturer in Information Technology</b><span>FPT University, Hanoi Campus, Vietnam</span></span>
+            <!-- Details shown in a dialog when the row is clicked. To add details to another job, put a <template class="detail"> like this one inside its <li>. -->
+            <template class="detail">
+              <h4>Leadership roles</h4>
+              <ul>
+                <li>Head of the Faculty of Information Assurance</li>
+                <li>Head of the Information Assurance Laboratory (Lab-IA)</li>
+                <li>Executive Advisor, Denso-FPT Laboratory</li>
+              </ul>
+              <h4>Courses taught</h4>
+              <dl>
+                <dt>Cybersecurity</dt><dd><span class="chip">Application Security</span><span class="chip">Cyber Risk Management</span><span class="chip">Web Security</span></dd>
+                <dt>Foundations</dt><dd><span class="chip">Networking</span><span class="chip">Operating Systems</span><span class="chip">Programming with C/C++, Python and Java</span><span class="chip">Data Structures and Algorithms</span></dd>
+                <dt>Data Science</dt><dd><span class="chip">Data Warehousing</span><span class="chip">Database Systems</span><span class="chip">Machine Learning</span></dd>
+                <dt>Software Development</dt><dd><span class="chip">System Architecture Design</span></dd>
+              </dl>
+            </template>
+          </li>
+          <li><span class="when">Jan 2023 – Jun 2025</span><span class="what"><b>General Manager</b><span>KIS Vietnam, Hanoi, Vietnam</span></span>
+            <template class="detail">
+              <h4>Responsibilities</h4>
+              <ul>
+                <li>Built the governance and operating structure for the company's projects</li>
+                <li>Developed and maintained relationships with clients</li>
+                <li>Oversaw projects and ensured their quality</li>
+                <li>Developed the company's strategic products</li>
+              </ul>
+            </template>
+          </li>
+          <li><span class="when">Jun 2015 – Dec 2017</span><span class="what"><b>Co-founder &amp; Chief Technology Officer</b><span>Hung Vuong Technology, Hanoi, Vietnam</span></span>
+            <template class="detail">
+              <h4>Responsibilities</h4>
+              <ul>
+                <li>Managed the company's projects</li>
+                <li>Solution architect and development engineer for the projects</li>
+                <li>Wrote technical proposals for tender bids</li>
+              </ul>
+            </template>
+          </li>
+          <li><span class="when">Oct 2014 – May 2015</span><span class="what"><b>Senior R&amp;D Engineer</b><span>Panasonic R&amp;D Vietnam, Hanoi, Vietnam</span></span>
+            <template class="detail">
+              <h4>Responsibilities</h4>
+              <ul>
+                <li>Researched and developed technologies based on RGB-D sensors</li>
+              </ul>
+              <h4>Technologies</h4>
+              <dl>
+                <dt>Computer Vision</dt><dd><span class="chip">OpenCV</span><span class="chip">PCL (Point Cloud Library)</span></dd>
+                <dt>Data Compression</dt><dd><span class="chip">Lossy compression</span><span class="chip">Lossless compression</span></dd>
+                <dt>Machine Learning</dt><dd><span class="chip">Deep learning for computer vision</span></dd>
+                <dt>Algorithm Design</dt><dd><span class="chip">Approximation algorithms</span><span class="chip">Deterministic algorithms</span></dd>
+              </dl>
+              <h4>Domains</h4>
+              <div class="chips"><span class="chip">Logistics</span><span class="chip">Retail</span></div>
+            </template>
+          </li>
+          <li><span class="when">Sep 2013 – Oct 2014</span><span class="what"><b>R&amp;D Engineer</b><span>Laboratory of Theoretical and Applied Computer Science (LITA), University of Lorraine, France</span></span>
+            <template class="detail">
+              <h4>Responsibilities</h4>
+              <ul>
+                <li>Researched and built a recommender system for retail</li>
+                <li>Built a decision support system for finance</li>
+              </ul>
+              <h4>Research areas</h4>
+              <div class="chips"><span class="chip">Optimization</span><span class="chip">DC programming &amp; DCA</span><span class="chip">Statistics</span><span class="chip">Machine learning &amp; deep learning on transaction data</span></div>
+            </template>
+          </li>
+          <li><span class="when">Jan 2012 – Mar 2013</span><span class="what"><b>Solution Architecture Engineer</b><span>Harvey Nash Vietnam, Vietnam</span></span>
+            <template class="detail">
+              <h4>Responsibilities</h4>
+              <ul>
+                <li>Designed the architecture of projects</li>
+                <li>Developed shared libraries for each project</li>
+                <li>Developed applications for Australian clients</li>
+              </ul>
+            </template>
+          </li>
+          <li><span class="when">Jan 2010 – Jan 2012</span><span class="what"><b>Software Developer</b><span>VTC Online, Vietnam</span></span>
+            <template class="detail">
+              <h4>Responsibilities</h4>
+              <ul>
+                <li>Developed server-side applications for online games</li>
+                <li>Developed the go.vn social network</li>
+              </ul>
+            </template>
+          </li>
+          <li><span class="when">Jul 2008 – Dec 2009</span><span class="what"><b>Software Developer</b><span>FPT Software, Vietnam</span></span>
+            <template class="detail">
+              <h4>Responsibilities</h4>
+              <ul>
+                <li>Worked on software outsourcing projects in the G8, G1 and G13 divisions</li>
+              </ul>
+            </template>
+          </li>
         </ul>
       </section>
 
@@ -233,6 +348,16 @@
       <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
       <button class="lb-next" type="button" aria-label="Next photo">›</button>
     </div>
+
+    <dialog class="xd" id="expDialog" aria-labelledby="xdTitle">
+      <button class="xd-x" type="button" aria-label="Close">×</button>
+      <div class="xd-body">
+        <p class="xd-when" id="xdWhen"></p>
+        <h3 id="xdTitle"></h3>
+        <p class="xd-org" id="xdOrg"></p>
+        <div id="xdContent"></div>
+      </div>
+    </dialog>
 
     <footer>© <span id="year"></span> Ngo Tung Son</footer>
   </div>
@@ -259,6 +384,35 @@
     });
     window.addEventListener('hashchange', function () { show(location.hash.slice(1), false); });
     show(location.hash.slice(1), false);
+
+    // Experience details: rows with a <template class="detail"> open a dialog
+    var xd = document.getElementById('expDialog'), xdFrom = null;
+    document.querySelectorAll('.cv li').forEach(function (li) {
+      var tpl = li.querySelector('template.detail');
+      if (!tpl) return;
+      li.classList.add('has-detail');
+      li.tabIndex = 0;
+      li.setAttribute('role', 'button');
+      li.setAttribute('aria-haspopup', 'dialog');
+      function open() {
+        document.getElementById('xdWhen').textContent = li.querySelector('.when').textContent;
+        document.getElementById('xdTitle').textContent = li.querySelector('.what b').textContent;
+        document.getElementById('xdOrg').textContent = li.querySelector('.what span').textContent;
+        var box = document.getElementById('xdContent');
+        box.innerHTML = '';
+        box.appendChild(tpl.content.cloneNode(true));
+        xdFrom = li;
+        xd.showModal();
+      }
+      li.addEventListener('click', open);
+      li.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    });
+    xd.querySelector('.xd-x').addEventListener('click', function () { xd.close(); });
+    xd.addEventListener('click', function (e) {
+      var r = xd.getBoundingClientRect();
+      if (e.target === xd && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) xd.close();
+    });
+    xd.addEventListener('close', function () { if (xdFrom) xdFrom.focus(); });
 
     // Photo viewer
     var links = Array.prototype.slice.call(document.querySelectorAll('.gallery a'));
