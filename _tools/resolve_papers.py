@@ -126,7 +126,8 @@ CORRESPONDING_CONFIRMED = ('A process-centric review of large language models', 
                            'An university student dropout detector', 'Educational data mining: A systematic review',
                            'DC programming and DCA for Secure Guarantee', 'Deep learning in semantic segmentation of rust',
                            'An empirical research on the effectiveness of different LSTM',
-                           'A deep learning based implementation for self-driving car')
+                           'A deep learning based implementation for self-driving car',
+                           'Solving the examination timetabling problem: a fairness-aware')
 for k, v in out.items():
     if k.lower().startswith(tuple(c.lower() for c in CORRESPONDING_CONFIRMED)):
         v['corresponding'], v['corresponding_source'] = True, 'Confirmed by Ngo Tung Son'
