@@ -116,6 +116,29 @@
 
     footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; padding: 24px 0 40px; }
 
+    /* Hover / focus: show which area is selected */
+    :root { --hover: #f3f3f3; --ring: 0 0 0 2px var(--ink); }
+    a, button { transition: background-color .15s, color .15s, border-color .15s, box-shadow .15s, transform .15s; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 3px; }
+    .info a { padding: 1px 4px; margin: 0 -4px; border-radius: 3px; }
+    .info a:hover { background: var(--ink); color: #fff; border-bottom-color: var(--ink); }
+    .tabs button { padding-left: 10px; padding-right: 10px; border-radius: 4px 4px 0 0; }
+    .tabs button:hover { background: var(--hover); }
+    .tabs { gap: 8px; }
+    .brand:hover { box-shadow: 0 0 0 2px var(--ink), 0 4px 14px rgba(0,0,0,.18); transform: translateY(-1px); }
+    .cv li, .labs li, .interests li, .refs li { transition: background-color .15s, box-shadow .15s; border-radius: 4px; }
+    .cv li:hover { background: var(--hover); box-shadow: -8px 0 0 var(--hover), 8px 0 0 var(--hover); }
+    .labs li:hover, .interests li:hover { background: var(--hover); }
+    .refs li { padding-left: 8px; padding-right: 8px; margin-left: -8px; }
+    .refs li:hover { background: var(--hover); box-shadow: inset 3px 0 0 var(--ink); }
+    .gallery figure { border-radius: 4px; transition: background-color .15s, box-shadow .15s; }
+    .gallery figure:hover { box-shadow: 0 0 0 8px var(--hover); background: var(--hover); }
+    .gallery a:hover { box-shadow: var(--ring); }
+    .gallery a:hover img { opacity: 1; transform: scale(1.03); }
+    .gallery img { transition: opacity .2s, transform .3s; }
+    .lightbox button:hover { background: rgba(255,255,255,.12); border-radius: 4px; }
+
+
     @media (max-width: 640px) {
       .hero { margin: 0 -24px; }
       .hero .banner { width: 100%; margin-left: 0; aspect-ratio: 16 / 9; }
@@ -130,6 +153,7 @@
       .gallery { grid-template-columns: 1fr; gap: 24px; }
       .lightbox { padding: 16px 8px; }
       .lb-prev, .lb-next { top: auto; bottom: 8px; transform: none; }
+      .tabs { gap: 0; }
     }
   </style>
 </head>
@@ -168,6 +192,8 @@
           <dd>Room 101, Delta Building, FPT University, Hanoi Campus</dd>
           <dt>Email</dt>
           <dd><a href="mailto:sonn69@fe.edu.vn">sonn69@fe.edu.vn</a> &nbsp;·&nbsp; <a href="mailto:sonnt5@fpt.edu.vn">sonnt5@fpt.edu.vn</a></dd>
+          <dt>Profiles</dt>
+          <dd><a href="https://scholar.google.com.vn/citations?user=HUFV96EAAAAJ" target="_blank" rel="noopener">Google Scholar</a> &nbsp;·&nbsp; <a href="https://www.researchgate.net/profile/Ngo_Son3/research" target="_blank" rel="noopener">ResearchGate</a></dd>
         </dl>
 
         <h2>Research Interests</h2>
