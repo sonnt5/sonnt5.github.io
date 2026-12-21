@@ -132,6 +132,11 @@
     .pj-link { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--muted); }
     .pj-credit { margin: 18px 0 0; font-size: 12px; color: #a3a3a3; }
     .pj-credit a { color: inherit; }
+    .xd .flow-wrap { overflow-x: auto; }
+    .xd-fig { margin: 14px 0 0; }
+    .xd-fig img { margin-top: 0; cursor: zoom-in; }
+    .xd-fig figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .xd svg.flow { display: block; width: 100%; min-width: 520px; height: auto; margin-top: 4px; }
     .xd img { display: block; width: 100%; height: auto; margin-top: 14px; border: 1px solid var(--line); border-radius: 6px; }
     .intro p { margin: 0 0 12px; font-size: 16px; line-height: 1.75; max-width: 70ch; }
     .intro p:last-child { margin-bottom: 0; }
@@ -372,6 +377,29 @@
             </template>
           </li>
           <li class="project">
+            <img src="images/projects/attas.webp" alt="ATTAS teaching timetabling icon" width="480" height="300" loading="lazy">
+            <div class="pj-text">
+              <b>ATTAS: Automated Teaching Timetabling and Assignment System</b>
+              <span>Completed</span>
+              <p>A scheduling engine that assigns lecturers to classes at institutional scale, from hundreds of lecturers to thousands of classes, by solving a multi-objective combinatorial optimization problem.</p>
+            </div>
+            <template class="detail">
+              <h4>Objectives</h4>
+              <ul>
+                <li>Compact teaching schedules: fewer days on campus and fewer teaching sessions for each lecturer</li>
+                <li>Courses matched to each lecturer&rsquo;s expertise</li>
+                <li>Each lecturer&rsquo;s expected teaching load met</li>
+              </ul>
+              <h4>Solvers</h4>
+              <div class="chips"><span class="chip">Weighted sum</span><span class="chip">Constraint programming</span><span class="chip">Compromise programming</span></div>
+              <h4>Scale</h4>
+              <p>Hundreds of lecturers and thousands of classes per term.</p>
+              <h4>How it works</h4>
+              <div class="flow-wrap"><svg class="flow" viewBox="0 0 580 372" role="img" aria-label="Classes with required skills and time slots, and lecturers with skills and personal timetables, are matched by the ATTAS solver into an assignment that meets skill and time constraints and the objectives." font-size="12" font-family="inherit"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="0" y="0" width="250" height="122" rx="6" fill="#fff" stroke="#111" stroke-width="1.5"/><path d="M0 6a6 6 0 0 1 6-6h238a6 6 0 0 1 6 6v20h-250z" fill="#111"/><text x="125" y="18" text-anchor="middle" fill="#fff" font-weight="700">Classes · thousands</text><text x="10" y="44" fill="#111">SE1801</text><text x="78" y="44" fill="#111">Java</text><text x="240" y="44" text-anchor="end" fill="#666">Mon AM</text><line x1="8" y1="50" x2="242" y2="50" stroke="#e5e5e5"/><text x="10" y="64" fill="#111">IA1702</text><text x="78" y="64" fill="#111">Web security</text><text x="240" y="64" text-anchor="end" fill="#666">Tue PM</text><line x1="8" y1="70" x2="242" y2="70" stroke="#e5e5e5"/><text x="10" y="84" fill="#111">AI1905</text><text x="78" y="84" fill="#111">Machine learning</text><text x="240" y="84" text-anchor="end" fill="#666">Wed AM</text><line x1="8" y1="90" x2="242" y2="90" stroke="#e5e5e5"/><text x="10" y="104" fill="#888">…</text><text x="78" y="104" fill="#888">…</text><text x="240" y="104" text-anchor="end" fill="#666">…</text><rect x="330" y="0" width="250" height="122" rx="6" fill="#fff" stroke="#111" stroke-width="1.5"/><path d="M330 6a6 6 0 0 1 6-6h238a6 6 0 0 1 6 6v20h-250z" fill="#111"/><text x="455" y="18" text-anchor="middle" fill="#fff" font-weight="700">Lecturers · hundreds</text><text x="340" y="44" fill="#111">L01</text><text x="408" y="44" fill="#111">Java, SQL</text><text x="570" y="44" text-anchor="end" fill="#666">Mon–Wed</text><line x1="338" y1="50" x2="572" y2="50" stroke="#e5e5e5"/><text x="340" y="64" fill="#111">L02</text><text x="408" y="64" fill="#111">Security</text><text x="570" y="64" text-anchor="end" fill="#666">Tue, Thu</text><line x1="338" y1="70" x2="572" y2="70" stroke="#e5e5e5"/><text x="340" y="84" fill="#111">L03</text><text x="408" y="84" fill="#111">ML, Python</text><text x="570" y="84" text-anchor="end" fill="#666">Wed, Fri</text><line x1="338" y1="90" x2="572" y2="90" stroke="#e5e5e5"/><text x="340" y="104" fill="#888">…</text><text x="408" y="104" fill="#888">…</text><text x="570" y="104" text-anchor="end" fill="#666">…</text><path d="M125 122 C125 150 250 150 262 168" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#ah)"/><path d="M455 122 C455 150 330 150 318 168" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#ah)"/><text x="4" y="150" fill="#666" font-size="11">required skill · time slot</text><text x="576" y="150" text-anchor="end" fill="#666" font-size="11">skills · personal timetable</text><rect x="160" y="172" width="260" height="58" rx="8" fill="#111"/><text x="290" y="196" text-anchor="middle" fill="#f5c518" font-weight="700" font-size="14">ATTAS solver</text><text x="290" y="216" text-anchor="middle" fill="#ccc" font-size="10.5">weighted sum · CP · compromise prog.</text><text x="0" y="184" font-weight="700" font-size="11">CONSTRAINTS</text><text x="0" y="200" fill="#444" font-size="11">skill match</text><text x="0" y="214" fill="#444" font-size="11">no timetable clash</text><text x="0" y="228" fill="#444" font-size="11">teaching-load limits</text><text x="580" y="184" text-anchor="end" font-weight="700" font-size="11">OBJECTIVES</text><text x="580" y="200" text-anchor="end" fill="#444" font-size="11">fewer days &amp; sessions</text><text x="580" y="214" text-anchor="end" fill="#444" font-size="11">best skill fit</text><text x="580" y="228" text-anchor="end" fill="#444" font-size="11">expected load per lecturer</text><line x1="290" y1="230" x2="290" y2="262" stroke="#111" stroke-width="1.5" marker-end="url(#ah)"/><rect x="140" y="266" width="300" height="104" rx="6" fill="#fff" stroke="#111" stroke-width="1.5"/><path d="M140 272a6 6 0 0 1 6-6h288a6 6 0 0 1 6 6v20h-300z" fill="#111"/><text x="290" y="284" text-anchor="middle" fill="#fff" font-weight="700">Assignment</text><text x="152" y="310">SE1801 · Java · Mon AM</text><text x="428" y="310" text-anchor="end" font-weight="700">→ L01</text><text x="152" y="330">IA1702 · Web security · Tue PM</text><text x="428" y="330" text-anchor="end" font-weight="700">→ L02</text><text x="152" y="350">AI1905 · Machine learning · Wed AM</text><text x="428" y="350" text-anchor="end" font-weight="700">→ L03</text></svg></div>
+              <img src="images/projects/attas-detail.webp" alt="ATTAS command-line interface: Import, Solve, Export, Setting" loading="lazy">
+            </template>
+          </li>
+          <li class="project">
             <img src="images/projects/f-vra.webp" alt="F-VRA logo" width="480" height="300" loading="lazy">
             <div class="pj-text">
               <b>F-VRA: Efficient and Reusable Vulnerability Reachability Analysis for Software Supply Chains</b>
@@ -382,6 +410,8 @@
             <template class="detail">
               <p>Software composition analysis tools flag a dependency as vulnerable whenever its version is in an affected range, without knowing whether the application ever reaches the vulnerable code. F-VRA locates the vulnerable functions of a CVE (retrieval, patch tracking and LLM-based ranking), extracts facts once per package release for reuse, and links them with each application to report a concrete call path as evidence.</p>
               <p>Two datasets were built: 1,697 CVE groups across 398 packages, and 1,270 labelled reachability queries over 358 applications and 285 CVEs.</p>
+              <figure class="xd-fig"><a href="images/projects/f-vra-graph.webp" target="_blank" rel="noopener"><img src="images/projects/f-vra-graph.webp" alt="F-VRA project overview in VS Code: call graph of recorded reachable paths and the call-path evidence panel" width="943" height="501" loading="lazy"></a><figcaption>Project overview: call graph of recorded reachable paths to vulnerable functions</figcaption></figure>
+              <figure class="xd-fig"><a href="images/projects/f-vra-finding.webp" target="_blank" rel="noopener"><img src="images/projects/f-vra-finding.webp" alt="F-VRA in-editor hover on a reachable CVE with the dependency finding panel" width="943" height="501" loading="lazy"></a><figcaption>In-editor evidence: a reachable CVE with entry point, target function and remediation</figcaption></figure>
             </template>
           </li>
           <li class="project">
