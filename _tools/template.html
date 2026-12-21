@@ -63,12 +63,26 @@
     main { padding: 36px 0 24px; min-height: 60vh; }
     [role="tabpanel"][hidden] { display: none; }
 
-    /* About Son */
-    #about h2 {
+    /* Contact and Experience tabs */
+    #about h2, #experience h2, #projects h2 {
       font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em;
       margin: 36px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--ink);
     }
-    #about h2:first-child { margin-top: 0; }
+    #about h2:first-child, #experience h2:first-child, #projects h2:first-child { margin-top: 0; }
+    .muted-note { color: var(--muted); margin: 0; }
+    .projects { list-style: none; margin: 0; padding: 0; }
+    .project { display: grid; grid-template-columns: 168px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); cursor: pointer; border-radius: 4px; transition: background-color .15s, box-shadow .15s; }
+    .project:last-child { border-bottom: 0; }
+    .project:hover { background: var(--hover); box-shadow: -8px 0 0 var(--hover), 8px 0 0 var(--hover); }
+    .project:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+    .project > img { width: 168px; height: 105px; object-fit: contain; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+    .project b { font-weight: 600; display: block; line-height: 1.35; }
+    .project .pj-text > span { display: block; color: #a3a3a3; font-size: 13px; margin-top: 2px; }
+    .project p { margin: 6px 0 0; }
+    .pj-link { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--muted); }
+    .pj-credit { margin: 18px 0 0; font-size: 12px; color: #a3a3a3; }
+    .pj-credit a { color: inherit; }
+    .xd img { display: block; width: 100%; height: auto; margin-top: 14px; border: 1px solid var(--line); border-radius: 6px; }
     .intro p { margin: 0 0 12px; font-size: 16px; line-height: 1.75; max-width: 70ch; }
     .intro p:last-child { margin-bottom: 0; }
     .info { display: grid; grid-template-columns: 120px 1fr; gap: 8px 24px; margin: 0; }
@@ -196,7 +210,6 @@
     .gallery img { transition: opacity .2s, transform .3s; }
     .lightbox button:hover { background: rgba(255,255,255,.12); border-radius: 4px; }
 
-
     @media (max-width: 640px) {
       .hero { margin: 0 -24px; }
       .hero .banner { width: 100%; margin-left: 0; aspect-ratio: 16 / 9; }
@@ -217,7 +230,12 @@
       .gallery { grid-template-columns: 1fr; gap: 24px; }
       .lightbox { padding: 16px 8px; }
       .lb-prev, .lb-next { top: auto; bottom: 8px; transform: none; }
-      .tabs { gap: 0; }
+      .tabs { gap: 0; overflow-x: auto; scrollbar-width: none; }
+      .tabs { justify-content: space-between; }
+      .project { grid-template-columns: 1fr; gap: 10px; }
+      .project > img { width: 100%; height: auto; aspect-ratio: 16 / 10; }
+      .tabs button { padding-left: 0; padding-right: 0; flex: none; font-size: 13px; }
+      .tabs button:hover { background: none; }
     }
   </style>
 </head>
@@ -236,9 +254,11 @@
     </header>
 
     <nav class="tabs" role="tablist">
-      <button role="tab" id="tab-about" aria-controls="about" data-tab="about">About Son</button>
+      <button role="tab" id="tab-about" aria-controls="about" data-tab="about">Contact</button>
       <button role="tab" id="tab-publications" aria-controls="publications" data-tab="publications">Publications</button>
       <button role="tab" id="tab-photos" aria-controls="photos" data-tab="photos">Photos</button>
+      <button role="tab" id="tab-projects" aria-controls="projects" data-tab="projects">Projects</button>
+      <button role="tab" id="tab-experience" aria-controls="experience" data-tab="experience" aria-label="Industrial Experience">Industrial Ex</button>
     </nav>
 
     <main>
@@ -268,21 +288,109 @@
           <li>Agentic AI Applications</li>
           <li>Application Security and AI Security</li>
         </ul>
+      </section>
 
-        <h2>Introduction</h2>
-        <div class="intro">
-          <p>Son has long been passionate about technology. After several years working for technology companies, he realized there were still many journeys he had yet to take. In 2012, he was invited to teach at FPT Aptech. It was his first experience in the classroom, and it marked the beginning of his academic career.</p>
-          <p>As his teaching experience grew, he came to see that teaching well requires more than technical expertise: it also calls for a deeper philosophy of learning and of people. He therefore chose to commit fully to academia. Some time after completing his master&rsquo;s degree, he joined FPT University, where he has now worked for more than ten years.</p>
+      <section role="tabpanel" id="publications" aria-labelledby="tab-publications" hidden>
+        <p class="refs-note"><strong><u>Underlined</u></strong>: first or corresponding author. Click a title to open the paper.</p>
+        {{REFERENCES}}
+      </section>
+
+      <section role="tabpanel" id="photos" aria-labelledby="tab-photos" hidden>
+        <div class="gallery">
+          {{PHOTOS}}
         </div>
+      </section>
 
-        <h2>Education</h2>
-        <ul class="edu">
-          <li><b>Ph.D. in Information Technology</b><span>Specialization: Combinatorial Optimization and Compromise Programming</span></li>
-          <li><b>Master of Information and Communication Technology</b><span>Specialization: Environmental Decision Support Systems</span></li>
-          <li><b>B.Sc. in Computing</b><span>Specialization: Application Development</span></li>
+      <section role="tabpanel" id="projects" aria-labelledby="tab-projects" hidden>
+        <h2>Projects</h2>
+        <!-- One <li class="project"> per project: image, title, meta line, short text, optional link;
+             the <template class="detail"> opens in the dialog when the card is clicked. -->
+        <ul class="projects">
+          <li class="project">
+            <img src="images/projects/secure-code-agents.webp" alt="" width="480" height="300" loading="lazy">
+            <div class="pj-text">
+              <b>Harness Engineering for Secure Code Agents</b>
+              <span>Ongoing</span>
+              <p>Building a harness-engineering mechanism that steers AI code agents toward writing more secure code.</p>
+            </div>
+            <template class="detail">
+              <h4>Work</h4>
+              <ul>
+                <li>Research into the common security vulnerabilities that appear in &ldquo;vibe-coded&rdquo; software, written largely by AI with little human review</li>
+                <li>Design and implementation of harness mechanisms that guide code agents and reduce these vulnerabilities</li>
+              </ul>
+            </template>
+          </li>
+          <li class="project">
+            <img src="images/projects/f-vra.webp" alt="" width="480" height="300" loading="lazy">
+            <div class="pj-text">
+              <b>F-VRA: Efficient and Reusable Vulnerability Reachability Analysis for Software Supply Chains</b>
+              <span>IA-Lab, FPT University · Ongoing</span>
+              <p>Function-level reachability analysis for Python: it tells whether an application actually calls the vulnerable code that dependency scanners flag.</p>
+            <a class="pj-link" href="https://iahn.fpt.edu.vn/du-an/F-VRA" target="_blank" rel="noopener">Project page ›</a>
+            </div>
+            <template class="detail">
+              <p>Software composition analysis tools flag a dependency as vulnerable whenever its version is in an affected range, without knowing whether the application ever reaches the vulnerable code. F-VRA locates the vulnerable functions of a CVE (retrieval, patch tracking and LLM-based ranking), extracts facts once per package release for reuse, and links them with each application to report a concrete call path as evidence.</p>
+              <p>Two datasets were built: 1,697 CVE groups across 398 packages, and 1,270 labelled reachability queries over 358 applications and 285 CVEs.</p>
+            </template>
+          </li>
+          <li class="project">
+            <img src="images/projects/hosteye.webp" alt="" width="480" height="300" loading="lazy">
+            <div class="pj-text">
+              <b>HostEye: Host Telemetry Collection and Analysis</b>
+              <span>IA-Lab, FPT University · Ongoing</span>
+              <p>A solution for collecting and analysing security telemetry on every host in a network.</p>
+            <a class="pj-link" href="https://iahn.fpt.edu.vn/du-an/HostEye" target="_blank" rel="noopener">Project page ›</a>
+            </div>
+            <template class="detail">
+              <img src="images/projects/hosteye-detail.webp" alt="HostEye architecture" loading="lazy">
+            </template>
+          </li>
+          <li class="project">
+            <img src="images/projects/vuon-tre.webp" alt="" width="480" height="300" loading="lazy">
+            <div class="pj-text">
+              <b>Vườn trẻ: Cyber Range for Exploitation, Defence and Incident Analysis</b>
+              <span>IA-Lab, FPT University · Ongoing</span>
+              <p>A cyber range built on the open-source KYPO platform, giving students safe, hands-on practice in attack, defence and incident response.</p>
+            <a class="pj-link" href="https://iahn.fpt.edu.vn/du-an/vuon-tre" target="_blank" rel="noopener">Project page ›</a>
+            </div>
+            <template class="detail">
+              <p>Students work in isolated environments with servers, workstations, network services, vulnerabilities, logs and alerts, so they can act, observe the system react, make mistakes and try again without risk to real systems. Lecturers can create training scenarios and follow each learner&rsquo;s progress.</p>
+              <img src="images/projects/vuon-tre-detail.webp" alt="Vườn trẻ training interface" loading="lazy">
+            </template>
+          </li>
+          <li class="project">
+            <img src="images/projects/f-vscode.webp" alt="" width="480" height="300" loading="lazy">
+            <div class="pj-text">
+              <b>F-VSCode: Learning to Program with AI at Controlled Levels of AI Literacy</b>
+              <span>IA-Lab, FPT University · Ongoing</span>
+              <p>An IDE that lets students practise programming with AI help matched to their level, so AI supports learning instead of replacing it.</p>
+            <a class="pj-link" href="https://iahn.fpt.edu.vn/du-an/f-vscode" target="_blank" rel="noopener">Project page ›</a>
+            </div>
+            <template class="detail">
+              <p>Generative AI can now complete most programming exercises from a few prompts. F-VSCode pairs each student with AI at a level suited to their AI literacy, controlling when and how much help is given, so learners still read the problem, design the algorithm, write and debug the code themselves.</p>
+              <img src="images/projects/f-vscode-detail.webp" alt="F-VSCode" loading="lazy">
+            </template>
+          </li>
+          <li class="project">
+            <img src="images/projects/fctf.webp" alt="" width="480" height="300" loading="lazy">
+            <div class="pj-text">
+              <b>FPT Capture The Flag (FCTF)</b>
+              <span>IA-Lab, FPT University · Ongoing</span>
+              <p>A Jeopardy-style Capture The Flag platform that gives every team its own isolated challenge environment.</p>
+            <a class="pj-link" href="https://iahn.fpt.edu.vn/du-an/fpt-capture-the-flag-fctf" target="_blank" rel="noopener">Project page ›</a>
+            </div>
+            <template class="detail">
+              <p>Compared with open-source portals such as CTFd, FCTF launches a separate environment for each team, which matters most for Web and Pwn challenges. One team&rsquo;s exploits and payloads never affect another team&rsquo;s targets, making competitions more stable and fair while organisers keep control of resources and isolation.</p>
+              <img src="images/projects/fctf-detail.webp" alt="FCTF challenge board" loading="lazy">
+            </template>
+          </li>
         </ul>
+        <p class="pj-credit">Images and descriptions of IA-Lab projects: <a href="https://iahn.fpt.edu.vn/du-an" target="_blank" rel="noopener">iahn.fpt.edu.vn</a></p>
+      </section>
 
-        <h2>Professional Experience</h2>
+      <section role="tabpanel" id="experience" aria-labelledby="tab-experience" hidden>
+        <h2>Industrial Experience</h2>
         <ol class="cv" aria-label="Professional experience, most recent first">
           <li><span class="when">Jun 2015 – Present</span><span class="what"><b>Lecturer in Information Technology</b><span>FPT University, Hanoi Campus, Vietnam</span></span>
             <!-- Details shown in a dialog when the row is clicked. To add details to another job, put a <template class="detail"> like this one inside its <li>. -->
@@ -386,17 +494,6 @@
           </li>
         </ol>
       </section>
-
-      <section role="tabpanel" id="publications" aria-labelledby="tab-publications" hidden>
-        <p class="refs-note"><strong><u>Underlined</u></strong>: first or corresponding author. Click a title to open the paper.</p>
-        {{REFERENCES}}
-      </section>
-
-      <section role="tabpanel" id="photos" aria-labelledby="tab-photos" hidden>
-        <div class="gallery">
-          {{PHOTOS}}
-        </div>
-      </section>
     </main>
 
     <div class="lightbox" id="lightbox" hidden>
@@ -426,10 +523,12 @@
     var buttons = document.querySelectorAll('[role="tab"]');
     var panels = document.querySelectorAll('[role="tabpanel"]');
     function show(id, push) {
-      if (id !== 'publications' && id !== 'photos') id = 'about';
+      if (!document.getElementById('tab-' + id)) id = 'about';
       buttons.forEach(function (b) { var on = b.dataset.tab === id; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; });
       panels.forEach(function (p) { p.hidden = p.id !== id; });
       if (push) history.replaceState(null, '', id === 'about' ? location.pathname : '#' + id);
+      window.dispatchEvent(new Event('resize')); // let layouts drawn while hidden (the timeline) measure again
+      var sel = document.getElementById('tab-' + id); if (sel && sel.parentNode.scrollWidth > sel.parentNode.clientWidth) sel.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     }
     buttons.forEach(function (b, i) {
       b.addEventListener('click', function () { show(b.dataset.tab, true); });
@@ -464,6 +563,22 @@
       }
       li.addEventListener('click', open);
       li.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    });
+    // Project cards open the same dialog
+    document.querySelectorAll('.project').forEach(function (li) {
+      var tpl = li.querySelector('template.detail'); if (!tpl) return;
+      li.tabIndex = 0; li.setAttribute('role', 'button'); li.setAttribute('aria-haspopup', 'dialog');
+      function open(e) {
+        if (e && e.target.closest('a')) return;
+        document.getElementById('xdWhen').textContent = li.querySelector('.pj-text > span').textContent;
+        document.getElementById('xdTitle').textContent = li.querySelector('.pj-text > b').textContent;
+        document.getElementById('xdOrg').textContent = li.querySelector('.pj-text > p').textContent;
+        var box = document.getElementById('xdContent'); box.innerHTML = ''; box.appendChild(tpl.content.cloneNode(true));
+        var a = li.querySelector('.pj-link'); if (a) { var q = document.createElement('p'); q.innerHTML = '<a target="_blank" rel="noopener"></a>'; q.firstChild.href = a.href; q.firstChild.textContent = a.textContent; box.appendChild(q); }
+        xdFrom = li; xd.showModal();
+      }
+      li.addEventListener('click', open);
+      li.addEventListener('keydown', function (e) { if (e.target === li && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(); } });
     });
     xd.querySelector('.xd-x').addEventListener('click', function () { xd.close(); });
     xd.addEventListener('click', function (e) {
