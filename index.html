@@ -81,32 +81,20 @@
     .interests { margin: 0; padding-left: 1.2em; }
     .interests li { padding: 2px 0; }
     .cv { list-style: none; margin: 0; padding: 0; }
-    /* Experience Gantt chart (built by JS from the same rows): proportional time axis, one box per job */
-    .gantt { margin: 4px 0 22px; font-size: 13px; }
-    .g-row { display: grid; grid-template-columns: 172px 1fr; align-items: center; height: 30px; }
-    .g-label { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-right: 12px; cursor: pointer; }
-    .g-track { position: relative; height: 100%; }
-    .g-body { position: relative; }
-    .g-grid { position: absolute; top: 0; bottom: 0; right: 0; pointer-events: none; }
-    .g-grid i { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--line); }
-    .g-grid i.now { background: var(--ink); width: 1px; opacity: .5; }
-    .g-bar { position: absolute; top: 7px; height: 16px; box-sizing: border-box; border: 1.5px solid var(--ink); background: #e9e9e9; border-radius: 3px; cursor: pointer; transition: background-color .15s; }
-    .g-bar.current { background: var(--ink); }
-    .g-bar.on, .g-bar:hover { background: #555; }
-    .g-bar.current.on, .g-bar.current:hover { background: #333; }
-    .g-row.on .g-label { color: var(--ink); }
-    .g-axis { position: relative; height: 22px; margin-left: 172px; border-top: 1px solid var(--ink); }
-    .g-axis span { position: absolute; top: 4px; transform: translateX(-50%); color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
-    .g-axis span.minor { display: none; }
     /* Experience: vertical timeline, most recent on top. Without JS: one line with a node per row.
        With JS (.tl): an SVG draws each job as a bar from its end date down to its start date;
        jobs that run at the same time get their own lane, so overlaps sit side by side. */
+    .edu { list-style: none; margin: 0; padding: 0; }
+    .edu li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .edu li:last-child { border-bottom: 0; }
+    .edu b { font-weight: 600; }
+    .edu span { display: block; color: var(--muted); }
     .cv { position: relative; }
-    .cv li { position: relative; display: grid; grid-template-columns: 160px 1fr; gap: 0 72px; padding: 10px 0 14px; }
-    .cv:not(.tl) li::before { content: ""; position: absolute; left: 195px; top: 0; bottom: 0; width: 2px; background: var(--line); }
+    .cv li { position: relative; display: block; padding: 10px 0 14px 58px; }
+    .cv:not(.tl) li::before { content: ""; position: absolute; left: 13px; top: 0; bottom: 0; width: 2px; background: var(--line); }
     .cv:not(.tl) li:first-child::before { top: 20px; }
     .cv:not(.tl) li:last-child::before { bottom: auto; height: 20px; }
-    .cv:not(.tl) li::after { content: ""; position: absolute; left: 190px; top: 14px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; background: var(--bg); border: 2px solid var(--ink); }
+    .cv:not(.tl) li::after { content: ""; position: absolute; left: 8px; top: 14px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; background: var(--bg); border: 2px solid var(--ink); }
     .cv svg.tl-svg { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
     .tl-svg .bar { stroke: #cfcfcf; stroke-width: 4; stroke-linecap: round; transition: stroke .15s; }
     .tl-svg .bar.current { stroke: var(--ink); }
@@ -115,8 +103,9 @@
     .tl-svg .node.current { fill: var(--ink); }
     .tl-svg g.on .bar, .tl-svg g.on .link { stroke: var(--ink); }
     .tl-svg g.on .node { fill: var(--ink); }
-    .cv .also { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
-    .cv .when { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .cv .also { display: block; font-size: 12px; color: #a3a3a3; margin-top: 1px; }
+    .cv .when { display: none; } /* full dates stay in the markup for the dialog and the lanes */
+    .cv .yrs { display: block; font-size: 12.5px; color: #a3a3a3; font-variant-numeric: tabular-nums; margin-top: 1px; }
     .cv .what b { font-weight: 600; }
     .cv .what span { display: block; color: var(--muted); }
     .cv li.has-detail { cursor: pointer; }
@@ -196,7 +185,7 @@
     .tabs { gap: 8px; }
     .brand:hover { box-shadow: 0 0 0 2px var(--ink), 0 4px 14px rgba(0,0,0,.18); transform: translateY(-1px); }
     .cv li, .labs li, .interests li, .refs li { transition: background-color .15s, box-shadow .15s; border-radius: 4px; }
-    .cv li:hover, .cv li.hl { background: var(--hover); box-shadow: -8px 0 0 var(--hover), 8px 0 0 var(--hover); }
+    .cv li:hover { background: var(--hover); box-shadow: -8px 0 0 var(--hover), 8px 0 0 var(--hover); }
     .labs li:hover, .interests li:hover { background: var(--hover); }
     .refs li { padding-left: 8px; padding-right: 8px; margin-left: -8px; }
     .refs li:hover { background: var(--hover); box-shadow: inset 3px 0 0 var(--ink); }
@@ -217,11 +206,7 @@
       .avatar { width: 104px; height: 104px; margin: -52px 0 0 0; }
       .info { grid-template-columns: 1fr; gap: 0; }
       .info dd { margin-bottom: 10px; }
-      .cv li { grid-template-columns: 1fr; gap: 0; padding-left: 46px; }
-      .g-row { grid-template-columns: 92px 1fr; }
-      .g-axis { margin-left: 92px; }
-      .g-axis span.y2 { display: none; }
-      .gantt { font-size: 12px; }
+      .cv li { padding-left: 46px; }
       .cv:not(.tl) li::before { left: 5px; }
       .cv:not(.tl) li::after { left: 0; }
       .xd { width: 100vw; max-width: none; max-height: 100dvh; height: 100dvh; border-radius: 0; }
@@ -289,6 +274,13 @@
           <p>Son has long been passionate about technology. After several years working for technology companies, he realized there were still many journeys he had yet to take. In 2012, he was invited to teach at FPT Aptech. It was his first experience in the classroom, and it marked the beginning of his academic career.</p>
           <p>As his teaching experience grew, he came to see that teaching well requires more than technical expertise: it also calls for a deeper philosophy of learning and of people. He therefore chose to commit fully to academia. Some time after completing his master&rsquo;s degree, he joined FPT University, where he has now worked for more than ten years.</p>
         </div>
+
+        <h2>Education</h2>
+        <ul class="edu">
+          <li><b>Ph.D. in Information Technology</b><span>Specialization: Combinatorial Optimization and Compromise Programming</span></li>
+          <li><b>Master of Information and Communication Technology</b><span>Specialization: Environmental Decision Support Systems</span></li>
+          <li><b>B.Sc. in Computing</b><span>Specialization: Application Development</span></li>
+        </ul>
 
         <h2>Professional Experience</h2>
         <ol class="cv" aria-label="Professional experience, most recent first">
@@ -650,6 +642,11 @@
         while (lanes[k] && lanes[k].some(function (o) { return r.s < o.e && o.s < r.e; })) k++;
         (lanes[k] = lanes[k] || []).push(r); r.lane = k;
       });
+      // years only, under the organization (full months stay in the dialog)
+      rows.forEach(function (r) {
+        var a = Math.floor(r.s / 12), b = r.cur ? 'Present' : Math.floor(r.e / 12), y = document.createElement('span');
+        y.className = 'yrs'; y.textContent = a === b ? a : a + ' \u2013 ' + b; r.li.querySelector('.what').appendChild(y);
+      });
       // name the concurrent jobs under each row
       rows.forEach(function (r) {
         var w = rows.filter(function (o) { return o !== r && r.s < o.e && o.s < r.e; })
@@ -673,7 +670,7 @@
         var textX = rows[0].li.querySelector('.what').getBoundingClientRect().left - ol.getBoundingClientRect().left;
         function laneX(k) { return textX - 20 - (lanes.length - 1 - k) * step; }
         // anchors: each row's node sits at its end date; times in between are interpolated
-        var A = rows.map(function (r) { var w = r.li.querySelector('.when').getBoundingClientRect(); return { t: r.e, y: w.top - top + 12 }; });
+        var A = rows.map(function (r) { var w = r.li.querySelector('.what b').getBoundingClientRect(); return { t: r.e, y: w.top - top + 12 }; });
         var last = rows[rows.length - 1];
         A.push({ t: Math.min.apply(null, rows.map(function (r) { return r.s; })), y: last.li.getBoundingClientRect().bottom - top - 6 });
         A.sort(function (a, b) { return b.t - a.t || a.y - b.y; });
@@ -686,7 +683,7 @@
         }
         rows.forEach(function (r, i) {
           while (r.g.firstChild) r.g.removeChild(r.g.firstChild);
-          var x = laneX(r.lane), y1 = A.filter(function (a) { return a.t === r.e; })[0] ? rows[i].li.querySelector('.when').getBoundingClientRect().top - top + 12 : Y(r.e);
+          var x = laneX(r.lane), y1 = A.filter(function (a) { return a.t === r.e; })[0] ? rows[i].li.querySelector('.what b').getBoundingClientRect().top - top + 12 : Y(r.e);
           var y2 = Math.max(y1 + 8, Y(r.s) - 4);
           el('line', { x1: x, y1: y1, x2: x, y2: y2, 'class': 'bar' + (r.cur ? ' current' : '') }, r.g);
           if (r.lane > 0) el('path', { d: 'M' + x + ' ' + y1 + ' H' + (textX - 6), 'class': 'link' }, r.g);
@@ -700,42 +697,6 @@
       document.querySelectorAll('[role=tab]').forEach(function (t) { t.addEventListener('click', function () { setTimeout(draw, 0); }); });
     })();
 
-    // Experience Gantt chart: one box per job on a proportional time axis
-    (function () {
-      var ol = document.querySelector('.cv'); if (!ol) return;
-      var M = {jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
-      var now = new Date(), NOW = now.getFullYear() * 12 + now.getMonth();
-      function month(t) { t = t.trim(); if (/present/i.test(t)) return NOW + 1; var m = t.match(/([A-Za-z]{3})\w*\s+(\d{4})/); return m ? +m[2] * 12 + M[m[1].toLowerCase()] : NaN; }
-      var rows = [].slice.call(ol.querySelectorAll(':scope > li')).map(function (li) {
-        var w = li.querySelector('.when').textContent, p = w.split(/[–-]/), org = li.querySelector('.what span').textContent.split(',')[0];
-        var ab = org.match(/\(([^)]+)\)/);
-        return { li: li, when: w, s: month(p[0]), e: month(p[1] || p[0]) + (/present/i.test(p[1] || '') ? 0 : 1), cur: /present/i.test(p[1] || ''), org: ab ? ab[1] : org, title: li.querySelector('.what b').textContent };
-      });
-      if (rows.some(function (r) { return isNaN(r.s) || isNaN(r.e); })) return;
-      var y0 = Math.floor(Math.min.apply(null, rows.map(function (r) { return r.s; })) / 12), y1 = now.getFullYear() + 1;
-      var T0 = y0 * 12, span = y1 * 12 - T0;
-      function pct(t) { return ((t - T0) / span * 100).toFixed(3) + '%'; }
-      function mk(tag, cls, parent) { var x = document.createElement(tag); if (cls) x.className = cls; if (parent) parent.appendChild(x); return x; }
-      var g = mk('div', 'gantt'); g.setAttribute('aria-hidden', 'true');
-      var body = mk('div', 'g-body', g), grid = mk('div', 'g-grid', body);
-      grid.style.left = 'var(--g-label, 150px)';
-      for (var y = y0; y <= y1; y++) mk('i', '', grid).style.left = pct(y * 12);
-      mk('i', 'now', grid).style.left = pct(NOW + now.getDate() / 31);
-      rows.forEach(function (r) {
-        var row = mk('div', 'g-row', body), lab = mk('span', 'g-label', row), tr = mk('div', 'g-track', row), bar = mk('div', 'g-bar' + (r.cur ? ' current' : ''), tr);
-        lab.textContent = r.org; lab.title = r.org;
-        bar.style.left = pct(r.s); bar.style.width = 'calc(' + pct(r.e) + ' - ' + pct(r.s) + ')';
-        bar.title = r.title + ' · ' + r.org + ' · ' + r.when;
-        function on(v) { return function () { row.classList.toggle('on', v); bar.classList.toggle('on', v); r.li.classList.toggle('hl', v); }; }
-        [row, r.li].forEach(function (n) { n.addEventListener('mouseenter', on(true)); n.addEventListener('mouseleave', on(false)); });
-        row.addEventListener('click', function () { r.li.click(); });
-      });
-      var ax = mk('div', 'g-axis', g);
-      for (y = y0; y <= y1; y++) { var t = mk('span', (y - y0) % 2 ? 'minor' : ((y - y0) % 4 ? 'y2' : ''), ax); t.textContent = y; t.style.left = pct(y * 12); }
-      ol.parentNode.insertBefore(g, ol);
-      function fit() { grid.style.left = getComputedStyle(ax).marginLeft; }
-      fit(); addEventListener('resize', fit);
-    })();
   </script>
 </body>
 </html>
