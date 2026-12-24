@@ -134,6 +134,10 @@
     .pj-credit a { color: inherit; }
     .xd .flow-wrap { overflow-x: auto; }
     .xd-fig { margin: 14px 0 0; }
+    .xd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .xd-grid figure { margin: 0; }
+    .xd-grid img { margin-top: 0; border: 1px solid var(--line, #e5e5e5); cursor: zoom-in; }
+    .xd-grid figcaption { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.35; }
     .xd-fig img { margin-top: 0; cursor: zoom-in; }
     .xd-fig figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
     .xd svg.flow { display: block; width: 100%; min-width: 520px; height: auto; margin-top: 4px; }
@@ -541,6 +545,39 @@
               <figure class="xd-fig"><a href="images/projects/malsec-vm.webp" target="_blank" rel="noopener"><img src="images/projects/malsec-vm.webp" alt="MALSEC VDI lab desktop running FakeNet and Process Monitor" width="1400" height="1164" loading="lazy"></a><figcaption>Isolated VDI lab desktop running FakeNet and Process Monitor</figcaption></figure>
               <figure class="xd-fig"><a href="images/projects/malsec-analytics.webp" target="_blank" rel="noopener"><img src="images/projects/malsec-analytics.webp" alt="MALSEC class analytics dashboard" width="1400" height="1261" loading="lazy"></a><figcaption>Class analytics: submission rates and grade distribution</figcaption></figure>
               <figure class="xd-fig"><a href="images/projects/malsec-gradebook.webp" target="_blank" rel="noopener"><img src="images/projects/malsec-gradebook.webp" alt="MALSEC gradebook with cross-lab grade matrix" width="1342" height="1011" loading="lazy"></a><figcaption>Gradebook with cross-lab grade matrix and export</figcaption></figure>
+            </template>
+          </li>
+          <li class="project">
+            <img src="images/projects/fhook.webp" alt="F-Hook logo" width="480" height="300" loading="lazy">
+            <div class="pj-text">
+              <b>F-Hook: Social Engineering Training Range</b>
+              <span>IA-Lab, FPT University · Ongoing</span>
+              <p>A web-based training range for practicing, exercising and assessing the ability to recognize and resist social engineering attacks.</p>
+            </div>
+            <template class="detail">
+              <h4>Overview</h4>
+              <p>F-Hook recreates a company&rsquo;s working environment through simulated applications built into a portal: Email, Web Browser, Instant Messaging, Social Network, CRM and Order Processing. Depending on each exercise scenario, additional independently deployed applications and tools (custom deployments) can be integrated, extending the simulation to the business context of each organization.</p>
+              <h4>Capabilities</h4>
+              <div class="chips"><span class="chip">Campaign management</span><span class="chip">Scenario management</span><span class="chip">Simulation environment management</span><span class="chip">Behavior tracking</span><span class="chip">Result management</span><span class="chip">Risk scoring</span></div>
+              <h4>Outcome</h4>
+              <p>Collected data is used to assess the information security awareness, incident handling ability and compliance with business procedures of each individual and organization.</p>
+              <h4>Screens</h4>
+              <div class="xd-grid">
+                <figure><a href="images/projects/fhook/01.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/01-t.webp" alt="F-Hook mockup: Trainee workspace" width="480" height="302" loading="lazy"></a><figcaption>01 · Trainee workspace</figcaption></figure>
+                <figure><a href="images/projects/fhook/02.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/02-t.webp" alt="F-Hook mockup: Receiving a request by email" width="480" height="302" loading="lazy"></a><figcaption>02 · Receiving a request by email</figcaption></figure>
+                <figure><a href="images/projects/fhook/03.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/03-t.webp" alt="F-Hook mockup: Cross-checking via chat channels" width="480" height="302" loading="lazy"></a><figcaption>03 · Cross-checking via chat channels</figcaption></figure>
+                <figure><a href="images/projects/fhook/04.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/04-t.webp" alt="F-Hook mockup: Checking the source on the social network" width="480" height="302" loading="lazy"></a><figcaption>04 · Checking the source on the social network</figcaption></figure>
+                <figure><a href="images/projects/fhook/05.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/05-t.webp" alt="F-Hook mockup: Viewing the linked page from the email" width="480" height="302" loading="lazy"></a><figcaption>05 · Viewing the linked page from the email</figcaption></figure>
+                <figure><a href="images/projects/fhook/06.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/06-t.webp" alt="F-Hook mockup: Verifying with the customer (CRM)" width="480" height="302" loading="lazy"></a><figcaption>06 · Verifying with the customer (CRM)</figcaption></figure>
+                <figure><a href="images/projects/fhook/07.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/07-t.webp" alt="F-Hook mockup: Shipment tracking" width="480" height="302" loading="lazy"></a><figcaption>07 · Shipment tracking</figcaption></figure>
+                <figure><a href="images/projects/fhook/08.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/08-t.webp" alt="F-Hook mockup: Order handling decision" width="480" height="302" loading="lazy"></a><figcaption>08 · Order handling decision</figcaption></figure>
+                <figure><a href="images/projects/fhook/09.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/09-t.webp" alt="F-Hook mockup: Feedback for the trainee" width="480" height="302" loading="lazy"></a><figcaption>09 · Feedback for the trainee</figcaption></figure>
+                <figure><a href="images/projects/fhook/10.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/10-t.webp" alt="F-Hook mockup: Managing applications and tools" width="480" height="302" loading="lazy"></a><figcaption>10 · Managing applications and tools</figcaption></figure>
+                <figure><a href="images/projects/fhook/11.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/11-t.webp" alt="F-Hook mockup: Setting up scenarios" width="480" height="302" loading="lazy"></a><figcaption>11 · Setting up scenarios</figcaption></figure>
+                <figure><a href="images/projects/fhook/12.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/12-t.webp" alt="F-Hook mockup: Organizing campaigns" width="480" height="302" loading="lazy"></a><figcaption>12 · Organizing campaigns</figcaption></figure>
+                <figure><a href="images/projects/fhook/13.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/13-t.webp" alt="F-Hook mockup: Monitoring exercise results" width="480" height="302" loading="lazy"></a><figcaption>13 · Monitoring exercise results</figcaption></figure>
+                <figure><a href="images/projects/fhook/14.webp" target="_blank" rel="noopener"><img src="images/projects/fhook/14-t.webp" alt="F-Hook mockup: Explaining the risk score" width="480" height="302" loading="lazy"></a><figcaption>14 · Explaining the risk score</figcaption></figure>
+              </div>
             </template>
           </li>
           <li class="project">
